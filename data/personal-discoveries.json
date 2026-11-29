@@ -327,5 +327,44 @@
       "language": "rus",
       "source": "https://raw.githubusercontent.com/IgorPolyakov/iptv-curated/main/curated.m3u"
     }
+  ],
+  "MovieClassic.ru": [
+    {
+      "url": "https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8",
+      "evidence": "https://cms.vinteratv.com/api/channels/30",
+      "page": "https://cms.vinteratv.com/api/channels/30",
+      "reviewed_at": "2026-11-29T18:43:52.166812+00:00",
+      "method": "Public playback and catalogue provenance checked; no credential, DRM or geographic bypass. Does not establish an independent redistribution licence.",
+      "language": "rus",
+      "source": "https://raw.githubusercontent.com/Alexander2045820/GoodTV/main/GoodTV/GoodTV.m3u",
+      "content_profile": "Mixed world and domestic classics; official distributor programme includes Italian and French/world cinema.",
+      "rights_independently_verified": false
+    }
+  ],
+  "Kinosemja.ru": [
+    {
+      "url": "http://185.121.1.163:8083/Kinosemya/index.m3u8",
+      "evidence": "Public source provenance, not a redistribution licence: https://raw.githubusercontent.com/swoldier-rus/IP_TV/main/sw.m3u",
+      "page": "https://www.nastroykino.ru/kinosemja/",
+      "reviewed_at": "2026-11-29T18:43:52.169833+00:00",
+      "method": "Public playback and catalogue provenance checked; no credential, DRM or geographic bypass. Does not establish an independent redistribution licence.",
+      "language": "rus",
+      "source": "https://raw.githubusercontent.com/swoldier-rus/IP_TV/main/sw.m3u",
+      "content_profile": "Mixed international family adventure and domestic cinema; actual programme reviewed.",
+      "rights_independently_verified": false
+    }
+  ],
+  "Neizvestnayaplaneta.ru": [
+    {
+      "url": "http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8",
+      "evidence": "https://cms.vinteratv.com/api/channels/9",
+      "page": "https://cms.vinteratv.com/api/channels/9",
+      "reviewed_at": "2026-11-29T18:43:52.172739+00:00",
+      "method": "Public playback and catalogue provenance checked; no credential, DRM or geographic bypass. Does not establish an independent redistribution licence.",
+      "language": "rus",
+      "source": "https://iptv-org.github.io/iptv/index.m3u",
+      "content_profile": "Russian narrated travel and nature.",
+      "rights_independently_verified": false
+    }
   ]
 }
