@@ -1,5 +1,7 @@
 """Resumable direct-CZ video checks. No proxy, geo bypass or paid services."""
 import argparse
+import gzip
+import io
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -52,6 +54,13 @@ def fetch(url, headers=None, limit=2_000_000, deadline=None):
                     break
                 data.extend(chunk)
             result = bytes(data)
+            if response.headers.get('Content-Encoding', '').strip().lower() == 'gzip':
+                # Some broadcasters gzip child HLS manifests even for identity
+                # requests. Decode HTTP content before interpreting M3U text.
+                with gzip.GzipFile(fileobj=io.BytesIO(result)) as compressed:
+                    result = compressed.read(limit + 1)
+                if len(result) > limit:
+                    raise Inconclusive('Decoded HTTP response exceeds byte limit')
             # Catch HTML regional error pages even if the server returned HTTP 200.
             if 'text/html' in response.headers.get('Content-Type', ''):
                 if geo_message(result):
