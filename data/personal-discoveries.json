@@ -143,6 +143,13 @@
         "#EXTVLCOPT:http-origin=https://embed-player.dyvy.tv"
       ],
       "publication_hold": "IP-bound short-lived guest/distributor session: do not publish until sustainable renewal and OTTPlayer header compatibility are confirmed; all original URLs retained for diagnosis"
+    },
+    {
+      "url": "https://dash4.antik.sk/live/test_espresso/playlist.m3u8",
+      "evidence": "https://espreso.tv/online",
+      "reviewed_at": "2026-11-29T18:28:50.622602+00:00",
+      "method": "Public free-to-air news broadcaster; public catalogue distributor endpoint corroborated by decoded logo, current broadcast, audio and three spaced direct-CZ measurements. No login, DRM or region bypass. Broadcaster identity evidence, not a separate redistribution licence.",
+      "language": "ukr"
     }
   ],
   "RadaTV.ua": [
@@ -291,6 +298,24 @@
       "options": [
         "#EXTVLCOPT:http-referrer=https://app.uatv.ua/"
       ]
+    }
+  ],
+  "Channel5.ua": [
+    {
+      "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8",
+      "evidence": "https://www.5.ua/live",
+      "reviewed_at": "2026-11-29T18:28:50.620043+00:00",
+      "method": "Public free-to-air news broadcaster; public catalogue distributor endpoint corroborated by decoded logo, current broadcast, audio and three spaced direct-CZ measurements. No login, DRM or region bypass. Broadcaster identity evidence, not a separate redistribution licence.",
+      "language": "ukr"
+    }
+  ],
+  "Mir24.ru": [
+    {
+      "url": "http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/tracks-v1a1/mono.m3u8",
+      "evidence": "https://mir24.tv/live",
+      "reviewed_at": "2026-11-29T18:28:50.625486+00:00",
+      "method": "Public free-to-air news broadcaster; public catalogue distributor endpoint corroborated by decoded logo, current broadcast, audio and three spaced direct-CZ measurements. No login, DRM or region bypass. Broadcaster identity evidence, not a separate redistribution licence.",
+      "language": "rus"
     }
   ]
 }
