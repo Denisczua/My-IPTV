@@ -20,10 +20,11 @@ def audio_proof(variant,group):
     language=str(current.get('audio_language','und')).lower()
     if language not in allowed|{'und','none',''}:return None
     now=datetime.now(timezone.utc).timestamp()
+    max_age=30*3600 if group=='Кино' else 24*3600
     for h in reversed(variant['history']):
         media=h.get('media',{})
         if h.get('invalidated_reason') or h.get('measurement_version')!=3 or h.get('result')!='ok' or not h.get('egress_sha256') or h.get('region')!='CZ':continue
-        if not 0<=now-datetime.fromisoformat(h['at']).timestamp()<=86400:continue
+        if not 0<=now-datetime.fromisoformat(h['at']).timestamp()<=max_age:continue
         if media.get('selected_audio_index')!=current.get('selected_audio_index') or media.get('default_audio_index')!=current.get('default_audio_index'):continue
         if group=='Кино':
             speech=h.get('speech_language',{})
