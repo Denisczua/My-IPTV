@@ -9,8 +9,6 @@ on:
       budget_seconds:
         type: number
         default: 1500
-  schedule:
-    - cron: "27 */6 * * *"
 
 permissions:
   contents: read
