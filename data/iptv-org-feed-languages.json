@@ -1,6 +1,6 @@
 {
   "source": "https://iptv-org.github.io/api/feeds.json",
-  "retrieved_at": "2026-11-30T01:37:09.109946+00:00",
+  "retrieved_at": "2026-11-30T07:53:40.762091+00:00",
   "feeds": {
     "002RadioTV.do@SD": [
       "spa"
@@ -696,6 +696,10 @@
       "eng"
     ],
     "360Golf.vn@SD": [
+      "vie",
+      "eng"
+    ],
+    "360MrBean.vn@SD": [
       "vie",
       "eng"
     ],
@@ -1544,15 +1548,6 @@
     ],
     "555.ru@SD": [
       "rus"
-    ],
-    "570Barcelona.uk@SD": [
-      "spa"
-    ],
-    "570League1.uk@SD": [
-      "eng"
-    ],
-    "570Premierleague.uk@SD": [
-      "eng"
     ],
     "5AABTV.ca@SD": [
       "pan"
@@ -26228,6 +26223,10 @@
     "CinemaxAsia.sg@HD": [
       "eng"
     ],
+    "CinemaxAsia.sg@Indonesia": [
+      "ind",
+      "eng"
+    ],
     "CinemaxAsia.sg@SD": [
       "eng"
     ],
@@ -31104,6 +31103,10 @@
     "CrimePlusInvestigation.it@SD": [
       "ita"
     ],
+    "CrimePlusInvestigation.ro@SD": [
+      "eng",
+      "ron"
+    ],
     "CrimePlusInvestigation.si@SD": [
       "slv"
     ],
@@ -34758,7 +34761,7 @@
     "DhaulagiriTelevision.np@SD": [
       "nep"
     ],
-    "DHE.us@SD": [
+    "DHE.co@SD": [
       "spa"
     ],
     "DheeranTV.in@SD": [
@@ -47762,24 +47765,6 @@
     "Goa365.in@SD": [
       "kok"
     ],
-    "GoalUK.uk@4K": [
-      "eng"
-    ],
-    "GoalUK.uk@8K": [
-      "eng"
-    ],
-    "GoalUK.uk@France": [
-      "fra"
-    ],
-    "GoalUK.uk@Germany": [
-      "deu"
-    ],
-    "GoalUK.uk@GermanyHD": [
-      "deu"
-    ],
-    "GoalUK.uk@UK": [
-      "eng"
-    ],
     "GoalZone.sa@SD": [
       "ara"
     ],
@@ -50909,6 +50894,10 @@
       "hun"
     ],
     "HBOAsia.sg@HD": [
+      "eng"
+    ],
+    "HBOAsia.sg@Indonesia": [
+      "ind",
       "eng"
     ],
     "HBOAsia.sg@SD": [
@@ -66814,6 +66803,9 @@
     ],
     "LosSantosTV.cr@SD": [
       "spa"
+    ],
+    "LostCartoonTreasures.us@SD": [
+      "eng"
     ],
     "LOSTV.nl@SD": [
       "nld"
@@ -93660,6 +93652,9 @@
     "Primavera15.pe@SD": [
       "spa"
     ],
+    "PrimaWorldTravel.ro@SD": [
+      "ron"
+    ],
     "PrimaZoom.cz@SD": [
       "ces"
     ],
@@ -102968,18 +102963,6 @@
     ],
     "SanaTV.in@SD": [
       "tam"
-    ],
-    "SanboxRealities.fr@Czechia": [
-      "ces"
-    ],
-    "SanboxRealities.fr@France": [
-      "fra"
-    ],
-    "SanboxRealities.fr@Germany": [
-      "deu"
-    ],
-    "SanboxRealities.fr@Poland": [
-      "pol"
     ],
     "SanCristobalTV.bo@SD": [
       "spa"
@@ -121316,6 +121299,9 @@
       "eng",
       "dan"
     ],
+    "Time2Rlx.ch@INT": [
+      "eng"
+    ],
     "TimeChannel.gr@SD": [
       "ell"
     ],
@@ -121675,6 +121661,10 @@
       "ind",
       "msa",
       "yue"
+    ],
+    "TLCSoutheastAsia.sg@Vietnam": [
+      "vie",
+      "eng"
     ],
     "TLEstrella.bo@SD": [
       "spa"
@@ -122364,6 +122354,9 @@
     ],
     "ToonmaxTV.cn@SD": [
       "zho"
+    ],
+    "ToonTime.us@SD": [
+      "eng"
     ],
     "ToonToon.th@SD": [
       "tha"
@@ -125406,6 +125399,9 @@
     ],
     "TV7IsraelNews.il@SD": [
       "eng"
+    ],
+    "TV7Kharkiv.ua@SD": [
+      "ukr"
     ],
     "TV7National.in@SD": [
       "hin"
@@ -136152,20 +136148,80 @@
     "WeddingTV.it@SD": [
       "ita"
     ],
-    "WedoBigStories.ch@SD": [
+    "wedotvAmor.ch@INT": [
+      "eng",
+      "spa",
+      "por"
+    ],
+    "wedotvamorPielSalvaje.ch@INT": [
+      "eng",
+      "spa",
+      "por"
+    ],
+    "wedotvAuta.ch@FAST": [
+      "eng",
+      "pol"
+    ],
+    "wedotvBigStories.ch@INT": [
+      "eng",
+      "deu",
+      "ita"
+    ],
+    "wedotvCars.ch@INT": [
       "eng"
     ],
-    "WedoMoviesNordics.ch@SD": [
+    "wedotvLegacy.ch@INT": [
+      "eng"
+    ],
+    "wedotvMovies.ch@Asia": [
+      "eng",
+      "msa",
+      "zho",
+      "tha",
+      "vie",
+      "ind"
+    ],
+    "wedotvMovies.ch@Benelux": [
+      "eng",
+      "nld",
+      "fra"
+    ],
+    "wedotvMovies.ch@DACH": [
+      "eng",
+      "deu"
+    ],
+    "wedotvMovies.ch@Italy": [
+      "eng",
+      "ita"
+    ],
+    "wedotvMovies.ch@MENA": [
+      "eng",
+      "ara"
+    ],
+    "wedotvMovies.ch@Nordics": [
+      "eng",
       "fin",
       "dan",
       "swe",
       "nor"
     ],
-    "WedoTVAmor.ch@SD": [
+    "wedotvMovies.ch@UK": [
       "eng"
     ],
-    "wedotvAuta.pl@FAST": [
-      "pol"
+    "wedotvSports.ch@Asia": [
+      "eng"
+    ],
+    "wedotvSports.ch@DACH": [
+      "eng",
+      "deu"
+    ],
+    "wedotvSports.ch@MENA": [
+      "eng",
+      "ara"
+    ],
+    "wedotvTrueStories.ch@DACH": [
+      "eng",
+      "deu"
     ],
     "WeedsNurseJackie.us@SD": [
       "eng"
