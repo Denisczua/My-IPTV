@@ -14522,11 +14522,11 @@
   "counts": {
     "processed": 10416,
     "excluded_specialized_all_languages": 0,
-    "unresolved": 95,
-    "no_language_evidence": 5,
-    "other_or_review": 9766,
+    "unresolved": 97,
+    "no_language_evidence": 7,
+    "other_or_review": 9764,
     "multilingual_review": 90,
-    "known_other": 9676,
+    "known_other": 9674,
     "russian": 498,
     "ukrainian": 166,
     "both": 19,
@@ -14534,7 +14534,7 @@
     "specialization_review_ru_ua": 0
   },
   "source_sha256": "a5e3a9e436f39b1c7918451f9ef85078251ee3c393a1cd5918d52f30befc74c2",
-  "catalogued_at": "2026-12-03T20:13:27.103499+00:00",
+  "catalogued_at": "2026-12-04T02:36:02.303200+00:00",
   "review_needed": {
     "language": [
       {
@@ -14908,6 +14908,14 @@
       },
       {
         "block": [
+          "#EXTINF:-1 tvg-id=\"MindanowNetworkTV.ph@HD\" tvg-logo=\"https://i.imgur.com/xBlYirh.jpeg\" group-title=\"General\",Mindanow Network TV (1080p)",
+          "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8"
+        ],
+        "reason": "unresolved",
+        "feed_languages": []
+      },
+      {
+        "block": [
           "#EXTINF:-1 tvg-id=\"Moldova1.md@SD\" tvg-logo=\"https://i.imgur.com/ZbQY56v.png\" group-title=\"General\",Moldova 1 (1080p)",
           "https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8"
         ],
@@ -14995,6 +15003,14 @@
           "bel",
           "rus"
         ]
+      },
+      {
+        "block": [
+          "#EXTINF:-1 tvg-id=\"RajdhaniTV.bd@SD\" tvg-logo=\"https://i.imgur.com/MBm2gPz.jpeg\" group-title=\"General\",Rajdhani TV SD (1080p)",
+          "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+        ],
+        "reason": "unresolved",
+        "feed_languages": []
       },
       {
         "block": [
