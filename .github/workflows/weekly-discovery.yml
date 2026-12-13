@@ -45,7 +45,9 @@ jobs:
           if [ -f data/metadata-refresh-report.json ]; then git add data/metadata-refresh-report.json; fi
           if [ -f data/playlist-before-weekly-additions.m3u ]; then git add data/playlist-before-weekly-additions.m3u; fi
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Save weekly public IPTV discovery and verified additions'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Save weekly public IPTV discovery and verified additions'
           git pull --rebase origin main
           git push origin HEAD:main
       - uses: actions/upload-artifact@v6
