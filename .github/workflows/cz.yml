@@ -24,7 +24,7 @@ jobs:
     outputs:
       artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
       - name: Resume isolated video and audio checks from Czechia
@@ -47,7 +47,7 @@ jobs:
         shell: powershell
         run: |
           python scripts/export_cz_journal.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         id: upload
         if: always()
         with:
@@ -68,14 +68,14 @@ jobs:
       group: iptv-main-writer
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: cz-observations
           path: .tools/accepted-cz

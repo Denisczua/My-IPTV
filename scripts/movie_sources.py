@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import urllib.request
 from urllib.parse import urlsplit
-from filter_ru_ua import ROOT, DATA, atomic, now, parse, save_json
+from filter_ru_ua import ROOT, DATA, atomic, now, parse_external, save_json
 
 CACHE = ROOT / '.tools' / 'movie-sources'
 AUDIT = DATA / 'movie-source-audit.json'
@@ -24,28 +24,7 @@ def cache_path(url):
 
 
 def parse_source(text):
-    """Account for explicit no-stream placeholders and non-OTTPlayer transports."""
-    blocks, omitted, current = [], [], []
-    lines = text.lstrip('\ufeff').splitlines()
-    if not lines or not lines[0].startswith('#EXTM3U'):
-        raise ValueError('Missing source M3U header')
-    def finish(block):
-        if not block:
-            return
-        if block[-1] == '[NO PUBLIC STREAM]' or block[-1].startswith(('srt://', 'mms://')):
-            omitted.append({'block': block, 'reason': 'No public URL or unsupported OTTPlayer transport'})
-        else:
-            blocks.extend(parse('#EXTM3U\n'+'\n'.join(block)+'\n'))
-    for line in lines[1:]:
-        if line.startswith('#EXTINF:'):
-            finish(current)
-            current = [line]
-        elif current and line.strip():
-            current.append(line)
-    finish(current)
-    if not blocks:
-        raise ValueError('No usable source entries')
-    return blocks, omitted
+    return parse_external(text, 'provider M3U')
 
 
 def fetch_one(item):
@@ -56,7 +35,7 @@ def fetch_one(item):
         if len(raw) > 32_000_000:
             raise ValueError('Source exceeds 32 MB limit')
         text = raw.decode('utf-8-sig')
-        entries, omitted = parse_source(text)
+        entries, omitted = parse_external(text, url)
         atomic(cache_path(url), text)
         record.update(ok=True, effective_url=resolved, entries=len(entries),
                       sha256=hashlib.sha256(raw).hexdigest(), last_modified=modified)
@@ -64,6 +43,14 @@ def fetch_one(item):
     except Exception as error:
         record.update(ok=False, error_type=type(error).__name__,
                       http_status=getattr(error, 'code', None))
+        # A bad download never overwrites the last validated provider snapshot.
+        if cache_path(url).exists():
+            try:
+                entries, omitted = parse_source(cache_path(url).read_text(encoding='utf-8-sig'))
+            except (OSError, ValueError, UnicodeError):
+                pass
+            else:
+                record.update(cache_fallback=True, entries=len(entries), omitted_records=omitted)
     return record
 
 
@@ -109,7 +96,7 @@ def refresh():
 def entries(audit):
     for source in audit['sources']:
         path = cache_path(source['url'])
-        if source['ok'] and path.exists():
+        if (source['ok'] or source.get('cache_fallback')) and path.exists():
             text = path.read_text(encoding='utf-8-sig')
             header = text.splitlines()[0]
             for block in parse_source(text)[0]:

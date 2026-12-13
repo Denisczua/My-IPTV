@@ -18,10 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.repository.default_branch }}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Test safety and filtering
@@ -30,7 +30,7 @@ jobs:
         run: python scripts/filter_ru_ua.py --refresh-metadata
       - name: Retain reports even on failure
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: catalogue-reports-${{ github.run_id }}-${{ github.run_attempt }}
           path: data/reports/*.json
@@ -54,7 +54,7 @@ jobs:
     runs-on: [self-hosted, Windows, X64, iptv-cz]
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: ${{ github.event.repository.default_branch }}
       - name: Check a bounded batch from Czech IP
@@ -62,7 +62,7 @@ jobs:
         run: python scripts/check_ru_ua.py --confirm-direct-cz --workers 2 --max-channels 120 --budget-seconds 1500
       - name: Retain CZ reports even on failure
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: cz-reports-${{ github.run_id }}-${{ github.run_attempt }}
           path: data/reports/*.json

@@ -2,7 +2,9 @@
 import argparse
 import hashlib
 import json
+import logging
 import os
+import http.client
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -163,6 +165,105 @@ def parse(text):
     return blocks
 
 
+def parse_external(text, source):
+    """Recover individual upstream records; never relax output/local validation."""
+    lines = text.lstrip('\ufeff').splitlines()
+    if not lines or not lines[0].startswith('#EXTM3U'):
+        raise ValueError('Missing source #EXTM3U')
+    blocks, issues, block = [], [], []
+    start, invalid = 0, False
+
+    def reject(line, reason):
+        issues.append({'line': line, 'reason': reason})
+        logging.warning('%s:%s: %s; entry skipped', source, line, reason)
+
+    for number, line in enumerate(lines[1:], 2):
+        if not line.strip():
+            continue
+        if line.startswith('#EXTINF:'):
+            if block:
+                reject(start, 'EXTINF without stream URL')
+            block, invalid = [], False
+            try:
+                # Reuse the strict header/name validator with a synthetic URL.
+                parse('#EXTM3U\n'+line+'\nhttps://validation.invalid/stream\n')
+            except ValueError as error:
+                reject(number, str(error))
+                invalid = True
+                continue
+            block, start = [line], number
+        elif line.startswith('#'):
+            if line.startswith(('#EXT-X-STREAM-INF:', '#EXT-X-TARGETDURATION:')):
+                raise ValueError('HLS media manifest instead of channel playlist')
+            if block:
+                block.append(line)
+        elif invalid:
+            # Do not let an invalid EXTINF donate its URL/options to a neighbour.
+            continue
+        elif not block:
+            reject(number, 'Orphan stream URL')
+        elif not re.match(r'^(https?|rtsp|rtmp|udp)://', line):
+            reject(number, 'Unsupported stream URL scheme or placeholder')
+            block, invalid = [], True
+        else:
+            blocks.append(block+[line])
+            block = []
+    if block:
+        reject(start, 'Truncated channel')
+    if not blocks:
+        raise ValueError('No usable source entries')
+    # A mostly corrupt response is not a usable replacement snapshot.
+    if len(issues) > max(3, (len(blocks)+len(issues)) * .1):
+        raise ValueError('Too many malformed source records')
+    return blocks, issues
+
+
+def cached_metadata(path, source, validate, refresh=False):
+    """Validate before replacing a snapshot; fail if neither copy is usable.
+
+    validate returns (value, canonical_text, diagnostics, entry_count).
+    Network/schema failures may use cache; programming and write errors still fail.
+    """
+    previous = None
+    if path.exists():
+        try:
+            previous = validate(path.read_text(encoding='utf-8-sig'))
+        except (ValueError, UnicodeError) as error:
+            logging.warning('%s: cached snapshot rejected: %s', source, error)
+    record = {'source': source, 'at': now(), 'cache_fallback': False}
+    if refresh:
+        try:
+            with urllib.request.urlopen(source, timeout=30) as response:
+                raw = response.read(32_000_001)
+            if len(raw) > 32_000_000:
+                raise ValueError('Metadata exceeds 32 MB limit')
+            result = validate(raw.decode('utf-8-sig'))
+            if previous and result[3] < previous[3] * .5:
+                raise ValueError('Metadata lost more than half of previous entries')
+        except (OSError, ValueError, UnicodeError, http.client.HTTPException) as error:
+            record.update(refresh_ok=False, error_type=type(error).__name__, reason=str(error))
+            if previous is None:
+                raise ValueError(f'{source}: refresh failed and no valid saved snapshot') from error
+            logging.warning('%s: %s; using last validated snapshot (%s entries)', source, error, previous[3])
+            result = previous
+            record['cache_fallback'] = True
+        else:
+            # I/O failures must propagate rather than be reported as refresh success.
+            atomic(path, result[1])
+            record['refresh_ok'] = True
+    elif previous is not None:
+        result = previous
+    else:
+        raise ValueError(f'{source}: no valid saved snapshot')
+    record.update(entries=result[3], skipped_records=result[2])
+    audit_path = DATA/'metadata-refresh-report.json'
+    audit = json.loads(audit_path.read_text(encoding='utf-8')) if audit_path.exists() else {'sources': {}}
+    audit['sources'][source] = record
+    audit['at'] = now()
+    save_json(audit_path, audit)
+    return result[0]
+
+
 def key(block):
     # Category duplicates in the generated M3U are not new manual streams.
     normalized = [re.sub(r'\s+group-title="[^"]*"', '', block[0])]
@@ -200,12 +301,12 @@ def language_index(refresh=False):
     index, urls = {}, {}
     for lang, url in LANG_URLS.items():
         path = DATA / f'iptv-org-{lang}.m3u'
-        if refresh:
-            with urllib.request.urlopen(url, timeout=30) as response:
-                content = response.read().decode('utf-8-sig')
-            parse(content)  # Never replace a good snapshot with an invalid response.
-            atomic(path, content)
-        for block in parse(path.read_text(encoding='utf-8-sig')):
+        def validate(text):
+            blocks, issues = parse_external(text, url)
+            normalized = '#EXTM3U\n'+'\n'.join(line for block in blocks for line in block)+'\n'
+            parse(normalized)
+            return blocks, normalized, issues, len(blocks)
+        for block in cached_metadata(path, url, validate, refresh):
             channel_id = attrs(block[0]).get('tvg-id', '').split('@')[0]
             if channel_id:
                 index.setdefault(channel_id, set()).add(lang)
@@ -215,14 +316,22 @@ def language_index(refresh=False):
 
 def feed_languages(refresh=False):
     path = DATA / 'iptv-org-feed-languages.json'
-    if refresh:
-        with urllib.request.urlopen(FEEDS_URL, timeout=30) as response:
-            feeds = json.load(response)
-        if not isinstance(feeds, list) or len(feeds) < 1000:
-            raise ValueError('Incomplete feed metadata')
-        projected = {f"{f['channel']}@{f['id']}": f['languages'] for f in feeds}
-        save_json(path, {'source': FEEDS_URL, 'retrieved_at': now(), 'feeds': projected})
-    return json.loads(path.read_text(encoding='utf-8'))['feeds']
+    def validate(text):
+        data = json.loads(text)
+        if isinstance(data, list):
+            if len(data) < 1000 or any(not isinstance(f, dict) or
+                    not isinstance(f.get('channel'), str) or not isinstance(f.get('id'), str) or
+                    not isinstance(f.get('languages'), list) or
+                    any(not isinstance(lang, str) for lang in f['languages']) for f in data):
+                raise ValueError('Incomplete or invalid feed metadata')
+            data = {'source': FEEDS_URL, 'retrieved_at': now(),
+                    'feeds': {f"{f['channel']}@{f['id']}": f['languages'] for f in data}}
+        feeds = data.get('feeds') if isinstance(data, dict) else None
+        if not isinstance(feeds, dict) or len(feeds) < 1000 or any(
+                not isinstance(v, list) or any(not isinstance(lang, str) for lang in v) for v in feeds.values()):
+            raise ValueError('Incomplete or invalid saved feed metadata')
+        return feeds, json_text(data), [], len(feeds)
+    return cached_metadata(path, FEEDS_URL, validate, refresh)
 
 
 def languages(block, index, urls, overrides, feeds=None):

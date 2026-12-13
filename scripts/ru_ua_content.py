@@ -7,14 +7,25 @@ URL = 'https://iptv-org.github.io/api/channels.json'
 
 
 def metadata(data, save, now, refresh=False):
+    from filter_ru_ua import cached_metadata, json_text
     path = data/'iptv-org-content.json'
-    if refresh:
-        with urllib.request.urlopen(URL, timeout=30) as response:
-            channels = json.load(response)
-        if not isinstance(channels, list) or len(channels) < 1000:
-            raise ValueError('Incomplete channel specialization metadata')
-        save(path, project(channels, now()))
-    return json.loads(path.read_text(encoding='utf-8'))['flagged_channels']
+    def validate(text):
+        value = json.loads(text)
+        if isinstance(value, list):
+            if len(value) < 1000 or any(not isinstance(c, dict) or
+                    not isinstance(c.get('id'), str) or not isinstance(c.get('categories', []), list) or
+                    any(not isinstance(x, str) for x in c.get('categories', [])) or
+                    not isinstance(c.get('is_nsfw', False), bool) for c in value):
+                raise ValueError('Incomplete or invalid channel specialization metadata')
+            value = project(value, now())
+        if (not isinstance(value, dict) or not isinstance(value.get('total_channels'), int) or
+                value['total_channels'] < 1000 or not isinstance(value.get('flagged_channels'), dict) or
+                any(not isinstance(c, dict) or not isinstance(c.get('categories', []), list) or
+                    not isinstance(c.get('is_nsfw', False), bool)
+                    for c in value['flagged_channels'].values())):
+            raise ValueError('Incomplete or invalid saved specialization metadata')
+        return value['flagged_channels'], json_text(value), [], value['total_channels']
+    return cached_metadata(path, URL, validate, refresh)
 
 
 def project(channels, retrieved_at):
