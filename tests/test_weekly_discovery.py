@@ -201,6 +201,23 @@ class PublicationTests(unittest.TestCase):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_shared_homepage_does_not_assign_every_stream_to_every_station(self):
+        state={'candidates':{}};db={'channels':{}}
+        method='Exact anonymous HLS published on official broadcaster page'
+        for ident in ['Film.ru','Kids.ru']:
+            v=variant();key=main.stream_key(v['block'])
+            v['sources']=[{'provider':'official broadcaster','url':'https://owner.example/'}]
+            db['channels'][ident]={'variants':{key:v}}
+            state['candidates'][ident]={'variants':{key:{'attestation':{'method':method,'evidence':'https://owner.example/'}}}}
+        weekly.reconcile_shared_pages(state,db)
+        for ident in state['candidates']:
+            source=state['candidates'][ident]['variants'][key]
+            self.assertEqual(weekly.eligible(ident,v,source)[1],'official_stream_identity_unconfirmed')
+        db['channels']['Film.ru']['variants'][key]['sources'].append({'provider':'IPTV-org','url':'https://catalogue.example/film.m3u'})
+        weekly.reconcile_shared_pages(state,db)
+        self.assertFalse(state['candidates']['Film.ru']['variants'][key]['identity_unconfirmed'])
+        self.assertTrue(state['candidates']['Kids.ru']['variants'][key]['identity_unconfirmed'])
+
     def test_channel_missing_from_fresh_sources_is_inventoried_from_main_and_reserve(self):
         old=['#EXTINF:-1 tvg-id="Trofei.ua" group-title="Outdoor",Trofei','https://old.example/trofey.m3u8']
         backup=[old[0],'https://backup.example/trofey.m3u8']

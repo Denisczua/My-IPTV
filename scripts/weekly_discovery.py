@@ -314,6 +314,26 @@ def archived_entries(blocks,db,metadata):
             yield variant['block'],provenance.get('provider','existing reserve'),provenance.get('url','repository:data/main-catalogue.json'),False
 
 
+def independently_mapped(ident,url,db):
+    automatic={'official broadcaster','reviewed official broadcaster','existing reserve'}
+    return any(v['block'][-1]==url and any(s.get('provider') not in automatic for s in v.get('sources',[]))
+               for v in db['channels'].get(ident,{}).get('variants',{}).values())
+
+
+def reconcile_shared_pages(state,db):
+    pages={}
+    method='Exact anonymous HLS published on official broadcaster page'
+    for ident,c in state['candidates'].items():
+        for key,source in c['variants'].items():
+            a=source.get('attestation') or {}
+            if a.get('method')==method:pages.setdefault(a['evidence'],set()).add(ident)
+    for ident,c in state['candidates'].items():
+        for key,source in c['variants'].items():
+            a=source.get('attestation') or {};v=db['channels'].get(ident,{}).get('variants',{}).get(key)
+            if a.get('method')==method and v:
+                source['identity_unconfirmed']=len(pages[a['evidence']])>1 and not independently_mapped(ident,v['block'][-1],db)
+
+
 def discover():
     deadline=time.monotonic()+600
     config=load_json(CONFIG,{});state=load_json(STATE,{'version':1,'candidates':{}})
@@ -394,6 +414,7 @@ def discover():
     # Review all requested fishing identities first, then rotate other official sites.
     ids=list(state['candidates']);priority={i for t in config['hunting_targets'] for i in t['ids']}
     selected=sorted(set(ids)|priority,key=lambda i:(0 if i in priority else 1,state['candidates'].get(i,{}).get('official_checked_at',''),i))[:config['max_official_sites']]
+    website_counts=Counter((urlsplit(c.get('website') or '').hostname,urlsplit(c.get('website') or '').path.rstrip('/')) for c in metadata.channels.values() if c.get('website'))
     for ident in selected:
         if time.monotonic()>deadline:
             processed['official_sites_deferred_by_time']+=len(selected)-len(documents);break
@@ -409,6 +430,9 @@ def discover():
         for page,text in docs:
             urls=re.findall(r'https?[^\s<>"\x27\\]+\.m3u8(?:\?[^\s<>"\x27\\]*)?',html.unescape(text.replace('\\/','/')))
             for url in dict.fromkeys(urls):
+                website=urlsplit(info.get('website') or '')
+                if website_counts[(website.hostname,website.path.rstrip('/'))]>1 and not independently_mapped(ident,url,db):
+                    processed['official_stream_identity_hold']+=1;continue
                 block=[f'#EXTINF:-1 tvg-id="{ident}",{info.get("name",ident)}',url]
                 ingest(block,'official broadcaster',page)
         entry=state['candidates'].get(ident)
@@ -418,8 +442,11 @@ def discover():
                 v=db['channels'][ident]['variants'].get(key)
                 if not v:continue
                 for page,text in docs:
-                    if v['block'][-1] in html.unescape(text.replace('\\/','/')):
+                    website=urlsplit(info.get('website') or '')
+                    shared=website_counts[(website.hostname,website.path.rstrip('/'))]>1
+                    if v['block'][-1] in html.unescape(text.replace('\\/','/')) and (not shared or independently_mapped(ident,v['block'][-1],db)):
                         source['attestation']={'evidence':page,'reviewed_at':common.now(),'method':'Exact anonymous HLS published on official broadcaster page'}
+    reconcile_shared_pages(state,db)
     state['run'].update(sources=source_audit,github_errors=errors,official_sites=documents,
                         official_api_errors=publisher_cache.get('_errors',[]),processed=dict(processed),
                         new_stream_variants=added_streams)
@@ -434,12 +461,13 @@ def probe_rows(db):
     state=load_json(STATE,{'candidates':{}});config=load_json(CONFIG,{'hunting_targets':[]});rows=[]
     for ident,entry in state['candidates'].items():
         for key,source in entry['variants'].items():
-            if source.get('attestation') and key in db['channels'].get(ident,{}).get('variants',{}):
+            if source.get('attestation') and not source.get('identity_unconfirmed') and key in db['channels'].get(ident,{}).get('variants',{}):
                 rows.append((-3 if targeted(ident,entry.get('name',ident),config) else -1,0,ident,key))
     return rows
 
 
 def eligible(ident,variant,source):
+    if source.get('identity_unconfirmed'):return False,'official_stream_identity_unconfirmed',None
     a=source.get('attestation')
     if not a:return False,'open_distribution_unconfirmed',None
     try:age=time.time()-datetime.fromisoformat(a['reviewed_at']).timestamp()
@@ -516,6 +544,7 @@ def replacement_block(old,new):
 
 def publish():
     config=load_json(CONFIG,{});state=load_json(STATE,{'candidates':{},'run':{}});db=main.load()
+    reconcile_shared_pages(state,db)
     policy_path=common.DATA/'personal-policy.json';names_path=common.DATA/'personal-names.json';discoveries_path=common.DATA/'personal-discoveries.json'
     policy=load_json(policy_path,{});names=load_json(names_path,{'names':{}})['names'];discoveries=load_json(discoveries_path,{})
     oled=load_json(common.DATA/'oled-channels.json',{})
@@ -628,7 +657,8 @@ def write_markdown(report):
             'other_spoken_language_confirmed':'подтверждён другой язык',
             'linear_live_stream_unconfirmed':'линейный эфир не подтверждён',
             'required_audio_not_default':'нужная дорожка не выбрана по умолчанию',
-            'duplicate_existing_transport':'тот же поток уже есть под другим идентификатором'}
+            'duplicate_existing_transport':'тот же поток уже есть под другим идентификатором',
+            'official_stream_identity_unconfirmed':'не подтверждено соответствие URL конкретному телеканалу'}
     lines=['# Еженедельный поиск IPTV', '', 'Дата отчёта (UTC): '+report['at'], '',
            f"Основной плейлист: {report['before']} → {report['after']} записей. Новых каналов: {report['main_added']}; замен после повторных сбоев: {report.get('replaced_streams',0)}.",
            f"Дополнительно допущено в персональный OTTPlayer: {report['personal_added']}. Найденный адрес не считается рабочим каналом.", '',
