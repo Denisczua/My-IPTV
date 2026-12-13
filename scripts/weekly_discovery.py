@@ -172,34 +172,40 @@ def official_rutube_streams(docs, metadata, deadline, cache):
                 home=fetch('https://rutube.ru/channel/'+author+'/',3_000_000)
                 feed=json.loads(fetch('https://rutube.ru/api/video/person/'+author+'/?page=1&per_page=20',3_000_000))
                 if not isinstance(feed,dict) or not isinstance(feed.get('results',[]),list):raise ValueError('Invalid publisher feed')
-                ids=re.findall(r'/(?:video|play/embed)/([a-f0-9]{32})',home)
+                # Channel pages list recordings before their pinned live broadcast.
+                # Prioritize the explicit live tab before the bounded video lookups.
+                ids=re.findall(r'/live/video/([a-f0-9]{32})',home)
+                ids+=re.findall(r'/(?:video|play/embed)/([a-f0-9]{32})',home)
                 ids=[r['id'] for r in feed.get('results',[]) if isinstance(r,dict) and r.get('is_livestream') and r.get('id')]+ids
                 host=urlsplit(page).hostname
                 identities=[(ident,c) for ident,c in metadata.channels.items() if c.get('website') and urlsplit(c['website']).hostname==host]
                 for video in list(dict.fromkeys(ids))[:8]:
                     if time.monotonic()>deadline:break
-                    details=json.loads(fetch('https://rutube.ru/api/video/'+video+'/?format=json'))
-                    if not isinstance(details,dict) or not isinstance(details.get('author'),dict):raise ValueError('Invalid live metadata')
-                    title=details.get('title','');normalized=main.normalize(title)
-                    if not re.search(r'прямой эфир|телеканал|24/7|круглосуточ|\blive\b',title,re.I):continue
-                    matches=[]
-                    for ident,c in identities:
-                        score=max([len(main.normalize(n)) for n in [c['name'],*c.get('alt_names',[])] if main.normalize(n) in normalized] or [0])
-                        if score:matches.append((score,ident))
-                    if not matches:continue
-                    matches.sort(reverse=True)
-                    if len(matches)>1 and matches[0][0]==matches[1][0]:continue
-                    if details.get('author',{}).get('id')!=int(author) or details.get('is_official') is not True or details.get('is_paid') is not False or details.get('is_on_air') is not True:continue
-                    if not isinstance(details.get('restrictions',{}),dict):raise ValueError('Invalid region metadata')
-                    countries=details.get('restrictions',{}).get('country',{})
-                    if not isinstance(countries,dict) or any(not isinstance(countries.get(k,[]),list) for k in ('allowed','restricted')):raise ValueError('Invalid region list')
-                    if 'CZ' in countries.get('restricted',[]) or (countries.get('allowed') and 'CZ' not in countries['allowed']):continue
-                    api='https://rutube.ru/api/play/options/'+video+'/?format=json'
-                    player=json.loads(fetch(api))
-                    if not isinstance(player,dict) or not isinstance(player.get('acl_access'),dict) or not isinstance(player.get('live_streams'),dict):raise ValueError('Invalid live player response')
-                    url=personal_sources.public_live_url(details,player,int(author))
-                    found.append((matches[0][1],url,{'evidence':api,'page':page,'reviewed_at':common.now(),
-                        'method':'Anonymous official rights-holder live API; publisher linked by broadcaster website; is_paid=false and CZ allowed'}))
+                    try:
+                        details=json.loads(fetch('https://rutube.ru/api/video/'+video+'/?format=json'))
+                        if not isinstance(details,dict) or not isinstance(details.get('author'),dict):raise ValueError('Invalid live metadata')
+                        title=details.get('title','');normalized=main.normalize(title)
+                        if not re.search(r'прямой эфир|телеканал|24/7|круглосуточ|\blive\b',title,re.I):continue
+                        matches=[]
+                        for ident,c in identities:
+                            score=max([len(main.normalize(n)) for n in [c['name'],*c.get('alt_names',[])] if main.normalize(n) in normalized] or [0])
+                            if score:matches.append((score,ident))
+                        if not matches:continue
+                        matches.sort(reverse=True)
+                        if len(matches)>1 and matches[0][0]==matches[1][0]:continue
+                        if details.get('author',{}).get('id')!=int(author) or details.get('is_official') is not True or details.get('is_paid') is not False or details.get('is_on_air') is not True:continue
+                        if not isinstance(details.get('restrictions',{}),dict):raise ValueError('Invalid region metadata')
+                        countries=details.get('restrictions',{}).get('country',{})
+                        if not isinstance(countries,dict) or any(not isinstance(countries.get(k,[]),list) for k in ('allowed','restricted')):raise ValueError('Invalid region list')
+                        if 'CZ' in countries.get('restricted',[]) or (countries.get('allowed') and 'CZ' not in countries['allowed']):continue
+                        api='https://rutube.ru/api/play/options/'+video+'/?format=json'
+                        player=json.loads(fetch(api))
+                        if not isinstance(player,dict) or not isinstance(player.get('acl_access'),dict) or not isinstance(player.get('live_streams'),dict):raise ValueError('Invalid live player response')
+                        url=personal_sources.public_live_url(details,player,int(author))
+                        found.append((matches[0][1],url,{'evidence':api,'page':page,'reviewed_at':common.now(),
+                            'method':'Anonymous official rights-holder live API; publisher linked by broadcaster website; is_paid=false and CZ allowed'}))
+                    except (OSError,ValueError,Inconclusive,KeyError,http.client.HTTPException) as error:
+                        cache.setdefault('_errors',[]).append({'page':page,'publisher':author,'video':video,'reason':type(error).__name__})
             except (OSError,ValueError,Inconclusive,KeyError,http.client.HTTPException) as error:
                 cache.setdefault('_errors',[]).append({'page':page,'publisher':author,'reason':type(error).__name__})
             result.extend(found)

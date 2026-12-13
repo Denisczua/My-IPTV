@@ -193,10 +193,12 @@ class DiscoveryTests(unittest.TestCase):
                  'is_paid':False,'is_on_air':True,'is_livestream':True,'restrictions':{'country':{'allowed':['CZ']}}}
         player={'acl_access':{'allowed':True},'live_streams':{'hls':[{'is_video':True,'is_audio':True,'is_dvr':False,'url':url}]}}
         def fetch(u,*args):
-            if '/channel/' in u:return '<a href="/video/'+video+'/">live</a>'
+            if '/channel/' in u:
+                return ''.join('<a href="/video/'+str(i).zfill(32)+'/">recording</a>' for i in range(10))+'<a href="/live/video/'+('b'*32)+'/">unavailable</a><a href="/live/video/'+video+'/">live</a>'
             if '/person/' in u:return json.dumps({'results':[]})
             if '/play/options/' in u:return json.dumps(player)
-            return json.dumps(details)
+            if 'b'*32 in u:raise TimeoutError('One unavailable broadcast must not hide another')
+            return json.dumps(details if video in u else {'title':'Recorded episode','author':{'id':42}})
         docs=[('https://owner.example/','<a href="https://rutube.ru/channel/42/">Our channel</a>')]
         with patch.object(weekly,'fetch',side_effect=fetch):
             rows=weekly.official_rutube_streams(docs,metadata,10**20,{})
