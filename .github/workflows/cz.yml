@@ -94,6 +94,7 @@ jobs:
           git add data/main-catalogue.json data/personal-import-report.json
           git add data/weekly-discovery-state.json data/weekly-discovery-report.json data/personal-policy.json data/personal-discoveries.json playlist.m3u docs/WEEKLY-DISCOVERY-REPORT.md
           if [ -f data/playlist-before-weekly-additions.m3u ]; then git add data/playlist-before-weekly-additions.m3u; fi
+          git add playlist-ottplayer.m3u data/ottplayer-retention-policy.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

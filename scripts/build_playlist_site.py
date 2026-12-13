@@ -10,37 +10,6 @@ import subprocess
 from filter_ru_ua import ROOT, attrs, parse
 
 
-def combine_personal(verified, report, candidates):
-    known = report.get('channel_list', [])
-    blocks = parse(verified.decode('utf-8-sig')) if known else []
-    ids = {row['id'].casefold().split('@', 1)[0] for row in known}
-    urls = {block[-1] for block in blocks}
-    additions = []
-    groups = dict(report.get('groups', {}))
-    for block in parse(candidates.decode('utf-8-sig')):
-        metadata = attrs(block[0])
-        ident = metadata['tvg-id'].casefold().split('@', 1)[0]
-        if ident in ids or block[-1] in urls:
-            continue
-        ids.add(ident)
-        urls.add(block[-1])
-        blocks.append(block)
-        group = metadata['group-title']
-        groups[group] = groups.get(group, 0) + 1
-        additions.append({
-            'id': metadata['tvg-id'],
-            'name': block[0].rsplit(',', 1)[-1],
-            'group': group,
-            'status': 'OTTPLAYER_PLAYBACK_PENDING',
-            'regional_availability': 'unknown',
-        })
-    body = ('#EXTM3U\n' + '\n'.join('\n'.join(block) for block in blocks) + '\n').encode()
-    report.update(channels=len(blocks), bytes=len(body), groups=groups,
-                  verified_channels=len(known), candidates=additions,
-                  publication_policy='Keep documented playback evidence and include curated public candidates for OTTPlayer review. Candidate admission is independent of country or IP geolocation.')
-    return body, report
-
-
 def build(source, destination, commit='', require_personal=False):
     raw=source.read_bytes()
     text=raw.decode('utf-8-sig')
@@ -49,8 +18,10 @@ def build(source, destination, commit='', require_personal=False):
         raise ValueError('NUL bytes in M3U')
     if not channels:
         raise ValueError('Empty playlists cannot replace a deployed site')
-    if require_personal and not (source.parent/'data/main-catalogue.json').exists():
-        raise ValueError('Personal catalogue missing; retain previous deployment and URL')
+    protected=None
+    if require_personal or (source.parent/'playlist-ottplayer.m3u').exists():
+        from protected_ottplayer import export
+        protected=export(source.parent)
     digest=hashlib.sha256(raw).hexdigest()
     destination.mkdir(parents=True,exist_ok=True)
     # Both extensions refer to exactly the same bytes/channels/HTTP directives.
@@ -67,20 +38,8 @@ def build(source, destination, commit='', require_personal=False):
     for count in (1000,2000,5000):
         variants[f'diagnostic-{count}.m3u']=('#EXTM3U\n'+'\n'.join('\n'.join(b) for b in channels[:count])+'\n').encode('utf-8')
     optimized_report=None
-    catalogue_path=source.parent/'data/main-catalogue.json'
-    if catalogue_path.exists():
-        from personal_playlist import export
-        catalogue=json.loads(catalogue_path.read_text(encoding='utf-8'))
-        def data(name):return json.loads((source.parent/'data'/name).read_text(encoding='utf-8'))
-        candidate_path = source.parent/'playlist-ottplayer-candidates.m3u'
-        try:
-            optimized,optimized_report=export(catalogue,data('personal-policy.json'),data('personal-names.json')['names'],data('personal-discoveries.json'),data('oled-channels.json'))
-        except ValueError as error:
-            if not candidate_path.exists() or not str(error).startswith('No eligible personal channels:'):
-                raise
-            optimized,optimized_report=b'',{'channel_list': [], 'groups': {}, 'movies': []}
-        if candidate_path.exists():
-            optimized,optimized_report=combine_personal(optimized,optimized_report,candidate_path.read_bytes())
+    if protected is not None:
+        optimized,optimized_report=protected
         variants['playlist-ottplayer.m3u']=optimized
         (destination/'personal-report.json').write_text(json.dumps(optimized_report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     diagnostics={}
@@ -100,7 +59,7 @@ def build(source, destination, commit='', require_personal=False):
 <style>body{font:17px/1.6 system-ui;max-width:760px;margin:60px auto;padding:0 24px}a{color:#145ac1}code{overflow-wrap:anywhere}small{color:#555}</style>
 <h1>My-IPTV</h1><p>Зеркало существующего основного плейлиста. Состав не сокращается и не меняется при публикации.</p>
 <p><a href="playlist.m3u" download>playlist.m3u</a> · <a href="playlist.m3u8" download>тот же файл с расширением .m3u8</a></p>
-<p><a href="playlist-ottplayer.m3u">Персональный OTTPlayer</a> — кино, рыбалка и охота, путешествия и природа, новости Украины и России. Проверенные каналы и открытые кандидаты для просмотра на телевизоре. Проверка кандидатов из определённой страны не требуется.</p>
+<p><a href="playlist-ottplayer.m3u">Основной RU/UA для OTTPlayer</a> — сохранённый полный список. Существующие каналы не удаляются из-за отсутствия новых CZ-проверок; подтверждённые новые каналы добавляются без замены списка кандидатами.</p>
 <p>Проверка объёма: <a href="diagnostic-1000.m3u">1000 каналов</a> · <a href="diagnostic-2000.m3u">2000 каналов</a> · <a href="diagnostic-5000.m3u">5000 каналов</a>.</p>
 <p>Диагностика OTTPlayer: <a href="playlist-simple.m3u">все каналы без глобального EPG</a> · <a href="diagnostic-100.m3u">100 каналов</a> · <a href="diagnostic-100-epg.m3u">100 каналов с исходным EPG</a> · <a href="playlist-simple-crlf.m3u">все каналы без EPG, CRLF</a>. Эти варианты автоматически строятся из основного файла.</p>
 <p>Для OTTPlayer используйте прямой адрес файла в поле ссылки автообновления. Включите автообновление в настройках уже загруженного плейлиста.</p>

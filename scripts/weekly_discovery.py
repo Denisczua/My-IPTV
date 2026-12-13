@@ -551,7 +551,7 @@ def publish():
     try:_,prior=personal.export(db,policy,names,discoveries,oled);old_personal={x['id'] for x in prior['channel_list']}
     except ValueError:old_personal=set()
     original=main.PLAYLIST.read_text(encoding='utf-8-sig');blocks=common.parse(original);metadata=SavedMetadata(db,state)
-    existing,before=baseline_stats(blocks,metadata,config);extra=[];details={};reasons=Counter();main_added=[];approved=[]
+    existing,before=baseline_stats(blocks,metadata,config);extra=[];details={};reasons=Counter();main_added=[];approved=[];approved_blocks=[]
     existing_transports={transport_identity(b) for b in blocks}
     expected=[b[:] for b in blocks];rewritten=original;replaced=[]
     assigned={i for g in policy.get('groups',{}).values() for i in g['ids']}
@@ -611,6 +611,7 @@ def publish():
         record={'url':v['block'][-1],'evidence':a['evidence'],'reviewed_at':a['reviewed_at'],
                 'method':a['method'],'language':lang,'weekly_discovery':True}
         if not any(r['url']==record['url'] for r in discoveries.setdefault(ident,[])):discoveries[ident].append(record)
+        approved_blocks.append(block)
         approved.append(ident);details[ident].update(status='STABLE_CZ',selected_variant=key,language=lang,
                                                     resolution=str(main.latest(v)['media'].get('width'))+'×'+str(main.latest(v)['media'].get('height')))
     updated=rewritten+('' if rewritten.endswith('\n') else '\n')+'\n'.join(line for b in extra for line in b)+('\n' if extra else '')
@@ -645,6 +646,8 @@ def publish():
            policy_path:common.json_text(policy),discoveries_path:common.json_text(discoveries)}
     if extra or replaced:files[common.DATA/'playlist-before-weekly-additions.m3u']=original;files[main.PLAYLIST]=updated
     files[common.ROOT/'docs/WEEKLY-DISCOVERY-REPORT.md']=write_markdown(report)
+    from protected_ottplayer import prepare_append
+    files.update(prepare_append(common.ROOT,approved_blocks))
     common.transaction(files)
     return report
 

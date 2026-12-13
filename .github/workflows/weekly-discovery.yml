@@ -44,6 +44,7 @@ jobs:
           git add data/movie-source-audit.json
           if [ -f data/metadata-refresh-report.json ]; then git add data/metadata-refresh-report.json; fi
           if [ -f data/playlist-before-weekly-additions.m3u ]; then git add data/playlist-before-weekly-additions.m3u; fi
+          git add playlist-ottplayer.m3u data/ottplayer-retention-policy.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
