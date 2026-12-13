@@ -25,6 +25,13 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - uses: actions/cache@v5
+        with:
+          path: |
+            .tools/movie-sources/channels.json
+            .tools/movie-sources/feeds.json
+          key: weekly-public-metadata-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: weekly-public-metadata-${{ runner.os }}-
       - run: python -m unittest discover -s tests -v
       - name: Inventory all categories, GitHub repositories and official broadcasters
         env:
@@ -34,6 +41,8 @@ jobs:
         shell: bash
         run: |
           git add data/main-catalogue.json data/weekly-discovery-state.json data/weekly-discovery-report.json data/personal-policy.json data/personal-discoveries.json playlist.m3u docs/WEEKLY-DISCOVERY-REPORT.md
+          git add data/movie-source-audit.json
+          if [ -f data/metadata-refresh-report.json ]; then git add data/metadata-refresh-report.json; fi
           if [ -f data/playlist-before-weekly-additions.m3u ]; then git add data/playlist-before-weekly-additions.m3u; fi
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Save weekly public IPTV discovery and verified additions'

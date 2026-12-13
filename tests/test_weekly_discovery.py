@@ -185,6 +185,25 @@ class PublicationTests(unittest.TestCase):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_owner_linked_rutube_selects_longest_identity_and_rejects_paid(self):
+        video='a'*32;url='https://bl.rutube.ru/livestream/'+video+'/index.m3u8'
+        metadata=type('M',(),{'channels':{'Hunt.ru':{'name':'Охотник и рыболов','alt_names':[],'website':'https://owner.example/'},
+                    'Fish.ru':{'name':'Рыболов','alt_names':[],'website':'https://owner.example/'}}})()
+        details={'title':'Телеканал Охотник и рыболов — Прямой эфир','author':{'id':42},'is_official':True,
+                 'is_paid':False,'is_on_air':True,'is_livestream':True,'restrictions':{'country':{'allowed':['CZ']}}}
+        player={'acl_access':{'allowed':True},'live_streams':{'hls':[{'is_video':True,'is_audio':True,'is_dvr':False,'url':url}]}}
+        def fetch(u,*args):
+            if '/channel/' in u:return '<a href="/video/'+video+'/">live</a>'
+            if '/person/' in u:return json.dumps({'results':[]})
+            if '/play/options/' in u:return json.dumps(player)
+            return json.dumps(details)
+        docs=[('https://owner.example/','<a href="https://rutube.ru/channel/42/">Our channel</a>')]
+        with patch.object(weekly,'fetch',side_effect=fetch):
+            rows=weekly.official_rutube_streams(docs,metadata,10**20,{})
+        self.assertEqual([(i,u) for i,u,a in rows],[('Hunt.ru',url)])
+        details['is_paid']=True
+        with patch.object(weekly,'fetch',side_effect=fetch):self.assertEqual(weekly.official_rutube_streams(docs,metadata,10**20,{}),[])
+
     def test_source_failure_reconstructs_last_valid_archive(self):
         db={'channels':{'x':{'variants':{'k':{'block':BLOCK,'sources':[{'url':'https://source.example/a.m3u'}]}}}}}
         with patch.object(weekly,'fetch',side_effect=OSError('offline')):

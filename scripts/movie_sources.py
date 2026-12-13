@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import urllib.request
 from urllib.parse import urlsplit
-from filter_ru_ua import ROOT, DATA, atomic, now, parse_external, save_json
+from filter_ru_ua import ROOT, DATA, atomic, now, parse_external, save_json, cached_metadata
 
 CACHE = ROOT / '.tools' / 'movie-sources'
 AUDIT = DATA / 'movie-source-audit.json'
@@ -81,11 +81,13 @@ def refresh():
         records = list(pool.map(fetch_one, requested+discovered))
     # Complete metadata for identity, genre and language; never truncate silently.
     for name in ('channels', 'feeds'):
-        raw, _, _ = download(f'https://iptv-org.github.io/api/{name}.json')
-        values = json.loads(raw)
-        if not isinstance(values, list) or len(values) < 1000:
-            raise ValueError('Incomplete IPTV-org metadata')
-        atomic(CACHE / f'{name}.json', raw.decode('utf-8-sig'))
+        def validate(text):
+            values=json.loads(text)
+            required=('id','name') if name=='channels' else ('channel','id','languages')
+            if not isinstance(values,list) or len(values)<1000 or any(not isinstance(v,dict) or any(k not in v for k in required) for v in values):
+                raise ValueError('Incomplete IPTV-org metadata')
+            return values,json.dumps(values,ensure_ascii=False),[],len(values)
+        cached_metadata(CACHE/f'{name}.json',f'https://iptv-org.github.io/api/{name}.json',validate,True)
     audit = {'at': now(), 'documentation': docs, 'sources': records,
              'providers_available': len({r['provider'] for r in records if r['ok']} & {p['name'] for p in config['providers']}),
              'entries_downloaded': sum(r.get('entries', 0) for r in records if r['ok'])}

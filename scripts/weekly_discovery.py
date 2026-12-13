@@ -10,6 +10,8 @@ from datetime import datetime, timezone
 import hashlib
 import html
 import http.client
+import gzip
+import io
 import json
 import os
 from pathlib import Path
@@ -69,6 +71,8 @@ def fetch(url, limit=8_000_000):
     opener=urllib.request.build_opener(urllib.request.ProxyHandler({}),PublicRedirect())
     with opener.open(urllib.request.Request(url,headers={'User-Agent':'My-IPTV-Weekly/1.0'}),timeout=12) as r:
         raw=r.read(limit+1)
+        if r.headers.get('Content-Encoding','').strip().lower()=='gzip':
+            with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:raw=stream.read(limit+1)
     if len(raw)>limit:raise ValueError('Public document exceeds bounded size')
     return raw.decode('utf-8-sig')
 
@@ -97,6 +101,15 @@ def category(ident, info, name, config):
     target=targeted(ident,name,config)
     if target:return target.get('category','Охота и рыбалка')
     kinds=set(info.get('categories',[]));n=name.casefold()
+    source_group=info.get('_source_group','').casefold()
+    if re.search(r'регион|regional|местные|локальные',source_group):return 'Региональные'
+    if not kinds:
+        source_map=[(r'кино|сериал|movies|series|cinema','Кино и сериалы'),(r'спорт|sport','Спорт'),
+                    (r'музык|music','Музыка'),(r'детск|kids|children','Детские'),
+                    (r'документ|documentary','Документальные'),(r'познав|education','Познавательные'),
+                    (r'кулинар|cooking','Кулинария'),(r'новост|news','Новости')]
+        for pattern,value in source_map:
+            if re.search(pattern,source_group):return value
     if kinds & {'movies','series','comedy','classic'}:return 'Кино и сериалы'
     if 'outdoor' in kinds and re.search(r'рыбал|рыбол|охот|fish|hunt|chasse|p[eê]che',n):return 'Охота и рыбалка'
     if re.search(r'живот|природ|nature|animal|wildlife',n) or 'outdoor' in kinds:return 'Природа и животные'
@@ -135,12 +148,62 @@ def official_documents(ident, info):
     try:
         text=fetch(url,2_000_000);docs=[(url,text)];host=urlsplit(url).hostname
         links=[urljoin(url,html.unescape(x)) for x in re.findall(r'href=["\x27]([^"\x27]+)',text)]
-        live=[x for x in dict.fromkeys(links) if urlsplit(x).hostname==host and re.search(r'live|online|эфир|broadcast|watch',x,re.I)]
+        live=[x for x in dict.fromkeys(links) if urlsplit(x).hostname==host
+              and not re.search(r'\.(?:css|js|jpg|png|svg|pdf)(?:\?|$)',x,re.I)
+              and re.search(r'/(?:live|livestream|online|эфир|broadcast|watch)(?:[/.?_-]|$)',x,re.I)]
         for link in live[:2]:
             try:docs.append((link,fetch(link,2_000_000)))
             except (OSError,ValueError,Inconclusive,http.client.HTTPException):pass
         return docs,'official_documents_checked'
     except (OSError,ValueError,Inconclusive,http.client.HTTPException):return [],'official_website_unavailable'
+
+
+def official_rutube_streams(docs, metadata, deadline, cache):
+    """Follow only publishers linked by a broadcaster; never arbitrary uploads."""
+    import personal_sources
+    result=[]
+    for page,text in docs:
+        for author in set(re.findall(r'rutube\.ru/channel/(\d+)',text)):
+            if author in cache:
+                result.extend(cache[author]);continue
+            found=[];cache[author]=found
+            if time.monotonic()>deadline:continue
+            try:
+                home=fetch('https://rutube.ru/channel/'+author+'/',3_000_000)
+                feed=json.loads(fetch('https://rutube.ru/api/video/person/'+author+'/?page=1&per_page=20',3_000_000))
+                if not isinstance(feed,dict) or not isinstance(feed.get('results',[]),list):raise ValueError('Invalid publisher feed')
+                ids=re.findall(r'/(?:video|play/embed)/([a-f0-9]{32})',home)
+                ids=[r['id'] for r in feed.get('results',[]) if isinstance(r,dict) and r.get('is_livestream') and r.get('id')]+ids
+                host=urlsplit(page).hostname
+                identities=[(ident,c) for ident,c in metadata.channels.items() if c.get('website') and urlsplit(c['website']).hostname==host]
+                for video in list(dict.fromkeys(ids))[:8]:
+                    if time.monotonic()>deadline:break
+                    details=json.loads(fetch('https://rutube.ru/api/video/'+video+'/?format=json'))
+                    if not isinstance(details,dict) or not isinstance(details.get('author'),dict):raise ValueError('Invalid live metadata')
+                    title=details.get('title','');normalized=main.normalize(title)
+                    if not re.search(r'прямой эфир|телеканал|24/7|круглосуточ|\blive\b',title,re.I):continue
+                    matches=[]
+                    for ident,c in identities:
+                        score=max([len(main.normalize(n)) for n in [c['name'],*c.get('alt_names',[])] if main.normalize(n) in normalized] or [0])
+                        if score:matches.append((score,ident))
+                    if not matches:continue
+                    matches.sort(reverse=True)
+                    if len(matches)>1 and matches[0][0]==matches[1][0]:continue
+                    if details.get('author',{}).get('id')!=int(author) or details.get('is_official') is not True or details.get('is_paid') is not False or details.get('is_on_air') is not True:continue
+                    if not isinstance(details.get('restrictions',{}),dict):raise ValueError('Invalid region metadata')
+                    countries=details.get('restrictions',{}).get('country',{})
+                    if not isinstance(countries,dict) or any(not isinstance(countries.get(k,[]),list) for k in ('allowed','restricted')):raise ValueError('Invalid region list')
+                    if 'CZ' in countries.get('restricted',[]) or (countries.get('allowed') and 'CZ' not in countries['allowed']):continue
+                    api='https://rutube.ru/api/play/options/'+video+'/?format=json'
+                    player=json.loads(fetch(api))
+                    if not isinstance(player,dict) or not isinstance(player.get('acl_access'),dict) or not isinstance(player.get('live_streams'),dict):raise ValueError('Invalid live player response')
+                    url=personal_sources.public_live_url(details,player,int(author))
+                    found.append((matches[0][1],url,{'evidence':api,'page':page,'reviewed_at':common.now(),
+                        'method':'Anonymous official rights-holder live API; publisher linked by broadcaster website; is_paid=false and CZ allowed'}))
+            except (OSError,ValueError,Inconclusive,KeyError,http.client.HTTPException) as error:
+                cache.setdefault('_errors',[]).append({'page':page,'publisher':author,'reason':type(error).__name__})
+            result.extend(found)
+    return result
 
 
 def repository_sources(config, state, deadline=None):
@@ -216,7 +279,7 @@ def baseline_stats(blocks, metadata, config):
     counts=Counter();ids=set()
     for block in blocks:
         ident=metadata.identity(block);ids.add(ident)
-        info=metadata.channels.get(ident,{})
+        info={**metadata.channels.get(ident,{}),'_source_group':common.attrs(block[0]).get('group-title','')}
         counts[category(ident,info,main.name_of(block),config)]+=1
     return ids,dict(counts)
 
@@ -229,6 +292,13 @@ def discover():
     blocks=common.parse(main.PLAYLIST.read_text(encoding='utf-8-sig'))
     existing,before=baseline_stats(blocks,metadata,config)
     state['run']={'at':common.now(),'before':before,'before_total':len(blocks),'existing_ids':sorted(existing)}
+    for entry in state['candidates'].values():entry['deferred_variants']=[]
+    try:
+        published=json.loads(fetch('https://denisczua.github.io/My-IPTV/personal-report.json',2_000_000))
+        state['run']['before_personal_ids']=[r['id'] for r in published['channel_list']]
+        state['run']['before_personal_groups']=published['groups']
+    except (OSError,ValueError,KeyError,Inconclusive,http.client.HTTPException):
+        state['run']['personal_baseline_unavailable']=True
     discoveries=load_json(common.DATA/'personal-discoveries.json',{})
     sources=[(s['provider'],s['url']) for s in audit['sources']]
     extra,errors=repository_sources(config,state,deadline)
@@ -236,7 +306,7 @@ def discover():
     for provider,url in extra:permanent.setdefault(url,{'provider':provider,'first_seen':common.now(),'checked_at':''})
     rotated=sorted(permanent,key=lambda u:permanent[u].get('checked_at',''))[:50]
     sources=list(dict.fromkeys(sources+[(permanent[u]['provider'],u) for u in rotated]))
-    documents={};source_audit=[];processed=Counter();added_streams=0
+    documents={};source_audit=[];processed=Counter();added_streams=0;publisher_cache={}
 
     def ingest(block,provider,url):
         nonlocal added_streams
@@ -244,7 +314,7 @@ def discover():
         try:
             if not safe_transport(block):processed['credential_or_transport_hold']+=1;return
         except (ValueError,TypeError,Inconclusive):processed['credential_or_transport_hold']+=1;return
-        ident=metadata.identity(block);info=metadata.channels.get(ident,{})
+        ident=metadata.identity(block);info={**metadata.channels.get(ident,{}),'_source_group':common.attrs(block[0]).get('group-title','')}
         described=metadata.describe(block,ident)
         if described['adult_specialization'] or info.get('is_nsfw'):
             processed['specialization_hold']+=1;return
@@ -253,15 +323,16 @@ def discover():
         if not (langs & {'rus','ukr'} or target or not langs):
             processed['other_language_metadata_review']+=1;return
         key=main.stream_key(block);known=key in db['channels'].get(ident,{}).get('variants',{})
-        priority_source=target is not None or provider in ('official broadcaster','reviewed official broadcaster')
-        if not known and added_streams>=config['max_new_streams'] and not priority_source:
-            processed['deferred_by_run_budget']+=1;return
-        ident,key=main.add(db,metadata,block,provider,url)
-        added_streams+=not known;processed['duplicate_transport']+=known
         entry=state['candidates'].setdefault(ident,{'variants':{},'first_seen':common.now()})
         entry.update(name=info.get('name',described['name']),category=category(ident,info,main.name_of(block),config),
                      languages=sorted(langs),last_seen=common.now(),already_in_main=ident in existing,
                      alt_names=info.get('alt_names',[]))
+        priority_source=target is not None or provider in ('official broadcaster','reviewed official broadcaster')
+        if not known and added_streams>=config['max_new_streams'] and not priority_source:
+            if key not in entry.setdefault('deferred_variants',[]):entry['deferred_variants'].append(key)
+            processed['deferred_by_run_budget']+=1;return
+        ident,key=main.add(db,metadata,block,provider,url)
+        added_streams+=not known;processed['duplicate_transport']+=known
         v=db['channels'][ident]['variants'][key]
         attestation=reviewed_source(ident,v,discoveries)
         old=entry['variants'].get(key,{})
@@ -289,6 +360,11 @@ def discover():
             processed['official_sites_deferred_by_time']+=len(selected)-len(documents);break
         info=metadata.channels.get(ident,{})
         docs,reason=official_documents(ident,info);documents[ident]=reason
+        for channel,url,attestation in official_rutube_streams(docs,metadata,deadline,publisher_cache):
+            block=[f'#EXTINF:-1 tvg-id="{channel}",{metadata.channels[channel]["name"]}',url]
+            ingest(block,'official broadcaster',attestation['evidence'])
+            key=main.stream_key(block)
+            if key in state['candidates'].get(channel,{}).get('variants',{}):state['candidates'][channel]['variants'][key]['attestation']=attestation
         # An exact anonymous HLS address embedded by the broadcaster is an eligible
         # source for CZ testing. Repository licences alone never grant this status.
         for page,text in docs:
@@ -305,7 +381,8 @@ def discover():
                 for page,text in docs:
                     if v['block'][-1] in html.unescape(text.replace('\\/','/')):
                         source['attestation']={'evidence':page,'reviewed_at':common.now(),'method':'Exact anonymous HLS published on official broadcaster page'}
-    state['run'].update(sources=source_audit,github_errors=errors,official_sites=documents,processed=dict(processed),
+    state['run'].update(sources=source_audit,github_errors=errors,official_sites=documents,
+                        official_api_errors=publisher_cache.get('_errors',[]),processed=dict(processed),
                         new_stream_variants=added_streams)
     common.transaction({main.STATE:common.json_text(db),STATE:common.json_text(state)})
     report=publish()
@@ -417,6 +494,7 @@ def publish():
             ok,reason,lang=eligible(ident,v,source)
             if ok:choices.append((main.quality(v),key,v,source,lang))
             else:why[reason]+=1
+        if entry.get('deferred_variants'):why['deferred_by_run_budget']+=len(entry['deferred_variants'])
         details[ident]={'name':entry['name'],'category':entry['category'],'variants':len(entry['variants']),
                         'reasons':dict(why),'already_in_main':ident in existing}
         if not choices:reasons.update(why);continue
@@ -473,7 +551,8 @@ def publish():
     run=state.setdefault('run',{})
     run['main_added_ids']=sorted(set(run.get('main_added_ids',[]))|set(main_added))
     run['main_replaced_ids']=sorted(set(run.get('main_replaced_ids',[]))|set(replaced))
-    run['personal_added_ids']=sorted(set(run.get('personal_added_ids',[]))|(new_personal-old_personal))
+    personal_baseline=set(run.get('before_personal_ids',old_personal))
+    run['personal_added_ids']=sorted(set(run.get('personal_added_ids',[]))|(new_personal-personal_baseline))
     per_category={c:{'before':run.get('before',before).get(c,0),'found':0,'added':0,'replaced':0,'personal_added':0,'reasons':{}} for c in CATEGORIES}
     for ident,row in details.items():
         stat=per_category.setdefault(row['category'],{'before':0,'found':0,'added':0,'personal_added':0,'reasons':{}})
@@ -483,6 +562,7 @@ def publish():
             'main_added':len(run['main_added_ids']),'added_this_publication':len(main_added),
             'replaced_streams':len(run['main_replaced_ids']),'personal_added':len(run['personal_added_ids']),'approved_cz_channels':len(approved),
             'sources':state.get('run',{}).get('sources',[]),'github_errors':state.get('run',{}).get('github_errors',[]),
+            'official_api_errors':state.get('run',{}).get('official_api_errors',[]),
             'processed':state.get('run',{}).get('processed',{}),'categories':per_category,'channels':details,
             'hunting_targets':{t['name']:{'channels':{i:details[i] for i in t['ids'] if i in details},
                 'official_sites':{i:state.get('run',{}).get('official_sites',{}).get(i,'not_checked_this_run') for i in t['ids']},
