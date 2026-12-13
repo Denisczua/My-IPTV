@@ -290,6 +290,19 @@ def baseline_stats(blocks, metadata, config):
     return ids,dict(counts)
 
 
+def archived_entries(blocks,db,metadata):
+    seen=set()
+    for block in blocks:
+        seen.add((metadata.identity(block),main.stream_key(block)))
+        yield block,'existing main playlist','repository:playlist.m3u',True
+    for ident,ch in list(db['channels'].items()):
+        for key,variant in list(ch['variants'].items()):
+            if (ident,key) in seen:continue
+            seen.add((ident,key))
+            provenance=next(iter(variant.get('sources',[])),{})
+            yield variant['block'],provenance.get('provider','existing reserve'),provenance.get('url','repository:data/main-catalogue.json'),False
+
+
 def discover():
     deadline=time.monotonic()+600
     config=load_json(CONFIG,{});state=load_json(STATE,{'version':1,'candidates':{}})
@@ -352,6 +365,12 @@ def discover():
         source_audit.append(record)
         if url in permanent:permanent[url]['checked_at']=common.now()
         for block in entries:ingest(block,provider,url)
+    # A channel can disappear from this week's external lists while its previous
+    # URL is still in our original playlist or reserve. Inventory those records
+    # too, without downloading them again or discarding their playback history.
+    for block,provider,url,is_main in archived_entries(blocks,db,metadata):
+        processed['existing_playlist_records' if is_main else 'reserve_records']+=1
+        ingest(block,provider,url)
     # Existing verified broadcaster adapters are permanent sources too, including
     # official guest live streams absent from third-party catalogues this week.
     for ident,ch in list(db['channels'].items()):

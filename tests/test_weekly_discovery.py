@@ -185,6 +185,19 @@ class PublicationTests(unittest.TestCase):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_channel_missing_from_fresh_sources_is_inventoried_from_main_and_reserve(self):
+        old=['#EXTINF:-1 tvg-id="Trofei.ua" group-title="Outdoor",Trofei','https://old.example/trofey.m3u8']
+        backup=[old[0],'https://backup.example/trofey.m3u8']
+        key=main.stream_key(old);other=main.stream_key(backup)
+        db={'channels':{'Trofei.ua':{'variants':{key:{'block':old,'history':[{'result':'ok'}]},
+            other:{'block':backup,'sources':[{'provider':'archived broadcaster','url':'https://owner.example/'}]}}}}}
+        metadata=type('M',(),{'identity':lambda self,b:'Trofei.ua'})()
+        original=json.dumps(db,sort_keys=True)
+        rows=list(weekly.archived_entries([old],db,metadata))
+        self.assertEqual([r[0] for r in rows],[old,backup])
+        self.assertEqual(rows[1][1:3],('archived broadcaster','https://owner.example/'))
+        self.assertEqual(json.dumps(db,sort_keys=True),original)
+
     def test_owner_linked_rutube_selects_longest_identity_and_rejects_paid(self):
         video='a'*32;url='https://bl.rutube.ru/livestream/'+video+'/index.m3u8'
         metadata=type('M',(),{'channels':{'Hunt.ru':{'name':'Охотник и рыболов','alt_names':[],'website':'https://owner.example/'},
