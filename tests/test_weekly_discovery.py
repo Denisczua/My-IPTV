@@ -83,6 +83,13 @@ class AdmissionTests(unittest.TestCase):
         for h in v['history']:h['media'].update(width=720,height=576)
         self.assertTrue(weekly.eligible('New.ua',v,SOURCE)[0])
 
+    def test_signed_official_guest_cdn_is_distinct_from_subscription_credentials(self):
+        block=[BLOCK[0],'https://owner.example/live.m3u8?entity=live&id=396&sign=public-guest-lease']
+        self.assertFalse(weekly.safe_transport(block))
+        self.assertTrue(weekly.safe_transport(block,public_guest=True))
+        for suffix in ['&password=secret','&access_token=secret','&username=user']:
+            self.assertFalse(weekly.safe_transport([block[0],block[-1]+suffix],public_guest=True))
+
     def test_decoded_vod_is_not_a_television_channel(self):
         v=variant();v['history'][-1]['hls_live']=False
         self.assertEqual(weekly.eligible('New.ua',v,SOURCE)[1],'linear_live_stream_unconfirmed')

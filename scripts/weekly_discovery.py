@@ -42,7 +42,7 @@ def load_json(path, default):
     return json.loads(path.read_text(encoding='utf-8')) if path.exists() else default
 
 
-def safe_transport(block):
+def safe_transport(block, public_guest=False):
     url, headers = connection(block)
     p = urlsplit(url)
     if p.scheme not in ('http','https') or not p.hostname or p.username or p.password:
@@ -50,6 +50,9 @@ def safe_transport(block):
     if re.search(r'\.(?:mp4|mkv|webm|mov|avi|mp3|wav|flac)$',p.path,re.I):return False
     sensitive = {'username','password','token','access_token','auth','key','session','secret',
                  'wmsauthsign','signature','sign','expires'}
+    # Official anonymous players can issue signed CDN URLs without a login.
+    # Permit those leases only after exact official-source verification.
+    if public_guest:sensitive-= {'signature','sign','expires'}
     if sensitive.intersection(k.lower() for k in parse_qs(p.query)):
         return False
     if any(k.lower() in ('authorization','cookie','proxy-authorization') for k in headers):
@@ -339,9 +342,12 @@ def discover():
         nonlocal added_streams
         processed['records']+=1
         try:
-            if not safe_transport(block):processed['credential_or_transport_hold']+=1;return
+            ident=metadata.identity(block)
+            attestation=reviewed_source(ident,{'block':block},discoveries)
+            guest=bool(attestation) or provider in ('official broadcaster','reviewed official broadcaster')
+            if not safe_transport(block,public_guest=guest):processed['credential_or_transport_hold']+=1;return
         except (ValueError,TypeError,Inconclusive):processed['credential_or_transport_hold']+=1;return
-        ident=metadata.identity(block);info={**metadata.channels.get(ident,{}),'_source_group':common.attrs(block[0]).get('group-title','')}
+        info={**metadata.channels.get(ident,{}),'_source_group':common.attrs(block[0]).get('group-title','')}
         described=metadata.describe(block,ident)
         if described['adult_specialization'] or info.get('is_nsfw'):
             processed['specialization_hold']+=1;return
