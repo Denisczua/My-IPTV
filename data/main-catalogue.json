@@ -20828,12 +20828,12 @@
     "sha256": "01b37e8dfc14c6911f6a0265294dfea00f2afff741d1c168ca6d3602e5486792"
   },
   "scan": {
-    "at": "2026-12-13T15:29:21.221106+00:00",
+    "at": "2026-12-13T15:38:08.053792+00:00",
     "before_entries": 10416,
     "before_identities": 10415,
     "sources_processed": 17,
     "providers_available": 5,
-    "source_entries": 86647,
+    "source_entries": 86800,
     "movie_candidate_rows": 6051,
     "primary_available": true
   },
@@ -437996,6 +437996,34 @@
               "provider": "IPTV-ORG",
               "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "7d129df0910a6511feb36bea14ec04d10b7c42dbcd105fefc876706017398b3d": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"MBCMax.sa@SD\" tvg-name=\"MBC Max\" tvg-country=\"SA\" tvg-language=\"Arabic;English\" tvg-logo=\"https://i.imgur.com/A02CptP.png\" group-title=\"Saudi Arabia\" x-tier=\"community\" x-status=\"verified\" x-quality=\"1080p\",MBC Max",
+            "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Measured 1080p\""
             }
           ],
           "existing": false,
@@ -905406,6 +905434,34 @@
               "provider": "IPTV-ORG",
               "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "fee0751a0d14b538af0acff7935ecdc62d88b4f4e313c578aedac829b072a28a": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FreeTVMoviesFeelGood.il@SD\" tvg-name=\"FreeTV Movies Feel Good\" tvg-country=\"IL\" tvg-language=\"English;French;Hebrew\" tvg-logo=\"https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png\" group-title=\"Israel\" x-tier=\"community\" x-status=\"verified\" x-quality=\"1080p\",FreeTV Movies Feel Good",
+            "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Measured 1080p\""
             }
           ],
           "existing": false,
