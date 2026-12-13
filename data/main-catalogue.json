@@ -134895,6 +134895,62 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "0dbc231c57ad8e1178926be09978898b231a49ff5e8d9f91ecf62cff433fa49b"
+            },
+            {
+              "at": "2026-12-13T15:46:48.092357+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1293444,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 2464683,
+                "audio_bitrate": 130301,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.569
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.893,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.47,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9898432493209839,
+                "speech_seconds": 17.99,
+                "characters": 180,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0e818d094e8b20e8be2afa35379b048c0857eccca6ba029628a5944ef428ea64"
             }
           ],
           "sources": [
@@ -176893,6 +176949,16 @@
               "elapsed_seconds": 10.04,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "9fff73762563b9d0aca5baf3e1a9ef7445f03889055a851fab0f1eca65f177af"
+            },
+            {
+              "at": "2026-12-13T15:45:58.356439+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.038,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "12e34955960486077819906b2662705f91e8da8499606a045a782d05b6089c9e"
             }
           ],
           "sources": [
@@ -176944,7 +177010,7 @@
           ],
           "existing": true,
           "rights_evidence": "",
-          "status": "UNKNOWN_CZ",
+          "status": "OFFLINE",
           "audio_reviews": []
         },
         "5edd36e0f2e03bdadfc0ed75682eed12be7d00e96aaf0ef7eb944593d0374bab": {
@@ -176972,6 +177038,16 @@
               "elapsed_seconds": 10.04,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "9fff73762563b9d0aca5baf3e1a9ef7445f03889055a851fab0f1eca65f177af"
+            },
+            {
+              "at": "2026-12-13T15:45:58.356439+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.038,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "12e34955960486077819906b2662705f91e8da8499606a045a782d05b6089c9e"
             }
           ],
           "sources": [
@@ -176988,7 +177064,7 @@
           ],
           "existing": false,
           "rights_evidence": "",
-          "status": "UNKNOWN_CZ",
+          "status": "OFFLINE",
           "audio_reviews": []
         },
         "0a9d74d7e24efecb41f54918779adea1dc5b43bbfd51c7a96bd65356943546d6": {
@@ -177016,6 +177092,16 @@
               "elapsed_seconds": 10.04,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "9fff73762563b9d0aca5baf3e1a9ef7445f03889055a851fab0f1eca65f177af"
+            },
+            {
+              "at": "2026-12-13T15:45:58.356439+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.038,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "12e34955960486077819906b2662705f91e8da8499606a045a782d05b6089c9e"
             }
           ],
           "sources": [
@@ -177027,7 +177113,7 @@
           ],
           "existing": false,
           "rights_evidence": "",
-          "status": "UNKNOWN_CZ",
+          "status": "OFFLINE",
           "audio_reviews": []
         },
         "5a73a1bbd6292b343f771ccc7f4931d4923a058ab14d5a826da1281dac1f0fcc": {
@@ -177055,6 +177141,16 @@
               "elapsed_seconds": 10.045,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "85ed084c248e3a16229cea9ec5a4e03cce3bcac8382e9a56bb502e0994a7b3a4"
+            },
+            {
+              "at": "2026-12-13T15:46:48.088730+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.037,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "6ef04917b070cea19295da4fe1d91afadcfa9ebdda75b6fdc0e9e06b9016e71e"
             }
           ],
           "sources": [
@@ -177066,7 +177162,7 @@
           ],
           "existing": false,
           "rights_evidence": "",
-          "status": "UNKNOWN_CZ",
+          "status": "OFFLINE",
           "audio_reviews": []
         },
         "feaa9d9836691b8e09496bea0088324634154d321fd068671e8442d05d456eae": {
@@ -177094,6 +177190,16 @@
               "elapsed_seconds": 10.034,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "b9ee11cbe48bda73716d587153340f9ad91282f09bcbc6d6d8dca34dc6f59393"
+            },
+            {
+              "at": "2026-12-13T15:47:42.433834+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.039,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "7873529c512769e3e24c78010941c45fd4b4bee7ed996480e02911e3b8a7ef7e"
             }
           ],
           "sources": [
@@ -177105,7 +177211,7 @@
           ],
           "existing": false,
           "rights_evidence": "",
-          "status": "UNKNOWN_CZ",
+          "status": "OFFLINE",
           "audio_reviews": []
         }
       },
@@ -235643,6 +235749,62 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8ae93710a3a96a858354a91a0418fa00d076c99c9558de42c6c668ab00b504ad"
+            },
+            {
+              "at": "2026-12-13T15:45:58.356702+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1765642,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 4545883,
+                "audio_bitrate": 130243,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.4
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.643,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 29.5,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9909171462059021,
+                "speech_seconds": 19.76,
+                "characters": 358,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3fabbe6dba8fae12427d5305a37e1740f954bb80398bec6ba527c726ea163ebf"
             }
           ],
           "sources": [
@@ -235669,9 +235831,12 @@
           ],
           "existing": false,
           "rights_evidence": "https://rutube.ru/api/play/options/0ed0696149c131d3a7349372d730d4e6/?format=json",
-          "status": "UNKNOWN_CZ",
+          "status": "STABLE_CZ",
           "audio_reviews": [],
-          "was_stable": true
+          "was_stable": true,
+          "weekly_languages": [
+            "rus"
+          ]
         }
       },
       "groups": [],
@@ -492881,6 +493046,61 @@
               },
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "ce12da6bd8fe685a4a3b3f4b3cc9e45f73d568f4af0d4508b503df3d2639ad91"
+            },
+            {
+              "at": "2026-12-13T15:48:44.334505+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1409383,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 5818296,
+                "audio_bitrate": 130995,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.739
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 2.18,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.682,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.4845951795578003,
+                "speech_seconds": 37.92,
+                "characters": 10,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "9977a153d1c80b6459a7c5be8033aa13a840d7d31fb5528cea8cd2b912c8fc8b"
             }
           ],
           "sources": [
@@ -492907,9 +493127,12 @@
           ],
           "existing": false,
           "rights_evidence": "https://rutube.ru/api/play/options/4965b7b928c4a143d708ab424be01d37/?format=json",
-          "status": "UNKNOWN_CZ",
+          "status": "STABLE_CZ",
           "audio_reviews": [],
-          "was_stable": true
+          "was_stable": true,
+          "weekly_languages": [
+            "rus"
+          ]
         }
       },
       "groups": [],
@@ -730199,7 +730422,64 @@
             "#EXTINF:-1 tvg-id=\"Ohotnikirybolov.ru\",Ohotnik i rybolov",
             "https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=SfnrKVygbkjgdXS6OP0Nlw&e=2097176646&scheme=https"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-12-13T15:49:47.900148+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1268747,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 5127467,
+                "audio_bitrate": 129940,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.817
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 2.335,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1172,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.04266699999999979,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.393,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9946838021278381,
+                "speech_seconds": 20.01,
+                "characters": 131,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "eeb68135048a7e7199f319f025f2800b14a8f8035f93d7b95f00a7143234a54e"
+            }
+          ],
           "sources": [
             {
               "provider": "official broadcaster",
@@ -942496,6 +942776,61 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8d31ae342ff2f19ab4dc46e3c69e0f405ae1c31e877340721537de8c0e5e4200"
+            },
+            {
+              "at": "2026-12-13T15:47:42.433422+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 914856,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 6126739,
+                "audio_bitrate": 130987,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 3.427
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 4.092,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 37.907,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9896223545074463,
+                "speech_seconds": 3.0,
+                "characters": 36,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3a6e5fe0122222f032f2eb1f581a5b583c44611deec5cd3336a4ad9f6c01586e"
             }
           ],
           "sources": [
@@ -942522,9 +942857,12 @@
           ],
           "existing": false,
           "rights_evidence": "https://rutube.ru/api/play/options/3b7d1499da9396462bfd17282d758d30/?format=json",
-          "status": "UNKNOWN_CZ",
+          "status": "STABLE_CZ",
           "audio_reviews": [],
-          "was_stable": true
+          "was_stable": true,
+          "weekly_languages": [
+            "rus"
+          ]
         }
       },
       "groups": [],
@@ -989840,7 +990178,24 @@
             "#EXTINF:-1 tvg-id=\"ANTENNA2000sMovies.ru\",ANTENNA 2000s Movies",
             "https://hls-01-gpm.hostingradio.ru/energyfm7/playlist.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-12-13T15:48:44.330987+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 287813,
+              "hls_live": true,
+              "download_bytes_per_second": 238981,
+              "reason": "Video or audio stream missing",
+              "http_status": null,
+              "elapsed_seconds": 3.686,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "53ce56f2d10eee298baf1c9cb704f5a830ad170db7e2ecf69ebc2971a2a3828e"
+            }
+          ],
           "sources": [
             {
               "provider": "official broadcaster",
@@ -989966,7 +990321,24 @@
             "#EXTINF:-1 tvg-id=\"ANTENNA2000sMovies.ru\",ANTENNA 2000s Movies",
             "https://hls-01-retro.emgsound.ru/12/playlist.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-12-13T15:49:47.900365+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 262260,
+              "hls_live": true,
+              "download_bytes_per_second": 166230,
+              "reason": "Video or audio stream missing",
+              "http_status": null,
+              "elapsed_seconds": 4.435,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "e54e3c84155b927d14bd1afff39ead94a8a358b645e1b0b33f5a502fd0308abc"
+            }
+          ],
           "sources": [
             {
               "provider": "official broadcaster",
