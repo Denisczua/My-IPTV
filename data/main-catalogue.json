@@ -10414,7 +10414,10 @@
     "WeatherSpy.au": "095a2f7cdb2eda48190dab4aa9b9b5dafb868fc916151561a89951ac4432b722",
     "WeatherSpy.in": "7b10d07758b4cad3bcce5553dfe43632ffe44c10f86c0538f3618d498f431c71",
     "WeatherSpy.mx": "75fc58f7be5953b6ee7f8ba1480405eaabdb2b8439fcd392a5be9dfab4ab4aaa",
-    "WeatherSpy.us": "17d36c9e6d90648952ef592bf07d92c565cec3dff30c83d5d51827ef53d5ff32"
+    "WeatherSpy.us": "17d36c9e6d90648952ef592bf07d92c565cec3dff30c83d5d51827ef53d5ff32",
+    "EpicMedia.ru": "5008303d2d01ddcae716b81642ba304a55249daf3c75400a6e229e649d0e5b17",
+    "Kinozhelezo.ru": "e69f25c0f57335df473d88b539e17433ee5e195739ec18eefd39e4585ad70320",
+    "Kinolaffka.ru": "51b821b3065adadc0703b5d2ce7c217c161cd1ddf8de4138ae85664baaf5197b"
   },
   "initial": {
     "at": "2026-11-26T10:42:35.046305+00:00",
@@ -20828,9 +20831,9 @@
     "sha256": "01b37e8dfc14c6911f6a0265294dfea00f2afff741d1c168ca6d3602e5486792"
   },
   "scan": {
-    "at": "2026-12-13T15:51:11.157059+00:00",
-    "before_entries": 10416,
-    "before_identities": 10415,
+    "at": "2026-12-13T16:44:02.635283+00:00",
+    "before_entries": 10419,
+    "before_identities": 10418,
     "sources_processed": 17,
     "providers_available": 5,
     "source_entries": 86800,
@@ -235827,9 +235830,14 @@
               "provider": "reviewed official broadcaster",
               "url": "https://rutube.ru/api/play/options/0ed0696149c131d3a7349372d730d4e6/?format=json",
               "header": ""
+            },
+            {
+              "provider": "existing playlist.m3u",
+              "url": "",
+              "header": ""
             }
           ],
-          "existing": false,
+          "existing": true,
           "rights_evidence": "https://rutube.ru/api/play/options/0ed0696149c131d3a7349372d730d4e6/?format=json",
           "status": "STABLE_CZ",
           "audio_reviews": [],
@@ -235839,8 +235847,10 @@
           ]
         }
       },
-      "groups": [],
-      "baseline": false,
+      "groups": [
+        "Кино и сериалы"
+      ],
+      "baseline": true,
       "movie_candidate": true,
       "movie_confirmed": true,
       "catalogue_languages": [
@@ -493123,9 +493133,14 @@
               "provider": "reviewed official broadcaster",
               "url": "https://rutube.ru/api/play/options/4965b7b928c4a143d708ab424be01d37/?format=json",
               "header": ""
+            },
+            {
+              "provider": "existing playlist.m3u",
+              "url": "",
+              "header": ""
             }
           ],
-          "existing": false,
+          "existing": true,
           "rights_evidence": "https://rutube.ru/api/play/options/4965b7b928c4a143d708ab424be01d37/?format=json",
           "status": "STABLE_CZ",
           "audio_reviews": [],
@@ -493135,8 +493150,10 @@
           ]
         }
       },
-      "groups": [],
-      "baseline": false,
+      "groups": [
+        "Кино и сериалы"
+      ],
+      "baseline": true,
       "movie_candidate": true,
       "movie_confirmed": true,
       "catalogue_languages": [
@@ -942853,9 +942870,14 @@
               "provider": "reviewed official broadcaster",
               "url": "https://rutube.ru/api/play/options/3b7d1499da9396462bfd17282d758d30/?format=json",
               "header": ""
+            },
+            {
+              "provider": "existing playlist.m3u",
+              "url": "",
+              "header": ""
             }
           ],
-          "existing": false,
+          "existing": true,
           "rights_evidence": "https://rutube.ru/api/play/options/3b7d1499da9396462bfd17282d758d30/?format=json",
           "status": "STABLE_CZ",
           "audio_reviews": [],
@@ -942865,8 +942887,10 @@
           ]
         }
       },
-      "groups": [],
-      "baseline": false,
+      "groups": [
+        "Кино и сериалы"
+      ],
+      "baseline": true,
       "movie_candidate": true,
       "movie_confirmed": true,
       "catalogue_languages": [
