@@ -647,7 +647,7 @@ def publish():
     if extra or replaced:files[common.DATA/'playlist-before-weekly-additions.m3u']=original;files[main.PLAYLIST]=updated
     files[common.ROOT/'docs/WEEKLY-DISCOVERY-REPORT.md']=write_markdown(report)
     from protected_ottplayer import prepare_append
-    files.update(prepare_append(common.ROOT,approved_blocks))
+    files.update(prepare_append(common.ROOT,approved_blocks,db))
     common.transaction(files)
     return report
 
@@ -688,9 +688,24 @@ def write_markdown(report):
     return '\n'.join(lines)+'\n'
 
 
+def pending_probe_rows(db, clock=None):
+    clock=time.time() if clock is None else clock
+    pending=[]
+    for row in probe_rows(db):
+        variant=db['channels'][row[-2]]['variants'][row[-1]]
+        history=[]
+        for h in sorted(variant['history'],key=lambda x:x['at']):
+            age=clock-datetime.fromisoformat(h['at']).timestamp()
+            if h.get('measurement_version')!=3 or h.get('invalidated_reason') or h.get('region')!='CZ' or not h.get('egress_sha256') or not 0<=age<=main.MAX_AGE:continue
+            if not history or datetime.fromisoformat(h['at']).timestamp()-datetime.fromisoformat(history[-1]['at']).timestamp()>=main.MIN_INTERVAL:history.append(h)
+        if len(history)>=3 and clock-datetime.fromisoformat(history[-1]['at']).timestamp()<21600:continue
+        pending.append(row)
+    return pending
+
+
 def queue_checks():
-    if not probe_rows(main.load()):
-        print('No trusted open candidates to check; unresolved sources remain in the report');return
+    if not pending_probe_rows(main.load()):
+        print('No CZ work due: recent completed checks retained; unresolved sources remain in the report');return
     active=github('repos/'+os.environ.get('GITHUB_REPOSITORY','Denisczua/My-IPTV')+'/actions/workflows/cz.yml/runs?per_page=30')
     if any(r['status']!='completed' for r in active.get('workflow_runs',[])):
         print('CZ checks already queued/running; saved discovery progress will resume there');return

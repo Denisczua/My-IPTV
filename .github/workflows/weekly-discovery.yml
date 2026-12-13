@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '13 3 * * 0'
   workflow_dispatch:
+    inputs:
+      resume_saved:
+        type: boolean
+        default: false
+        description: Continue saved discovery without downloading sources again
 
 permissions:
   contents: read
@@ -36,7 +41,14 @@ jobs:
       - name: Inventory all categories, GitHub repositories and official broadcasters
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/weekly_discovery.py discover
+          RESUME_SAVED: ${{ inputs.resume_saved || false }}
+        shell: bash
+        run: |
+          if [ "$RESUME_SAVED" = "true" ]; then
+            python scripts/weekly_discovery.py publish
+          else
+            python scripts/weekly_discovery.py discover
+          fi
       - name: Save resumable candidates and additive verified publication
         shell: bash
         run: |
@@ -45,6 +57,7 @@ jobs:
           if [ -f data/metadata-refresh-report.json ]; then git add data/metadata-refresh-report.json; fi
           if [ -f data/playlist-before-weekly-additions.m3u ]; then git add data/playlist-before-weekly-additions.m3u; fi
           git add playlist-ottplayer.m3u data/ottplayer-retention-policy.json
+          if [ -f backups/ottplayer-before-verified-source-update.m3u ]; then git add backups/ottplayer-before-verified-source-update.m3u; fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

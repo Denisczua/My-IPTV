@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from datetime import datetime, timezone, timedelta
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import protected_ottplayer as protected
@@ -83,6 +84,35 @@ class ProtectedOTTPlayerTests(unittest.TestCase):
         channel=protected.ident(changed[0]);policy['reviewed_stream_replacements']={channel:{'from_url':self.blocks[0][-1],'to_url':changed[0][-1]}}
         policy['required_records'][channel]=protected.fingerprint(changed[0])
         protected.validate(self.serialize(changed),self.body,policy)
+
+    def test_existing_url_changes_only_after_repeated_cz_failures_without_deleting_channel(self):
+        approved=self.blocks[0][:];approved[-1]='https://verified.example/new.m3u8'
+        history=[{'at':(datetime.now(timezone.utc)-timedelta(seconds=n)).isoformat(),
+                  'measurement_version':3,'region':'CZ','egress_sha256':'proof','result':'fail'} for n in (900,200)]
+        old={'block':self.blocks[0],'history':history[:1]}
+        db={'channels':{'Station0.ru':{'variants':{'old':old}}}}
+        self.assertEqual(protected.prepare_append(self.root,[approved],db),{})
+        old['history']=history
+        files=protected.prepare_append(self.root,[approved],db)
+        policy=json.loads(files[self.root/protected.POLICY]);output=files[self.root/protected.NAME].encode()
+        blocks=protected.validate(output,self.body,policy)
+        self.assertEqual(len(blocks),736);self.assertEqual(blocks[0][:-1],self.blocks[0][:-1])
+        self.assertEqual(blocks[0][-1],approved[-1])
+        self.assertEqual(files[self.root/'backups/ottplayer-before-verified-source-update.m3u'],self.body.decode())
+
+    def test_accepted_740_snapshot_is_checksummed_and_prevents_lowering_retention(self):
+        extra=[[f'#EXTINF:-1 tvg-id="Extra{i}.ru",Extra {i}',f'https://extra.example/{i}'] for i in range(4)]
+        working=self.serialize(self.blocks+extra)
+        snapshot='backups/accepted740.m3u';(self.root/snapshot).write_bytes(working)
+        self.policy.update(working_snapshot=snapshot,working_snapshot_sha256=hashlib.sha256(working).hexdigest(),
+                           minimum_channels=740,required_records={protected.ident(b):protected.fingerprint(b) for b in self.blocks+extra})
+        self.save_policy();(self.root/protected.NAME).write_bytes(working)
+        self.assertEqual(len(protected.read(self.root)[1]),740)
+        self.policy.update(minimum_channels=736,required_records={protected.ident(b):protected.fingerprint(b) for b in self.blocks})
+        self.save_policy();(self.root/protected.NAME).write_bytes(self.body)
+        with self.assertRaises(ValueError):protected.read(self.root)
+        (self.root/snapshot).write_bytes(b'damaged snapshot')
+        with self.assertRaises(ValueError):protected.read(self.root)
 
 
 if __name__=='__main__':unittest.main()

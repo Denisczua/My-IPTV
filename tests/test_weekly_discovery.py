@@ -201,6 +201,15 @@ class PublicationTests(unittest.TestCase):
 
 
 class DiscoveryTests(unittest.TestCase):
+    def test_completed_recent_cz_work_is_not_queued_again_but_incomplete_or_six_hour_work_is(self):
+        v=variant();db={'channels':{'New.ua':{'variants':{'key':v}}}}
+        row=(-3,0,'New.ua','key')
+        with patch.object(weekly,'probe_rows',return_value=[row]):
+            self.assertEqual(weekly.pending_probe_rows(db),[])
+            self.assertEqual(weekly.pending_probe_rows(db,weekly.time.time()+21601),[row])
+            v['history'].pop()
+            self.assertEqual(weekly.pending_probe_rows(db),[row])
+
     def test_shared_homepage_does_not_assign_every_stream_to_every_station(self):
         state={'candidates':{}};db={'channels':{}}
         method='Exact anonymous HLS published on official broadcaster page'

@@ -58,10 +58,20 @@ def read(root):
     policy = json.loads((root / POLICY).read_text(encoding='utf-8'))
     body = (root / NAME).read_bytes()
     blocks = validate(body, (root / BASE).read_bytes(), policy)
+    if policy.get('working_snapshot'):
+        snapshot = (root / policy['working_snapshot']).read_bytes()
+        saved = common.parse(snapshot.decode('utf-8-sig'))
+        if hashlib.sha256(snapshot).hexdigest() != policy['working_snapshot_sha256'] or len(saved) != 740:
+            raise ValueError('Accepted 740-channel working snapshot damaged')
+        if policy['minimum_channels'] < len(saved):
+            raise ValueError('Accepted working playlist retention floor decreased')
+        current = {ident(b): b for b in blocks}
+        if any(ident(b) not in current or current[ident(b)][:-1] != b[:-1] for b in saved):
+            raise ValueError('Accepted working channel or metadata lost')
     return body, blocks, policy
 
 
-def prepare_append(root, approved_blocks):
+def prepare_append(root, approved_blocks, catalogue=None):
     """Return files for the caller's existing atomic transaction; never rebuild."""
     if not (root / NAME).exists() and not (root / POLICY).exists():
         # Non-OTTPlayer library callers; production Pages always requires both.
@@ -70,20 +80,57 @@ def prepare_append(root, approved_blocks):
     ids = {ident(b) for b in blocks}
     urls = {b[-1] for b in blocks}
     additions = []
+    replacements = []
+    changed = {ident(b): b[:] for b in blocks}
+    if catalogue:
+        import weekly_discovery as weekly
+        channels = {i.casefold(): c for i, c in catalogue['channels'].items()}
+        historical = {ident(b): b for b in common.parse((root / BASE).read_text(encoding='utf-8-sig'))}
+        for approved in approved_blocks:
+            channel = ident(approved)
+            old = changed.get(channel)
+            if not old or old[-1] == approved[-1] or approved[-1] in urls:
+                continue
+            old_variant = next((v for v in channels.get(channel, {}).get('variants', {}).values()
+                                if weekly.transport_identity(v['block']) == weekly.transport_identity(old)), {})
+            if not weekly.repeated_failure(old_variant):
+                continue
+            if weekly.transport_identity(old)[1] != weekly.transport_identity(approved)[1]:
+                continue  # Different required headers need a separate explicit review.
+            replacement = old[:]; replacement[-1] = approved[-1]
+            urls.add(approved[-1])
+            changed[channel] = replacement; replacements.append(channel)
+            policy['required_records'][channel] = fingerprint(replacement)
+            if channel in historical:
+                policy.setdefault('reviewed_stream_replacements', {})[channel] = {
+                    'from_url': historical[channel][-1], 'to_url': approved[-1],
+                    'reason': 'Two spaced CZ failures of old source; independently confirmed STABLE_CZ replacement',
+                    'reviewed_at': common.now()}
     for block in approved_blocks:
         channel = ident(block)
         if channel in ids or block[-1] in urls:
             continue
         ids.add(channel); urls.add(block[-1]); additions.append(block)
-    if not additions:
+    if not additions and not replacements:
         return {}
+    if len(replacements) > max(1, len(blocks) * .05):
+        raise ValueError('Mass OTTPlayer source replacement blocked')
+    if replacements:
+        before = body
+        text = body.decode('utf-8')
+        for old in blocks:
+            if ident(old) in replacements:
+                text = text.replace('\n'.join(old), '\n'.join(changed[ident(old)]), 1)
+        body = text.encode('utf-8')
     updated = body + (b'' if body.endswith(b'\n') else b'\n')
-    updated += ('\n'.join('\n'.join(b) for b in additions) + '\n').encode('utf-8')
+    if additions:updated += ('\n'.join('\n'.join(b) for b in additions) + '\n').encode('utf-8')
     for block in additions:
         policy['required_records'][ident(block)] = fingerprint(block)
     policy['minimum_channels'] = len(blocks) + len(additions)
     validate(updated, (root / BASE).read_bytes(), policy)
-    return {root / NAME: updated.decode('utf-8'), root / POLICY: common.json_text(policy)}
+    files = {root / NAME: updated.decode('utf-8'), root / POLICY: common.json_text(policy)}
+    if replacements:files[root / 'backups/ottplayer-before-verified-source-update.m3u'] = before.decode('utf-8')
+    return files
 
 
 def export(root):

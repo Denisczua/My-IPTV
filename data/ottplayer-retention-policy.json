@@ -755,5 +755,8 @@
     }
   },
   "retention_rule": "Never delete existing channels because of missing/stale CZ proof; additions only. Changes to protected records require explicit review.",
-  "automatic_workflows_paused": true
+  "automatic_workflows_paused": false,
+  "working_snapshot": "backups/ottplayer-working-740-20261213.m3u",
+  "working_snapshot_sha256": "f3a159856ace51295491f9259d584a84ce5e713ca85a7ead1bc3a94e3bfa5d0b",
+  "working_snapshot_channels": 740
 }
