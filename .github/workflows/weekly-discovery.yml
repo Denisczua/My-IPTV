@@ -1,0 +1,78 @@
+name: Weekly open IPTV discovery
+
+on:
+  schedule:
+    - cron: '13 3 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: iptv-main-writer
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Inventory all categories, GitHub repositories and official broadcasters
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/weekly_discovery.py discover
+      - name: Save resumable candidates and additive verified publication
+        shell: bash
+        run: |
+          git add data/main-catalogue.json data/weekly-discovery-state.json data/weekly-discovery-report.json data/personal-policy.json data/personal-discoveries.json playlist.m3u docs/WEEKLY-DISCOVERY-REPORT.md
+          if [ -f data/playlist-before-weekly-additions.m3u ]; then git add data/playlist-before-weekly-additions.m3u; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Save weekly public IPTV discovery and verified additions'
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: weekly-discovery-report
+          path: |
+            data/weekly-discovery-report.json
+            data/metadata-refresh-report.json
+          retention-days: 30
+
+  queue-cz:
+    needs: discover
+    if: vars.CZ_CHECKS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Queue the existing Windows CZ worker without blocking hosted discovery
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/weekly_discovery.py queue
+
+  publish-pages:
+    needs: discover
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

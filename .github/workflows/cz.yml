@@ -9,6 +9,9 @@ on:
       budget_seconds:
         type: number
         default: 1500
+      weekly_only:
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -32,6 +35,7 @@ jobs:
         env:
           MAX_STREAMS: ${{ inputs.max_streams || 60 }}
           BUDGET: ${{ inputs.budget_seconds || 1500 }}
+          WEEKLY_ONLY: ${{ inputs.weekly_only || false }}
         run: |
           $asr = Join-Path $env:LOCALAPPDATA 'MyIPTV-CZ-runner\asr\Scripts\python.exe'
           $model = Join-Path $env:LOCALAPPDATA 'MyIPTV-CZ-runner\asr-model'
@@ -41,7 +45,9 @@ jobs:
           }
           $streams = [Math]::Min(120, [Math]::Max(1, [int]$env:MAX_STREAMS))
           $budget = [Math]::Min(1500, [Math]::Max(201, [int]$env:BUDGET))
-          python scripts/audit_personal_cz.py --max-streams $streams --budget-seconds $budget --workers 2 --skip-if-busy
+          $scope = @()
+          if ($env:WEEKLY_ONLY -eq 'true') { $scope = @('--weekly-only') }
+          python scripts/audit_personal_cz.py --max-streams $streams --budget-seconds $budget --workers 2 --skip-if-busy @scope
       - name: Export already accepted durable checkpoints even after failure
         if: always()
         shell: powershell
@@ -80,10 +86,14 @@ jobs:
           name: cz-observations
           path: .tools/accepted-cz
       - run: python scripts/import_personal_evidence.py .tools/accepted-cz/personal-observations.jsonl
+      - name: Add only confirmed weekly discoveries; preserve working records
+        run: python scripts/weekly_discovery.py publish
       - name: Preserve evidence without changing the full main playlist
         shell: bash
         run: |
           git add data/main-catalogue.json data/personal-import-report.json
+          git add data/weekly-discovery-state.json data/weekly-discovery-report.json data/personal-policy.json data/personal-discoveries.json playlist.m3u docs/WEEKLY-DISCOVERY-REPORT.md
+          if [ -f data/playlist-before-weekly-additions.m3u ]; then git add data/playlist-before-weekly-additions.m3u; fi
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Preserve resumable direct CZ personal channel evidence'
           git pull --rebase origin main

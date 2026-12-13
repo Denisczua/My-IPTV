@@ -17,6 +17,8 @@ def category(ident,channel,policy):
 def audio_proof(variant,group):
     current=main.latest(variant).get('media',{})
     allowed={'uk','ukr','ukrainian','ru','rus','russian'} if group=='Новости Украины' else {'ru','rus','russian'}
+    if variant.get('weekly_languages')==['ukr']:
+        allowed={'uk','ukr','ukrainian'}
     language=str(current.get('audio_language','und')).lower()
     if language not in allowed|{'und','none',''}:return None
     now=datetime.now(timezone.utc).timestamp()
@@ -28,7 +30,8 @@ def audio_proof(variant,group):
         if media.get('selected_audio_index')!=current.get('selected_audio_index') or media.get('default_audio_index')!=current.get('default_audio_index'):continue
         if group=='Кино':
             speech=h.get('speech_language',{})
-            measured=(speech.get('language')=='ru' and speech.get('probability',0)>=.95 and speech.get('speech_seconds',0)>=5 and speech.get('characters',0)>=30)
+            required='uk' if variant.get('weekly_languages')==['ukr'] else 'ru'
+            measured=(speech.get('language')==required and speech.get('probability',0)>=.95 and speech.get('speech_seconds',0)>=5 and speech.get('characters',0)>=30)
             listened=h.get('russian_audio_confirmed') and h.get('audio_language_evidence','').startswith('Dated manual listening')
             if not (measured or listened):continue
         if str(media.get('audio_language','')).lower() in allowed or (h.get('russian_audio_confirmed') and 'rus' in allowed):return h

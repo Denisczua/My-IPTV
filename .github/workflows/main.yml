@@ -79,6 +79,26 @@ jobs:
             data/reports/*failed.json
           retention-days: 7
 
+  queue-weekly-cz-progress:
+    needs: update
+    if: vars.CZ_CHECKS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Resume saved weekly candidates through the existing CZ worker
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/weekly_discovery.py queue
+
   publish-pages:
     needs: update
     if: needs.update.result == 'success'

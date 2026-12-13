@@ -34,6 +34,8 @@ def candidates(db,policy):
         preferred=db.get('selected',{}).get(ident) or db.get('current',{}).get(ident)
         for key,v in ch['variants'].items():
             rows.append((-1 if v.get('rights_evidence') else 0 if key==preferred else 1,0 if ident in allowed else 1,ident,key))
+    from weekly_discovery import probe_rows
+    rows.extend(probe_rows(db))
     unique={}
     for row in sorted(rows):
         ident,key=row[-2:]
@@ -114,6 +116,10 @@ def run(a):
     with progress_lock(root),awake(),common.lock():
         identity=direct_cz();geo_at=time.monotonic();db=main.load();repair_journal_tail(journal);discoveries(db);replay(db,journal)
         rows=candidates(db,policy)
+        if getattr(a,'weekly_only',False):
+            from weekly_discovery import probe_rows
+            weekly={(r[-2],r[-1]) for r in probe_rows(db)}
+            rows=[r for r in rows if (r[-2],r[-1]) in weekly]
         if getattr(a,'channel',None):rows=[r for r in rows if r[-2]==a.channel]
         if getattr(a,'movies_only',False):rows=[r for r in rows if db['channels'][r[-2]].get('movie_candidate')]
         if a.official_only:rows=[r for r in rows if db['channels'][r[-2]]['variants'][r[-1]].get('rights_evidence')]
@@ -138,6 +144,10 @@ def run(a):
                 # Complete proof for official free candidates first; speculative
                 # reserves must not postpone their second/third spaced samples.
                 due.sort(key=lambda r:(0 if r[1]<0 else 1,*r));batch=[];hosts=set()
+                if getattr(a,'weekly_only',False):
+                    # Complete already-started three-pass proofs first; do not
+                    # let a large discovery queue perpetually postpone pass 3.
+                    due.sort(key=lambda r:(0 if r[0]>0 else 1,r[1],r[0],r[-2:]))
                 for item in due:
                     ident,key=item[-2:];v=db['channels'][ident]['variants'][key]
                     host=urlsplit(v['block'][-1].split('|')[0]).hostname
@@ -188,6 +198,7 @@ if __name__=='__main__':
     p.add_argument('--official-only',action='store_true',help='Finish known official free candidates first')
     p.add_argument('--channel',help='Check one canonical channel and its archived variants')
     p.add_argument('--movies-only',action='store_true')
+    p.add_argument('--weekly-only',action='store_true',help='Resume trusted weekly discoveries in all categories')
     p.add_argument('--skip-if-busy',action='store_true',help='Scheduled job reuses accepted checkpoints if a manual audit is active')
     p.add_argument('--progress-dir',default=os.environ.get('MYIPTV_PROGRESS_DIR',str(Path(os.environ.get('LOCALAPPDATA',common.ROOT/'.tools'))/'MyIPTV-CZ-runner'/'progress')))
     a=p.parse_args()

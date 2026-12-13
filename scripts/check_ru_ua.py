@@ -196,6 +196,7 @@ def hls_sample(body, base, headers, deadline, depth=0, fetcher=None):
         total += len(data)
         elapsed += seconds
     return {'playback_url': base, 'segments': 3, 'sample_bytes': total,
+            'hls_live': not any(line.startswith(('#EXT-X-ENDLIST','#EXT-X-PLAYLIST-TYPE:VOD')) for line in lines),
             'download_bytes_per_second': round(total / max(elapsed, .001))}
 
 
