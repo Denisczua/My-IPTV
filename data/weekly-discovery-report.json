@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-13T15:45:21.429475+00:00",
+  "at": "2026-12-13T15:45:51.930997+00:00",
   "run_started_at": "2026-12-13T15:40:28.363369+00:00",
   "before": 10416,
   "after": 10416,
   "main_added": 0,
   "added_this_publication": 0,
   "replaced_streams": 0,
-  "personal_added": 0,
-  "approved_cz_channels": 0,
+  "personal_added": 1,
+  "approved_cz_channels": 1,
   "sources": [
     {
       "provider": "IPTV Nexus",
@@ -558,10 +558,11 @@
       "found": 16,
       "added": 0,
       "replaced": 0,
-      "personal_added": 0,
+      "personal_added": 1,
       "reasons": {
         "open_distribution_unconfirmed": 85,
-        "UNKNOWN_CZ": 3
+        "OFFLINE": 1,
+        "UNKNOWN_CZ": 1
       }
     },
     "Кино и сериалы": {
@@ -573,7 +574,9 @@
       "reasons": {
         "open_distribution_unconfirmed": 2199,
         "deferred_by_run_budget": 721,
-        "UNKNOWN_CZ": 142
+        "OFFLINE": 5,
+        "UNKNOWN_CZ": 136,
+        "UNSTABLE_CZ": 1
       }
     },
     "Документальные": {
@@ -708,7 +711,7 @@
       "reasons": {
         "open_distribution_unconfirmed": 277,
         "deferred_by_run_budget": 125,
-        "UNKNOWN_CZ": 2
+        "UNSTABLE_CZ": 2
       }
     },
     "Региональные": {
@@ -740,7 +743,7 @@
       "reasons": {
         "open_distribution_unconfirmed": 809,
         "deferred_by_run_budget": 259,
-        "UNKNOWN_CZ": 1
+        "OFFLINE": 1
       }
     },
     "Другие": {
@@ -916,7 +919,7 @@
       "variants": 7,
       "reasons": {
         "open_distribution_unconfirmed": 6,
-        "UNKNOWN_CZ": 1,
+        "UNSTABLE_CZ": 1,
         "deferred_by_run_budget": 1
       },
       "already_in_main": true
@@ -1123,7 +1126,7 @@
       "category": "Кино и сериалы",
       "variants": 23,
       "reasons": {
-        "UNKNOWN_CZ": 5,
+        "OFFLINE": 5,
         "open_distribution_unconfirmed": 18,
         "deferred_by_run_budget": 1
       },
@@ -1565,7 +1568,7 @@
       "variants": 8,
       "reasons": {
         "open_distribution_unconfirmed": 7,
-        "UNKNOWN_CZ": 1,
+        "UNSTABLE_CZ": 1,
         "deferred_by_run_budget": 5
       },
       "already_in_main": true
@@ -1624,7 +1627,7 @@
       "variants": 5,
       "reasons": {
         "open_distribution_unconfirmed": 4,
-        "UNKNOWN_CZ": 1
+        "OFFLINE": 1
       },
       "already_in_main": true
     },
@@ -3208,7 +3211,7 @@
       "variants": 9,
       "reasons": {
         "open_distribution_unconfirmed": 8,
-        "UNKNOWN_CZ": 1
+        "OFFLINE": 1
       },
       "already_in_main": true
     },
@@ -15863,9 +15866,13 @@
       "variants": 12,
       "reasons": {
         "open_distribution_unconfirmed": 10,
-        "UNKNOWN_CZ": 2
+        "UNKNOWN_CZ": 1
       },
-      "already_in_main": true
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "6176ea97712829ef972f3785247495c1421373a62355822ae9ff909bd756a1ce",
+      "language": "rus",
+      "resolution": "1920×1080"
     },
     "name:охотникизапривидениямиледенящийужа2024:546bc1f7354fa712": {
       "name": "Охотники за привидениями Леденящий ужа(2024)",
@@ -37740,7 +37747,7 @@
       "category": "Кино и сериалы",
       "variants": 1,
       "reasons": {
-        "UNKNOWN_CZ": 1
+        "UNSTABLE_CZ": 1
       },
       "already_in_main": false
     },
@@ -45656,9 +45663,13 @@
           "variants": 12,
           "reasons": {
             "open_distribution_unconfirmed": 10,
-            "UNKNOWN_CZ": 2
+            "UNKNOWN_CZ": 1
           },
-          "already_in_main": true
+          "already_in_main": true,
+          "status": "STABLE_CZ",
+          "selected_variant": "6176ea97712829ef972f3785247495c1421373a62355822ae9ff909bd756a1ce",
+          "language": "rus",
+          "resolution": "1920×1080"
         },
         "OhotnikirybolovInt.ru": {
           "name": "Ohotnik i rybolov Int",
@@ -45823,7 +45834,7 @@
           "variants": 9,
           "reasons": {
             "open_distribution_unconfirmed": 8,
-            "UNKNOWN_CZ": 1
+            "OFFLINE": 1
           },
           "already_in_main": true
         }
