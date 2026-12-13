@@ -325,7 +325,7 @@ def discover():
     for entry in state['candidates'].values():entry['deferred_variants']=[]
     try:
         published=json.loads(fetch('https://denisczua.github.io/My-IPTV/personal-report.json',2_000_000))
-        state['run']['before_personal_ids']=[r['id'] for r in published['channel_list']]
+        state['run']['before_personal_ids']=sorted({r['id'] for r in published['channel_list']+published.get('candidates',[])})
         state['run']['before_personal_groups']=published['groups']
     except (OSError,ValueError,KeyError,Inconclusive,http.client.HTTPException):
         state['run']['personal_baseline_unavailable']=True
@@ -353,7 +353,7 @@ def discover():
             processed['specialization_hold']+=1;return
         langs=set(described['catalogue_languages']);target=targeted(ident,main.name_of(block),config)
         # Language metadata prioritizes the queue, never country or writing system.
-        if not (langs & {'rus','ukr'} or target or not langs):
+        if not (langs & {'rus','ukr'} or target or not langs or guest):
             processed['other_language_metadata_review']+=1;return
         key=main.stream_key(block);known=key in db['channels'].get(ident,{}).get('variants',{})
         entry=state['candidates'].setdefault(ident,{'variants':{},'first_seen':common.now()})
