@@ -1,6 +1,6 @@
 # Киноканалы в существующем playlist.m3u
 
-Обновлено: 2026-12-13T16:44:03.413876+00:00 (UTC).
+Обновлено: 2026-12-13T16:45:09.670643+00:00 (UTC).
 
 Постоянный URL: https://raw.githubusercontent.com/Denisczua/My-IPTV/main/playlist.m3u
 
