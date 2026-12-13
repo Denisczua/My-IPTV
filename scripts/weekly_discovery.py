@@ -60,6 +60,14 @@ def safe_transport(block):
     return True
 
 
+def transport_identity(block):
+    try:
+        url,headers=connection(block)
+        return url,tuple(sorted((k.lower(),v) for k,v in headers.items()))
+    except (ValueError,TypeError,Inconclusive):
+        return main.stream_key(block),()
+
+
 class PublicRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         public_url(newurl)
@@ -509,6 +517,7 @@ def publish():
     except ValueError:old_personal=set()
     original=main.PLAYLIST.read_text(encoding='utf-8-sig');blocks=common.parse(original);metadata=SavedMetadata(db,state)
     existing,before=baseline_stats(blocks,metadata,config);extra=[];details={};reasons=Counter();main_added=[];approved=[]
+    existing_transports={transport_identity(b) for b in blocks}
     expected=[b[:] for b in blocks];rewritten=original;replaced=[]
     assigned={i for g in policy.get('groups',{}).values() for i in g['ids']}
     for ident,entry in state['candidates'].items():
@@ -517,7 +526,9 @@ def publish():
             v=db['channels'].get(ident,{}).get('variants',{}).get(key)
             if not v:continue
             ok,reason,lang=eligible(ident,v,source)
-            if ok:choices.append((main.quality(v),key,v,source,lang))
+            if ok and ident not in existing and transport_identity(v['block']) in existing_transports:
+                why['duplicate_existing_transport']+=1
+            elif ok:choices.append((main.quality(v),key,v,source,lang))
             else:why[reason]+=1
         if entry.get('deferred_variants'):why['deferred_by_run_budget']+=len(entry['deferred_variants'])
         details[ident]={'name':entry['name'],'category':entry['category'],'variants':len(entry['variants']),
@@ -537,6 +548,7 @@ def publish():
         block=with_group(block,entry['category'])
         if ident not in existing:
             extra.append(block);existing.add(ident);main_added.append(ident)
+            existing_transports.add(transport_identity(block))
         else:
             for index,oldblock in enumerate(blocks):
                 if metadata.identity(oldblock)!=ident or main.stream_key(oldblock)==key:continue
@@ -609,7 +621,8 @@ def write_markdown(report):
             'spoken_language_unconfirmed':'язык звуковой дорожки не подтверждён',
             'other_spoken_language_confirmed':'подтверждён другой язык',
             'linear_live_stream_unconfirmed':'линейный эфир не подтверждён',
-            'required_audio_not_default':'нужная дорожка не выбрана по умолчанию'}
+            'required_audio_not_default':'нужная дорожка не выбрана по умолчанию',
+            'duplicate_existing_transport':'тот же поток уже есть под другим идентификатором'}
     lines=['# Еженедельный поиск IPTV', '', 'Дата отчёта (UTC): '+report['at'], '',
            f"Основной плейлист: {report['before']} → {report['after']} записей. Новых каналов: {report['main_added']}; замен после повторных сбоев: {report.get('replaced_streams',0)}.",
            f"Дополнительно допущено в персональный OTTPlayer: {report['personal_added']}. Найденный адрес не считается рабочим каналом.", '',

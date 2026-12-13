@@ -144,6 +144,15 @@ class PublicationTests(unittest.TestCase):
         result=weekly.publish();self.assertEqual(result['main_added'],0)
         self.assertEqual((self.root/'playlist.m3u').read_text(encoding='utf-8'),self.original)
 
+    def test_same_transport_under_another_channel_id_is_not_published_twice(self):
+        alias=BLOCK[:];alias[0]=alias[0].replace('New.ua','OtherAlias.ru')
+        original=self.original+'\n'.join(alias)+'\n'
+        (self.root/'playlist.m3u').write_text(original,encoding='utf-8')
+        result=weekly.publish()
+        self.assertEqual(result['main_added'],0)
+        self.assertEqual(result['channels']['New.ua']['reasons']['duplicate_existing_transport'],1)
+        self.assertEqual((self.root/'playlist.m3u').read_text(encoding='utf-8'),original)
+
     def test_manual_hold_wins(self):
         self.write('personal-discoveries.json',{'New.ua':[{'url':BLOCK[-1],'publication_hold':True}]})
         self.assertEqual(weekly.publish()['main_added'],0)
