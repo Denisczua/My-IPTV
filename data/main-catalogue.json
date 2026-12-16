@@ -10417,7 +10417,8 @@
     "WeatherSpy.us": "17d36c9e6d90648952ef592bf07d92c565cec3dff30c83d5d51827ef53d5ff32",
     "EpicMedia.ru": "5008303d2d01ddcae716b81642ba304a55249daf3c75400a6e229e649d0e5b17",
     "Kinozhelezo.ru": "e69f25c0f57335df473d88b539e17433ee5e195739ec18eefd39e4585ad70320",
-    "Kinolaffka.ru": "51b821b3065adadc0703b5d2ce7c217c161cd1ddf8de4138ae85664baaf5197b"
+    "Kinolaffka.ru": "51b821b3065adadc0703b5d2ce7c217c161cd1ddf8de4138ae85664baaf5197b",
+    "EpicMediaLove.ru": "9a9e94b1a6af4fe2df4675d9a68dbc6c67736b846f6180aa973d05c7f52c33ed"
   },
   "initial": {
     "at": "2026-11-26T10:42:35.046305+00:00",
@@ -20831,13 +20832,13 @@
     "sha256": "01b37e8dfc14c6911f6a0265294dfea00f2afff741d1c168ca6d3602e5486792"
   },
   "scan": {
-    "at": "2026-12-15T10:08:14.898725+00:00",
-    "before_entries": 10419,
-    "before_identities": 10418,
+    "at": "2026-12-16T05:59:32.859532+00:00",
+    "before_entries": 10420,
+    "before_identities": 10419,
     "sources_processed": 17,
     "providers_available": 5,
-    "source_entries": 87268,
-    "movie_candidate_rows": 6144,
+    "source_entries": 87377,
+    "movie_candidate_rows": 6226,
     "primary_available": true
   },
   "channels": {
@@ -23282,6 +23283,29 @@
         "8b00ab794d941e76a0e366bf0d3478d3ea44fa35310470fcb6db85b1b3a721c3": {
           "block": [
             "#EXTINF:-1 tvg-id=\"AXNAsia.sg\" tvg-name=\"AXN Asia\" tvg-logo=\"https://freem3u.xyz/static/images/global/axn.png\" tvg-country=\"SG\" tvg-language=\"zho;ind;mal;mon;eng;fil;cmn;tha;vie\" group-title=\"Movies\" nexus-score=\"60\",AXN Asia (720p)",
+            "http://antm.dynu.net:14285/rtp/232.84.1.14:8058"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "4bd1313477b570d6b1768e7c21adabf4b218ada3556b3c21a8d2b199bdbcc735": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AXNAsia.sg\" tvg-name=\"AXN Asia\" tvg-logo=\"https://freem3u.xyz/static/images/global/axn.png\" tvg-country=\"SG\" tvg-language=\"zho;ind;mal;mon;eng;fil;cmn;tha;vie\" group-title=\"Movies\" nexus-score=\"72\",AXN Asia (720p)",
             "http://antm.dynu.net:14285/rtp/232.84.1.14:8058"
           ],
           "history": [],
@@ -30542,6 +30566,34 @@
               "observation_id": "26359f12220688e06363be9f7cec3929deae7297b07234e97b3960ff12413976"
             }
           ],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "8da505832abd3472165d89c8333340f4e561ea20452962f936d7c7a30e3c86f2": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CityEdenKinoFantastika.ru\" tvg-name=\"City Eden KinoFantastika\" tvg-logo=\"https://i.imgur.com/I64FeIO.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"64\",City Eden KinoFantastika",
+            "https://cityeden.catcast.tv/content/45268/index.m3u8"
+          ],
+          "history": [],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -39978,6 +40030,24 @@
         "84d35d7faeff99016e31c984057cd44b511dc06baacc56d1e82abe7f3a8606d3": {
           "block": [
             "#EXTINF:-1 tvg-id=\"FILMBOXPlusEmotion.pl\" tvg-name=\"FILMBOX+ Emotion\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png\" tvg-country=\"PL\" tvg-language=\"eng;bul;cze;hun;pol;ron\" group-title=\"Movies\" nexus-score=\"70\",FILMBOX+ Emotion (720p)",
+            "http://92.114.85.87:8008/play/a008/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "0a44375d8e923eebd1b89117247c49cf6a826239c8350a7e45ae3c4dbdb9c95c": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FILMBOXPlusEmotion.pl\" tvg-name=\"FILMBOX+ Emotion\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png\" tvg-country=\"PL\" tvg-language=\"eng;bul;cze;hun;pol;ron\" group-title=\"Movies\" nexus-score=\"49\",FILMBOX+ Emotion (720p)",
             "http://92.114.85.87:8008/play/a008/index.m3u8"
           ],
           "history": [],
@@ -54135,6 +54205,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "0a63c2c4c1cc810942c8c4404ab938029d45a078cadce2e7546088279b5e81f1": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CinemaWorld.my\" tvg-name=\"CinemaWorld\" tvg-logo=\"https://i.imgur.com/D2qNVZ7.png\" tvg-country=\"MY\" tvg-language=\"eng;ind;vie\" group-title=\"Movies\" nexus-score=\"50\",CinemaWorld (720p)",
+            "http://antm.dynu.net:14285/rtp/232.84.1.44:8244"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -61132,6 +61225,24 @@
         "ebe34c039ac18d219aa31bc97eefa57013134bbaa1bb37900ac056a282a651e9": {
           "block": [
             "#EXTINF:-1 tvg-id=\"GoldminesMovies.in\" tvg-name=\"Goldmines Movies\" tvg-logo=\"https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/GoldminesMovies_Transparent_9b7db248-999e-4200-a459-6cc594650f3d.png\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"69\",Goldmines Movies (360p)",
+            "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "3ba654be7b92e15abba61db9653327b1f0c74cad83101b6ec10dc1a46ac4fdd8": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"GoldminesMovies.in\" tvg-name=\"Goldmines Movies\" tvg-logo=\"https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/GoldminesMovies_Transparent_9b7db248-999e-4200-a459-6cc594650f3d.png\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"78\",Goldmines Movies (360p)",
             "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
           ],
           "history": [],
@@ -87429,6 +87540,29 @@
         "83b416e24087006eb9c00e3d1aace6d219bb0c735881841e9d056e2a8a6d10be": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ZBCinema.in\" tvg-name=\"ZB Cinema\" tvg-logo=\"https://i.imgur.com/kUg6WSk.jpeg\" tvg-country=\"IN\" tvg-language=\"ben\" group-title=\"Classic\" nexus-score=\"97\",ZB Cinema (1080p)",
+            "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "f931b12f349f9e24bb2fa8045632151c89240fb84122cffa7014bab83f2e2190": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ZBCinema.in\" tvg-name=\"ZB Cinema\" tvg-logo=\"https://i.imgur.com/kUg6WSk.jpeg\" tvg-country=\"IN\" tvg-language=\"ben\" group-title=\"Classic\" nexus-score=\"68\",ZB Cinema (1080p)",
             "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
           ],
           "history": [],
@@ -120281,6 +120415,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "8c8e0816adea61f678c1281b028eb1ce8bdf5afd20c5ea966f5ce32c0f16d90e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOAsia.sg@HD\" tvg-name=\"HBO Asia\" tvg-country=\"SG\" tvg-language=\"English\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png\" group-title=\"Singapore\" x-tier=\"community\" x-status=\"verified\" x-quality=\"1080p\",HBO Asia",
+            "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Measured 1080p\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -126765,6 +126927,29 @@
         "da12223eb72057ab31c80d34ef0a6401c713a13dfe91370d66ebd06288ddb6f8": {
           "block": [
             "#EXTINF:-1 tvg-id=\"Bollygold.in\" tvg-name=\"Bollygold\" tvg-logo=\"https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"83\",Bollygold (1080p)",
+            "https://jmp2.uk/stvp-IN4000600Q"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "71b6482f1782811126ea031d819018666151b935fd6e6a1f044960fe80e33424": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Bollygold.in\" tvg-name=\"Bollygold\" tvg-logo=\"https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"64\",Bollygold (1080p)",
             "https://jmp2.uk/stvp-IN4000600Q"
           ],
           "history": [],
@@ -136352,9 +136537,14 @@
               "provider": "reviewed official broadcaster",
               "url": "https://rutube.ru/api/play/options/21f3993ed8291b70208aa06c982c731f/?format=json",
               "header": ""
+            },
+            {
+              "provider": "existing playlist.m3u",
+              "url": "",
+              "header": ""
             }
           ],
-          "existing": false,
+          "existing": true,
           "rights_evidence": "https://rutube.ru/api/play/options/21f3993ed8291b70208aa06c982c731f/?format=json",
           "status": "STABLE_CZ",
           "audio_reviews": [],
@@ -136364,8 +136554,10 @@
           ]
         }
       },
-      "groups": [],
-      "baseline": false,
+      "groups": [
+        "Кино и сериалы"
+      ],
+      "baseline": true,
       "movie_candidate": true,
       "movie_confirmed": true,
       "catalogue_languages": [
@@ -146841,6 +147033,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "da00511c4d5ad8a0ea877e4b4d4e9dafdbb3b4f5b5b38bd540ec6280d4753593": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CityEdenKinoAction.ru\" tvg-name=\"City Eden KinoAction\" tvg-logo=\"https://i.imgur.com/uuzuvD0.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"44\",City Eden KinoAction",
+            "https://cityeden.catcast.tv/content/41333/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -149215,6 +149435,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "76f9d699a0c9b48ae21c47cc6ef2081a62f82e95333d624ec9f114c0a8189518": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AuroraMediaFilms.gt\" tvg-name=\"Aurora Media Films\" tvg-logo=\"https://i.imgur.com/DVC5w6H.png\" tvg-country=\"GT\" tvg-language=\"spa\" group-title=\"Movies\" nexus-score=\"86\",Aurora Media Films (720p)",
+            "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -149400,6 +149643,24 @@
           "block": [
             "#EXTINF:-1 tvg-id=\"OSNMoviesAction.ae\" tvg-name=\"OSN Movies Action\" tvg-logo=\"https://i.imgur.com/uOzyKup.png\" tvg-country=\"AE\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"0\",OSN Movies Action (1080p)",
             "http://116.90.120.151:8000/play/a0ax/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "d4bf9ecaf4796df296ab44f465cc9106ee85e116db7e12066cab863ffaecfd47": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNMoviesAction.ae\" tvg-name=\"OSN Movies Action\" tvg-logo=\"https://i.imgur.com/uOzyKup.png\" tvg-country=\"AE\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"0\",OSN Movies Action (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8"
           ],
           "history": [],
           "sources": [
@@ -173133,6 +173394,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "916721414e65a45b870a2590777d0282d54a636183c6703feb8a4a8f33ee85a9": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CinemaxAsia.sg@HD\" tvg-name=\"Cinemax Asia\" tvg-country=\"SG\" tvg-language=\"English\" tvg-logo=\"https://i.imgur.com/c8crJfA.png\" group-title=\"Singapore\" x-tier=\"community\" x-status=\"verified\" x-quality=\"1080p\",Cinemax Asia",
+            "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Measured 1080p\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -181006,6 +181295,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "4bf97282a0895f192e835d8e5154a8553dda6971232c4ba84a21b56419c9593b": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FILMBOXPlusFestival.pl\" tvg-name=\"FILMBOX+ Festival\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png\" tvg-country=\"PL\" tvg-language=\"eng;pol;ron;rus\" group-title=\"Movies\" nexus-score=\"49\",FILMBOX+ Festival",
+            "http://92.114.85.87:8018/play/a009/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -187068,6 +187375,29 @@
         "e5e55a975f111cc492653d46714a399d42f8f7c83907437a485d08031437afe6": {
           "block": [
             "#EXTINF:-1 tvg-id=\"SundanceTV.pl\" tvg-name=\"Sundance TV\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png\" tvg-country=\"PL\" tvg-language=\"pol\" group-title=\"Movies\" nexus-score=\"70\",Sundance TV (576i)",
+            "http://92.114.85.87:8003/play/a004/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "d30feeb5b2aa916cf9b024f1d2279249cd8e32cfc0e743ea4377f70408b92a81": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"SundanceTV.pl\" tvg-name=\"Sundance TV\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png\" tvg-country=\"PL\" tvg-language=\"pol\" group-title=\"Movies\" nexus-score=\"49\",Sundance TV (576i)",
             "http://92.114.85.87:8003/play/a004/index.m3u8"
           ],
           "history": [],
@@ -201277,6 +201607,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "0706a037d141fb1bddcbdbc798165bf087bac3d3fa299d6cf1ac9cde29412a8d": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOXtremeLatinAmerica.us\" tvg-name=\"HBO Xtreme Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Movies\" nexus-score=\"97\",HBO Xtreme Latin America",
+            "http://181.78.61.202:8000/play/a02a"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -202584,14 +202932,55 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "f5f5b9190d2995fbcd68c23a61d28422b70963159a79f503ffdeccea09675a8f": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"StarzEncoreSpanish.us\" tvg-chno=\"9921\" tvg-name=\"Starz Encore Spanish\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"0\",Starz Encore Spanish (720p)",
+            "http://168.228.44.241:9998/play/a0e1/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "62758b616a54cd7246594fe9cc9c8d66d97f965d7c584e8eca262da0fb3de7d1": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"StarzEncoreSpanish.us\" tvg-name=\"Starz Encore Spanish\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"0\",Starz Encore Spanish (720p)",
+            "http://168.228.44.241:9998/play/a0e1/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
         "Undefined"
       ],
       "baseline": true,
-      "movie_candidate": false,
-      "movie_confirmed": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
       "catalogue_languages": [
         "eng",
         "spa"
@@ -251197,14 +251586,83 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "9ff86d1ea85a3a96d293b2575f0921786d105a77b3fe90ca02449a08ed19aeac": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBO3.pl\" tvg-chno=\"6354\" tvg-name=\"HBO 3\" tvg-logo=\"https://i.imgur.com/3QIHh2V.png\" tvg-country=\"PL\" tvg-language=\"pol\" group-title=\"Undefined\" nexus-score=\"100\",HBO 3 (1080p)",
+            "http://185.227.34.179:8080/hbo-3-hd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "e1c7eec63f3679437fc52b97e5d72b15bf33ca356fb6f2e9a04c9b16e5dff874": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBO3.pl\" tvg-name=\"HBO 3\" tvg-logo=\"https://i.imgur.com/3QIHh2V.png\" tvg-country=\"PL\" tvg-language=\"pol\" group-title=\"Undefined\" nexus-score=\"100\",HBO 3 (1080p)",
+            "http://185.227.34.179:8080/hbo-3-hd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "b8dfe8e857b33c735abee78411540653f717773fe233311d0a354105624d0791": {
+          "block": [
+            "#EXTINF:-1 tvg-name=\"HBO 3 (Poland) (1080p)\" tvg-logo=\"https://i.imgur.com/3QIHh2V.png\" tvg-id=\"HBO3.pl\" tvg-chno=\"64\" tvg-country=\"PL\" group-title=\"Poland\",HBO 3 (Poland) (1080p)",
+            "http://185.227.34.179:8080/hbo-3-hd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Free-TV IPTV",
+              "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+              "header": "#EXTM3U x-tvg-url=\"https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ALJAZEERA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ASIANTELEVISION1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DELUXEMUSIC1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DIRECTVSPORTS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DRAFTKINGS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_EG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FANDUEL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_JP1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_JP2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_KE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PAC-12.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_POWERNATION1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_DE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_EN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_ES1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_FR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_IT1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_NL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN_PL1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RALLY_TV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RO2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_RS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SPORTKLUB1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SSPORTPLUS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_THESPORTPLUS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_VOA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_viva-russia.ru.xml.gz, https://epgshare01.online/epgshare01/locomotiontv.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
         "Undefined"
       ],
       "baseline": true,
-      "movie_candidate": false,
-      "movie_confirmed": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
       "catalogue_languages": [
         "pol"
       ],
@@ -279649,6 +280107,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "0779303b5f8ec2e24ce6ad2803e607f2443fce86e0c6adff29b5406e4fdf3317": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Hero.fi\" tvg-name=\"Hero\" tvg-logo=\"https://i.imgur.com/4t5JQLY.png\" tvg-country=\"FI\" tvg-language=\"fin\" group-title=\"Movies\" nexus-score=\"73\",Hero (720p)",
+            "https://live-fi.tvkaista.net/hero/live.m3u8?hd=true"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -288727,6 +289208,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "d877a9f699c5ea114954fafdb684214f39922669233f4f7f0221a1b202421722": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AllTimeMovies.in\" tvg-name=\"All Time Movies\" tvg-logo=\"https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"96\",All Time Movies (360p)",
+            "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -290564,6 +291063,29 @@
         "bf29f71d438fabb3968c98c852480dc114bb887f7e66af4938253dcd5e09d74b": {
           "block": [
             "#EXTINF:-1 tvg-id=\"PlusMaisUm.br\" tvg-name=\"+MaisUm\" tvg-logo=\"https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png\" tvg-country=\"BR\" tvg-language=\"por\" group-title=\"General\" nexus-score=\"49\",+MaisUm (720p)",
+            "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "363e44bfd5d966faa114571b7a6626b1ee056f9fe22bf8ad7780868264abd60e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"PlusMaisUm.br\" tvg-name=\"+MaisUm\" tvg-logo=\"https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png\" tvg-country=\"BR\" tvg-language=\"por\" group-title=\"General\" nexus-score=\"64\",+MaisUm (720p)",
             "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
           ],
           "history": [],
@@ -298218,6 +298740,29 @@
         "26bd463f99b8c9ac5024bef43679df3275973124333587a63d6bd9d471b644a3": {
           "block": [
             "#EXTINF:-1 tvg-id=\"FilmCafe.hu\" tvg-name=\"Film Cafe\" tvg-logo=\"https://i.imgur.com/jaKRnzU.png\" tvg-country=\"HU\" tvg-language=\"hun;rom\" group-title=\"Movies\" nexus-score=\"96\",Film Cafe (576i)",
+            "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "b5005f112fccbb7119edf059771838494280ca6482d4308121d4769271231bf8": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FilmCafe.hu\" tvg-name=\"Film Cafe\" tvg-logo=\"https://i.imgur.com/jaKRnzU.png\" tvg-country=\"HU\" tvg-language=\"hun;rom\" group-title=\"Movies\" nexus-score=\"97\",Film Cafe (576i)",
             "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8"
           ],
           "history": [],
@@ -312420,14 +312965,65 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "bc006127298f0e6674348103d34959993ef11d460b5deb6778b1d49b91e9bdcc": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Starz.us\" tvg-chno=\"9918\" tvg-name=\"Starz\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png\" tvg-country=\"US\" tvg-language=\"eng;spa\" group-title=\"Undefined\" nexus-score=\"100\",Starz (1080p)",
+            "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "ac9813d2b2da8dc1162e983bd0916c06d8e98be4a8685340295bc8255a410fd3": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Starz.us\" tvg-name=\"Starz\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png\" tvg-country=\"US\" tvg-language=\"eng;spa\" group-title=\"Undefined\" nexus-score=\"100\",Starz (1080p)",
+            "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
         "Undefined"
       ],
       "baseline": true,
-      "movie_candidate": false,
-      "movie_confirmed": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
       "catalogue_languages": [
         "eng",
         "spa"
@@ -313876,6 +314472,30 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "ce177ed935778df33b09ba946fc68a5e15158216dbb737393db824b871134db0": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ViasatKinoAction.ua\" tvg-name=\"Viasat Kino Action\" tvg-logo=\"https://i.imgur.com/HwsNIDK.png\" tvg-country=\"UA\" tvg-language=\"rus;eng;lat\" group-title=\"Movies\" nexus-score=\"4\",Viasat Kino Action (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+            "http://138.201.201.47/playlist.php?id=viasat_action"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ua.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -314207,6 +314827,29 @@
         "972326674a2007cb87d8d4e5363028e45dabf0c25d0e4fd75934ce328bae2699": {
           "block": [
             "#EXTINF:-1 tvg-id=\"FILMBOXPlusAction.pl\" tvg-name=\"FILMBOX+ Action\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png\" tvg-country=\"PL\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"70\",FILMBOX+ Action (720p)",
+            "http://92.114.85.87:8008/play/a007/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "ba62033d2d8361f8f41a13b19d8a337e1d010bc19fcc7e982d9995b343a906ab": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FILMBOXPlusAction.pl\" tvg-name=\"FILMBOX+ Action\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png\" tvg-country=\"PL\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"49\",FILMBOX+ Action (720p)",
             "http://92.114.85.87:8008/play/a007/index.m3u8"
           ],
           "history": [],
@@ -325019,14 +325662,105 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "190fe0188ac119161b7dadcbcdb256d6f1700e2e14955f2650824022e5ad443b": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOSignatureLatinAmerica.us\" tvg-chno=\"9190\" tvg-name=\"HBO Signature Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png\" tvg-country=\"US\" tvg-language=\"eng\" group-title=\"Undefined\" nexus-score=\"100\",HBO Signature Latin America (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+            "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "05bf27c670119ab9b0dd8621207d4dc820d001c2dbbcc53bfd392bc4ad6b6980": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOSignatureLatinAmerica.us\" tvg-chno=\"9190\" tvg-name=\"HBO Signature Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png\" tvg-country=\"US\" tvg-language=\"eng\" group-title=\"Undefined\" nexus-score=\"70\",HBO Signature Latin America",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+            "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "fce5577c92c85525ee32e8e8b8e29f01893a683dae47e513a58662995488c754": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOSignatureLatinAmerica.us\" tvg-name=\"HBO Signature Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png\" tvg-country=\"US\" tvg-language=\"eng\" group-title=\"Undefined\" nexus-score=\"100\",HBO Signature Latin America (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+            "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "cc53fcfca1b14cba5e6389c23e40c1ab6b3c55b8a981ec4238c058d0a9daa300": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOSignatureLatinAmerica.us\" tvg-name=\"HBO Signature Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png\" tvg-country=\"US\" tvg-language=\"eng\" group-title=\"Undefined\" nexus-score=\"49\",HBO Signature Latin America",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+            "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
         "Undefined"
       ],
       "baseline": true,
-      "movie_candidate": false,
-      "movie_confirmed": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
       "catalogue_languages": [
         "eng"
       ],
@@ -333116,6 +333850,24 @@
         "5a71112e1caedadee50f56accb3a065789a44e2da358389db321ec2122ca18a9": {
           "block": [
             "#EXTINF:-1 tvg-id=\"B4UKadak.in\" tvg-name=\"B4U Kadak\" tvg-logo=\"https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/B4U-Kadak-BLACK-transparent.png\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"44\",B4U Kadak (360p)",
+            "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "ccb514bfbba57cf31ac025c75dd5a28708df9a6e4a689c10521992087fcc61e5": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"B4UKadak.in\" tvg-name=\"B4U Kadak\" tvg-logo=\"https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/B4U-Kadak-BLACK-transparent.png\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"61\",B4U Kadak (360p)",
             "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8"
           ],
           "history": [],
@@ -341531,6 +342283,30 @@
               "provider": "IPTV Nexus",
               "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "19ce66a57c03c6bb3f48687e8d305bfedf6069029802591b518e430a23ef7b1c": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"cinebox.bg\" tvg-name=\"cine.box\" tvg-country=\"BG\" tvg-language=\"bul\" group-title=\"Movies\" nexus-score=\"76\",cine.box",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+            "http://212.70.131.37:8000/play/a08b"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
             }
           ],
           "existing": false,
@@ -353433,6 +354209,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "024bf9f27cc9352727bc7384598b140b060570bada64a744ad7b4c7d84431e2e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"EpicBhojpuri.in\" tvg-name=\"Epic Bhojpuri\" tvg-logo=\"https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/FILAMCHI_BHOJPURI_HINDI-transparent.png\" tvg-country=\"IN\" tvg-language=\"bho\" group-title=\"Movies\" nexus-score=\"98\",Epic Bhojpuri (720p)",
+            "https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -358254,6 +359048,24 @@
         "c53bd21e24cea4ce32c1d64f4b735dba0bde0c4b6ad5aebd17af25d3d97cbce5": {
           "block": [
             "#EXTINF:-1 tvg-id=\"FILMBOXPlusHits.pl\" tvg-name=\"FILMBOX+ Hits\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png\" tvg-country=\"PL\" tvg-language=\"eng;cze;pol;ron\" group-title=\"Movies\" nexus-score=\"70\",FILMBOX+ Hits (576i)",
+            "http://92.114.85.87:8008/play/a00a/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "d11a02250b0f4a474049b218f23783fe95f2be54d1bae6732e015d420c66d253": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FILMBOXPlusHits.pl\" tvg-name=\"FILMBOX+ Hits\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png\" tvg-country=\"PL\" tvg-language=\"eng;cze;pol;ron\" group-title=\"Movies\" nexus-score=\"49\",FILMBOX+ Hits (576i)",
             "http://92.114.85.87:8008/play/a00a/index.m3u8"
           ],
           "history": [],
@@ -367254,6 +368066,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "b88a40cbb4717a0660bcb88e60f47ff550cdb88010af7a270585042a4755b0bb": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CityEdenKinoDrama.ru\" tvg-name=\"City Eden KinoDrama\" tvg-logo=\"https://i.imgur.com/29ddffh.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"64\",City Eden KinoDrama",
+            "https://cityeden.catcast.tv/content/45269/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -374145,6 +374985,24 @@
               "url": "https://iptv-org.github.io/iptv/index.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz,https://worker-9dd4.onrender.com/guide.xml.gz\""
             },
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "3f9fcfda1601877e91efb5a6b3721e9a986d647898b71836d41fba5c6015a573": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Telefe.ar@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png\" group-title=\"General\",Telefe (720p)",
+            "http://181.224.255.210:8001/play/a0q5"
+          ],
+          "history": [],
+          "sources": [
             {
               "provider": "IPTV-ORG",
               "url": "https://iptv-org.github.io/iptv/index.m3u",
@@ -389902,6 +390760,11 @@
             {
               "provider": "DuckKota IPTV",
               "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
             }
           ],
@@ -414121,6 +414984,35 @@
         "406c50933cd1719701931e7e4ad7abd6db908af0db7e25e051c5bb72e85d3643": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ViasatKinoComedy.ua\" tvg-name=\"Viasat Kino Comedy\" tvg-logo=\"https://i.imgur.com/qVYt8kP.png\" tvg-country=\"UA\" tvg-language=\"rus;eng;lat\" group-title=\"Movies\" nexus-score=\"40\",Viasat Kino Comedy (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+            "http://138.201.201.47/playlist.php?id=viasat_comedy"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ua.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "3e08221397b648d56072be0203f052d0d097a920b362a7e5acfeafb153e1b450": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ViasatKinoComedy.ua\" tvg-name=\"Viasat Kino Comedy\" tvg-logo=\"https://i.imgur.com/qVYt8kP.png\" tvg-country=\"UA\" tvg-language=\"rus;eng;lat\" group-title=\"Movies\" nexus-score=\"58\",Viasat Kino Comedy (1080p)",
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
             "http://138.201.201.47/playlist.php?id=viasat_comedy"
           ],
@@ -445451,6 +446343,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "e0df305b23d417a725247dab536f4d827f07c2070c83448fa4fa6871e613fa5a": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"MAX4.hu\" tvg-name=\"MAX4\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009\" tvg-country=\"HU\" tvg-language=\"hun\" group-title=\"Movies\" nexus-score=\"70\",MAX4 (1080p)",
+            "http://141.94.193.53/MAX4_HD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -455592,6 +456507,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "c58a9e3ac922219292182de79a6df016d1d7daff29c018c5496414c6baf95390": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CityEdenKinoKlassika.ru\" tvg-name=\"City Eden KinoKlassika\" tvg-logo=\"https://i.imgur.com/0qGCS1S.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"65\",City Eden KinoKlassika",
+            "https://cityeden.catcast.tv/content/34185/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -456588,6 +457531,31 @@
         "6c4875a81919f637dbac7319c6d29306cb106405c7ee1a06a0760a64ac6eadab": {
           "block": [
             "#EXTINF:-1 tvg-id=\"AneflixLive.us\" tvg-name=\"Aneflix Live\" tvg-logo=\"https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png\" tvg-country=\"US\" tvg-language=\"eng;spa\" group-title=\"Movies\" nexus-score=\"77\",Aneflix Live (720p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36",
+            "#EXTVLCOPT:http-referrer=https://vaughn.live/",
+            "https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "9e6fa40fd756ff228a234c1d707fe2158679cf08bb65923a82d8ffc678c1e76e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AneflixLive.us\" tvg-name=\"Aneflix Live\" tvg-logo=\"https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png\" tvg-country=\"US\" tvg-language=\"eng;spa\" group-title=\"Movies\" nexus-score=\"84\",Aneflix Live (720p)",
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36",
             "#EXTVLCOPT:http-referrer=https://vaughn.live/",
             "https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv"
@@ -476550,6 +477518,25 @@
         "3d8646ca5622175ced93e92054f9376e397326e4f9f785ba6622c80812897c17": {
           "block": [
             "#EXTINF:-1 tvg-id=\"AXNBlack.de\" tvg-name=\"AXN Black\" tvg-logo=\"https://i.imgur.com/Peo1QiZ.png\" tvg-country=\"DE\" tvg-language=\"deu\" group-title=\"Movies\" nexus-score=\"8\",AXN Black",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+            "http://46.244.99.71:8181/stream/35/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "b3fcbc79782e8b78f5b4f999094e91131c0df31eee5d6838e24968be0580f6de": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AXNBlack.de\" tvg-name=\"AXN Black\" tvg-logo=\"https://i.imgur.com/Peo1QiZ.png\" tvg-country=\"DE\" tvg-language=\"deu\" group-title=\"Movies\" nexus-score=\"5\",AXN Black",
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
             "http://46.244.99.71:8181/stream/35/index.m3u8"
           ],
@@ -505256,6 +506243,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "85a44d38b476370f7f874230fc13c9eb33b1617a47a5bdaa675bce145f0f42ed": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AXNPoland.pl\" tvg-name=\"AXN Poland\" tvg-logo=\"https://i.imgur.com/i5wOhkf.png\" tvg-country=\"PL\" tvg-language=\"pol\" group-title=\"Movies\" nexus-score=\"49\",AXN Poland (1080p)",
+            "http://92.114.85.87:8015/play/a00f/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -508719,6 +509729,30 @@
         "4870d638cb706f3ebc5b05f6910fee1c540c76fb1fd60fd875a1a7d1468f6943": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ViasatKinoWorld.ua\" tvg-name=\"Viasat Kino World\" tvg-logo=\"https://i.imgur.com/GPiE2Rb.png\" tvg-country=\"UA\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"18\",Viasat Kino World (576p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+            "http://138.201.201.47/playlist.php?id=viasat_world"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ua.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "bc0944ea073f0d0a882ef9f8511aa8921a0391f44745b6dc9a48399b7337e581": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ViasatKinoWorld.ua\" tvg-name=\"Viasat Kino World\" tvg-logo=\"https://i.imgur.com/GPiE2Rb.png\" tvg-country=\"UA\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",Viasat Kino World (576p)",
             "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
             "http://138.201.201.47/playlist.php?id=viasat_world"
           ],
@@ -521331,14 +522365,88 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "49d0cc0e3dcf11afa8ad221d85983fe8ec732f8697f61d0ced88134d71f36c09": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBO3.ro\" tvg-chno=\"10766\" tvg-name=\"HBO 3\" tvg-logo=\"https://i.imgur.com/3QIHh2V.png\" tvg-country=\"RO\" tvg-language=\"ron\" group-title=\"Undefined\" nexus-score=\"96\",HBO 3 (576i)",
+            "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "f7473d2b375f3c49e5328b041145d9b32b10be7c87e0824bb0c050b4019dcb45": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBO3.ro@SD\" tvg-name=\"HBO 3\" tvg-country=\"RO\" tvg-language=\"Romanian\" tvg-logo=\"https://i.imgur.com/3QIHh2V.png\" group-title=\"Romania\" x-tier=\"community\" x-status=\"verified\" x-quality=\"sd\",HBO 3",
+            "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "dbe96e4f48846b0b4777586eb2d726f0fbd12dba03304c6ecd16cbf77db59da7": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBO3.ro\" tvg-name=\"HBO 3\" tvg-logo=\"https://i.imgur.com/3QIHh2V.png\" tvg-country=\"RO\" tvg-language=\"ron\" group-title=\"Undefined\" nexus-score=\"93\",HBO 3 (576i)",
+            "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
         "Undefined"
       ],
       "baseline": true,
-      "movie_candidate": false,
-      "movie_confirmed": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
       "catalogue_languages": [
         "ron"
       ],
@@ -549683,6 +550791,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "d38b373dcd4b750bd14881f68411acc994954884f06419f6842049bdcf019158": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Volver.ar@SD\" tvg-logo=\"https://i.imgur.com/PYvSZMb.png\" group-title=\"Undefined\",Volver (1080p)",
+            "http://200.50.155.180:8010/play/a0h0l/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -554533,6 +555659,29 @@
         "af1532d75a236f49ac7051ca770f36bf53dd0cf4533899bd40b3d53f92f71849": {
           "block": [
             "#EXTINF:-1 tvg-id=\"SuriyanTV.in\" tvg-name=\"Suriyan TV\" tvg-logo=\"https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png\" tvg-country=\"IN\" tvg-language=\"tam\" group-title=\"Movies\" nexus-score=\"63\",Suriyan TV (576p)",
+            "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "361d402ef33cbbdb630575eeee653d850ea811d3da1f8014892bb8ecb20a4de9": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"SuriyanTV.in\" tvg-name=\"Suriyan TV\" tvg-logo=\"https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png\" tvg-country=\"IN\" tvg-language=\"tam\" group-title=\"Movies\" nexus-score=\"74\",Suriyan TV (576p)",
             "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8"
           ],
           "history": [],
@@ -584985,6 +586134,25 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "c10c240e1fa7b1f8610d468951fa82360c98cfe5d7579bb2eec4ebbaf4e7d3f1": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ViasatKino.ua\" tvg-name=\"Viasat Kino\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg\" tvg-country=\"UA\" tvg-language=\"eng;rus;lav;bul;ron\" group-title=\"Movies\" nexus-score=\"71\",Viasat Kino (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+            "http://138.201.201.47/playlist.php?id=viasat_kino"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -594871,6 +596039,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "e89c7c9b5dfc2a9bf3cbf731a13ea25841d24dd1128ad66105f595fd466ea211": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"WarnerChannel.us\" tvg-name=\"Warner Channel\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png\" tvg-country=\"US\" tvg-language=\"por;spa\" group-title=\"Movies\" nexus-score=\"3\",Warner Channel (1080p)",
+            "http://38.250.174.39:8199/play/a03u/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -603504,14 +604690,179 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "99dcff8b543f144f1f9326893b2da1caa824eecf6d127d39c9f12d944a1cab84": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-chno=\"9187\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO Latin America (1080p)",
+            "http://15.204.246.24:8080/HBOHD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "ae8b624ca3f72dfc6e06d38616aad90944be82d6b99e3a8c24007cf296517245": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-chno=\"9187\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO Latin America (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+            "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "3d625edc921b5eb5a8a756cdf09a9ed808b6302818e8831e1f8c0255f4f7bac4": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-chno=\"9187\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO Latin America (720p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+            "https://streaming.onnethn.com/HBO/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "44b193671365473c130cfb4e86fe3d2024a20d8d011571e8a1ffc8e3fd72d92c": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-chno=\"9187\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO Latin America (720p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36",
+            "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO/chunks.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "6e90ef6c5a7282b3f58fbd1e3a25abe6b0776348d200f8ebd9481d8085996793": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO Latin America (1080p)",
+            "http://15.204.246.24:8080/HBOHD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "6bbe4630bda21a3a3aaed93d8bf4300a897d4148fae3836f4d9e14fb8808113b": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO Latin America (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+            "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "e87c0244e17a54486fd48f8e6c1ed8db939385ce14b77bcb767b9146d9f662af": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO Latin America (720p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",
+            "https://streaming.onnethn.com/HBO/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "ff80595d9219fd2ad9de23c3c2004d397a1831d5c1bbc53def46e69cec2af02e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOLatinAmerica.us\" tvg-name=\"HBO Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"70\",HBO Latin America (720p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36",
+            "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO/chunks.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
         "Undefined"
       ],
       "baseline": true,
-      "movie_candidate": false,
-      "movie_confirmed": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
       "catalogue_languages": [
         "spa"
       ],
@@ -608410,6 +609761,29 @@
         "f8be72b6866509bdf95477fee92cae4443b1a8502d0502d446ee8ebd2779cac8": {
           "block": [
             "#EXTINF:-1 tvg-id=\"FMHMovies.us\" tvg-name=\"FMH Movies\" tvg-logo=\"https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/24/23/1735058961578/eaf883fb926d_480_270.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Movies\" nexus-score=\"79\",FMH Movies (1080p)",
+            "http://45.186.254.75:8000/play/a07j/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "900ea51db12280e5467016614ffbe7b68e555d644162da8384c13e81c2d709bc": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FMHMovies.us\" tvg-name=\"FMH Movies\" tvg-logo=\"https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/24/23/1735058961578/eaf883fb926d_480_270.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Movies\" nexus-score=\"63\",FMH Movies (1080p)",
             "http://45.186.254.75:8000/play/a07j/index.m3u8"
           ],
           "history": [],
@@ -653302,6 +654676,24 @@
         "7f64dfeb932e8421133bca5b27c42a6a73eb8a828a7d9c0413284594fc663c85": {
           "block": [
             "#EXTINF:-1 tvg-id=\"FilmMania.hu\" tvg-name=\"Film Mania\" tvg-logo=\"https://i.imgur.com/crhsomk.png\" tvg-country=\"HU\" tvg-language=\"pol;ron;hun\" group-title=\"Movies\" nexus-score=\"5\",Film Mania",
+            "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "9b9b1f0b5d1560914b94dfacb334835274b412e9590432cc669c85a9a023f75a": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FilmMania.hu\" tvg-name=\"Film Mania\" tvg-logo=\"https://i.imgur.com/crhsomk.png\" tvg-country=\"HU\" tvg-language=\"pol;ron;hun\" group-title=\"Movies\" nexus-score=\"4\",Film Mania",
             "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608"
           ],
           "history": [],
@@ -728098,6 +729490,47 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "8c7214e6588386da35e32933a799aaad22b0dbdcfa11f579b8ec6bd431b4dfed": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CineAr.ar\" tvg-name=\"Cine.Ar\" tvg-logo=\"https://i.imgur.com/Iozv4tT.png\" tvg-country=\"AR\" tvg-language=\"spa\" group-title=\"Movies\" nexus-score=\"0\",Cine.Ar (1080p)",
+            "http://200.50.155.180:8010/play/a0h12/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "e07de5681d62af8758155e177d78c5c12dd10d7c29c473cac64eed842ba53af2": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CineAr.ar@SD\" tvg-logo=\"https://i.imgur.com/Iozv4tT.png\" group-title=\"Movies\",Cine.Ar (1080p)",
+            "http://200.50.155.180:8010/play/a0h12/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -745339,6 +746772,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "7d98ffc65cd188955a27dde24a1fdd49bdf88d123cc8354521ba1a4ffd532503": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FILMBOXPlusComedy.pl\" tvg-name=\"FILMBOX+ Comedy\" tvg-logo=\"https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png\" tvg-country=\"PL\" tvg-language=\"eng;cze;hun;pol\" group-title=\"Movies\" nexus-score=\"49\",FILMBOX+ Comedy (720p)",
+            "http://92.114.85.87:8008/play/a009/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -746633,6 +748084,29 @@
         "f664a37b93b2cf976a19b529054709c8397d3544edbdbb4b42ac49157ef79194": {
           "block": [
             "#EXTINF:-1 tvg-id=\"HTVCMovies.vn\" tvg-name=\"HTVC Movies\" tvg-logo=\"https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png\" tvg-country=\"VN\" tvg-language=\"vie\" group-title=\"Series\" nexus-score=\"62\",HTVC Movies (1080p)",
+            "https://dethich.pw/htvcphim/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "447ba9ae2abb92eb95fe0d1f8ac45a0253d0a72120c5ee0f5a2f6235782423c4": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HTVCMovies.vn\" tvg-name=\"HTVC Movies\" tvg-logo=\"https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png\" tvg-country=\"VN\" tvg-language=\"vie\" group-title=\"Series\" nexus-score=\"74\",HTVC Movies (1080p)",
             "https://dethich.pw/htvcphim/index.m3u8"
           ],
           "history": [],
@@ -748721,14 +750195,139 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "ea97ee0592b6fc1194b59f2a012dca24b7185f6f382e6aa6014d80ef38abb251": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOPlusLatinAmerica.us\" tvg-chno=\"9192\" tvg-name=\"HBO+ Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO+ Latin America (1080p)",
+            "http://15.204.246.24:8080/HBOPlusHD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "faccf162726721692bc5fef10b120ef85aa478f70d8bc8f980a0abc4fd8434b4": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOPlusLatinAmerica.us\" tvg-chno=\"9192\" tvg-name=\"HBO+ Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO+ Latin America (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+            "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "383fe7fc4b0eaccacf581a1ce750c9779766d4c980d557c45a88373c77e5756d": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOPlusLatinAmerica.us\" tvg-chno=\"9192\" tvg-name=\"HBO+ Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO+ Latin America (1080p)",
+            "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV Nexus",
+              "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "d0ce1cbfa439858b8f889b658c1716aa46187b6df1098260c90f8814a12d45c8": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOPlusLatinAmerica.us\" tvg-name=\"HBO+ Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO+ Latin America (1080p)",
+            "http://15.204.246.24:8080/HBOPlusHD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "ffd22145d09e263fe9b8d03a9d77a4e5de82e43d3aab53a9bfe96c9a1aff03b7": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOPlusLatinAmerica.us\" tvg-name=\"HBO+ Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO+ Latin America (1080p)",
+            "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+            "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "13397c22544d625d2165f7b41401fc9589f1f561342b61e42f45574722a6c9de": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOPlusLatinAmerica.us\" tvg-name=\"HBO+ Latin America\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png\" tvg-country=\"US\" tvg-language=\"spa\" group-title=\"Undefined\" nexus-score=\"100\",HBO+ Latin America (1080p)",
+            "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
         "Undefined"
       ],
       "baseline": true,
-      "movie_candidate": false,
-      "movie_confirmed": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
       "catalogue_languages": [
         "spa"
       ],
@@ -773766,6 +775365,29 @@
         "579e9d1465a34b9c7ed5b7e83804954db3b79d27a28ccde43ec1ce9d9b801450": {
           "block": [
             "#EXTINF:-1 tvg-id=\"NextHD.py\" tvg-name=\"Next HD\" tvg-logo=\"https://i.imgur.com/c2rF3SS.png\" tvg-country=\"PY\" tvg-language=\"spa\" group-title=\"Movies\" nexus-score=\"97\",Next HD (1080p)",
+            "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "b044fd0d4cbeb7c978f4c9c33046f832e47cf0ce88d2f11b5b2fcfee52791ff3": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"NextHD.py\" tvg-name=\"Next HD\" tvg-logo=\"https://i.imgur.com/c2rF3SS.png\" tvg-country=\"PY\" tvg-language=\"spa\" group-title=\"Movies\" nexus-score=\"98\",Next HD (1080p)",
             "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8"
           ],
           "history": [],
@@ -800313,6 +801935,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "ba2b7e67eaf670f665ab91f2333659bd92975d38ade83e39ba060fd746f3cfaf": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CityEdenKinoMistika.ru\" tvg-name=\"City Eden KinoMistika\" tvg-logo=\"https://i.imgur.com/s1Pid0K.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"65\",City Eden KinoMistika",
+            "https://cityeden.catcast.tv/content/40783/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -806835,6 +808485,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "c2a4436c3322e698f0a94e91b5015622a42722522debea9f295bf4c5e9ff2480": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Goldmines.in\" tvg-name=\"Goldmines\" tvg-logo=\"https://dtil.tmsimg.com/assets/s143087_ld_h15_aa.png?lock=720x540\" tvg-country=\"IN\" tvg-language=\"hin\" group-title=\"Movies\" nexus-score=\"82\",Goldmines (576p)",
+            "https://tvsen6.aynaott.com/hKrngve2/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -811844,6 +813512,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "e6b7a96e69aa662b963edeb60f8b92f5ea83289ff2eb053cb532cc3bb3cb7f49": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TVSDriveInMovie.us@SD\" tvg-name=\"TVS Drive In Movie\" tvg-country=\"US\" tvg-language=\"English\" tvg-logo=\"https://i.imgur.com/OR9APjb.png\" group-title=\"United States\" x-tier=\"community\" x-status=\"verified\" x-quality=\"720p\",TVS Drive In Movie",
+            "https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -816168,6 +817859,29 @@
         "eef3ec001005f913491beb5638838877a2b8c80e680723a9424153e22fdd6b1e": {
           "block": [
             "#EXTINF:-1 tvg-id=\"CNDFilmMiddleSchoolChannel.cn\" tvg-name=\"CND Film Middle School Channel\" tvg-logo=\"https://i.imgur.com/4uG8HsQ.png\" tvg-country=\"CN\" tvg-language=\"zho\" group-title=\"Movies\" nexus-score=\"66\",CND Film Middle School Channel",
+            "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "d29fd55308e665e62b2db261d815c524e4bd41d7cee61555ecc73a31e381788b": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"CNDFilmMiddleSchoolChannel.cn\" tvg-name=\"CND Film Middle School Channel\" tvg-logo=\"https://i.imgur.com/4uG8HsQ.png\" tvg-country=\"CN\" tvg-language=\"zho\" group-title=\"Movies\" nexus-score=\"76\",CND Film Middle School Channel",
             "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8"
           ],
           "history": [],
@@ -876843,6 +878557,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "452eddbe6a61d4fb18e54fbacb6841aa594752996de23b1e717255ecc99c09a0": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ONMovies.vn\" tvg-name=\"ON Movies\" tvg-logo=\"https://i.ibb.co/fdbgvtT8/IMG-2523.webp\" tvg-country=\"VN\" tvg-language=\"vie\" group-title=\"Movies\" nexus-score=\"94\",ON Movies (1080p)",
+            "https://freem3u.xyz/api/live/play.m3u8?vid=181"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -901123,6 +902860,29 @@
         "2ba74d6c0dcf3d4f80346ffbf9036741490d0412fbb27afdb3abb33ac8b4daa3": {
           "block": [
             "#EXTINF:-1 tvg-id=\"AXNWhite.pl\" tvg-name=\"AXN White\" tvg-logo=\"https://i.imgur.com/DaAyLE7.png\" tvg-country=\"PL\" tvg-language=\"pol\" group-title=\"Series\" nexus-score=\"70\",AXN White (576i)",
+            "http://92.114.85.87:8014/play/a004/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "8e1c746d34740fad6318b128f03a893da7b235af1a9d5431812b2407f59319c9": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AXNWhite.pl\" tvg-name=\"AXN White\" tvg-logo=\"https://i.imgur.com/DaAyLE7.png\" tvg-country=\"PL\" tvg-language=\"pol\" group-title=\"Series\" nexus-score=\"49\",AXN White (576i)",
             "http://92.114.85.87:8014/play/a004/index.m3u8"
           ],
           "history": [],
@@ -946712,6 +948472,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "1dde997d882fc9ceb2013b266bfb8bff3b418a0a4f4c9a83416caf553747d911": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"SudanTV.sd@SD\" tvg-logo=\"https://i.imgur.com/XUPAYAA.png\" group-title=\"Undefined\",Sudan TV (576p)",
+            "http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -967912,6 +969690,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "1d662294ef3184fe1b0010daa1efd1a0391c11d6582d73bb3695cb095fc431e4": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Bolivision.bo@SantaCruz\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png\" group-title=\"General\",Bolivision Santa Cruz (1080p)",
+            "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -979601,6 +981397,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "0da897c4bc9dc7bf684f340b91e9265a6fd0f9779c04ec312e7d8debf517c937": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"BabyTV.uk@MENA\" tvg-logo=\"https://i.imgur.com/4BDJ5FT.png\" group-title=\"Kids\",BabyTV MENA (720p)",
+            "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [
@@ -979610,6 +981424,8 @@
       "movie_candidate": false,
       "movie_confirmed": false,
       "catalogue_languages": [
+        "ara",
+        "eng",
         "spa",
         "tur"
       ],
@@ -993318,6 +995134,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "826d989ed2ae9ca3c51a7397833370d4d324defe59ed266f07868ea7dc544b2f": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"IBMSoulTV.gn\" tvg-name=\"IBM Soul TV\" tvg-logo=\"https://i.imgur.com/k8QBM5W.png\" tvg-country=\"GN\" tvg-language=\"fra\" group-title=\"Movies\" nexus-score=\"99\",IBM Soul TV (480p)",
+            "https://playtv4k.live/live/ibmsoultv/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -996342,6 +998181,34 @@
         "d97279f9219e45af3981f807e3b12e036c7573a5927374312810b1434e8b6fba": {
           "block": [
             "#EXTINF:-1 tvg-id=\"TvoyeKinoRelax.ua\" tvg-name=\"Tvoye Kino Relax\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg\" tvg-country=\"UA\" tvg-language=\"ukr\" group-title=\"Movies\" nexus-score=\"97\",Tvoye Kino Relax",
+            "http://194.213.121.1:4321/udp/228.0.3.175:1234"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ua.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "4cd6b1d3101f55cf64ec6d6e5f2520d3e50b04055008e90b5d38c2104b57a211": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TvoyeKinoRelax.ua\" tvg-name=\"Tvoye Kino Relax\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg\" tvg-country=\"UA\" tvg-language=\"ukr\" group-title=\"Movies\" nexus-score=\"98\",Tvoye Kino Relax",
             "http://194.213.121.1:4321/udp/228.0.3.175:1234"
           ],
           "history": [],
@@ -1000397,6 +1002264,11 @@
               "provider": "Nexonic IPTV",
               "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
               "header": ""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Measured 1080p\""
             }
           ],
           "existing": false,
@@ -1001543,6 +1003415,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "af8b18c7eccd87667cb1ad931e08ad042de802a6e82c223ab06f2ecea09b4cee": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNA70sMovies.ru\" tvg-name=\"ANTENNA 70s Movies\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Classic\" nexus-score=\"98\",ANTENNA 70s Movies",
+            "https://live.antenna-tv.com/70s/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1002171,6 +1004071,34 @@
         "a92eb1a1a036b48fd76717f9c03cba40ae90cd93ef67d058adb8b2a33ff3fa4b": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ANTENNA80sMovies.ru\" tvg-name=\"ANTENNA 80s Movies\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Classic\" nexus-score=\"93\",ANTENNA 80s Movies",
+            "https://live.antenna-tv.com/80s/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "bc0782ab5d8f95f0683fb253c58b11c9800476a84fdc0addc6055b91e4a91bed": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNA80sMovies.ru\" tvg-name=\"ANTENNA 80s Movies\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Classic\" nexus-score=\"95\",ANTENNA 80s Movies",
             "https://live.antenna-tv.com/80s/index.m3u8"
           ],
           "history": [],
@@ -1002828,6 +1004756,34 @@
         "efea72e9620a179c93f0ca13b49ed9855d365fb3a397a6216b4ae860e8674532": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ANTENNAAdventure.ru\" tvg-name=\"ANTENNA Adventure\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"87\",ANTENNA Adventure",
+            "https://live.antenna-tv.com/priklyucheniya/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "3eee1b1f824f31a95b128d6f317c5860e9b86ec0456594c319af7571519413fd": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAAdventure.ru\" tvg-name=\"ANTENNA Adventure\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"91\",ANTENNA Adventure",
             "https://live.antenna-tv.com/priklyucheniya/index.m3u8"
           ],
           "history": [],
@@ -1003514,6 +1005470,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "c36f860c44eaccd3caa2f9ef443febfbac19e923fd5c29745feac604d97b3b02": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAAmoral.ru\" tvg-name=\"ANTENNA Amoral\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"91\",ANTENNA Amoral",
+            "https://live.antenna-tv.com/amoral/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1004147,6 +1006131,34 @@
         "ced7c3fde77a47b713d2ba56cdda5e6154750fcfb2c0b8b08c8b5aa06d4416dc": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ANTENNAChinaHongKong.ru\" tvg-name=\"ANTENNA China & Hong Kong\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"94\",ANTENNA China & Hong Kong",
+            "https://live.antenna-tv.com/kitay/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "e7aaca4a4005483d19c2e2f7b3c5b507e89e84a715c28125a7cc5ff072286492": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAChinaHongKong.ru\" tvg-name=\"ANTENNA China & Hong Kong\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"96\",ANTENNA China & Hong Kong",
             "https://live.antenna-tv.com/kitay/index.m3u8"
           ],
           "history": [],
@@ -1005485,6 +1007497,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "ba957e56685c04784daab66a3966b04884e362000b1622a999727faea18f94af": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNADetective.ru\" tvg-name=\"ANTENNA Detective\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"99\",ANTENNA Detective",
+            "https://live.antenna-tv.com/detektivy/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1006014,6 +1008054,34 @@
         "a7ab4571be00801017e4f2abbe4a46c73f6552f8b7b19b47dbe05076c0e7c747": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ANTENNADisasterMovies.ru\" tvg-name=\"ANTENNA Disaster Movies\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"82\",ANTENNA Disaster Movies",
+            "https://live.antenna-tv.com/katastrofy/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "c1969a38fdfc8b238de8d3f9279dd9cc0a6d91f29c9db8267427126264c63742": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNADisasterMovies.ru\" tvg-name=\"ANTENNA Disaster Movies\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"88\",ANTENNA Disaster Movies",
             "https://live.antenna-tv.com/katastrofy/index.m3u8"
           ],
           "history": [],
@@ -1007983,6 +1010051,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "bd861e00171366cead3c19ed8bf865099204f88deb4a5491e71fce9c83776d90": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAHistoryMovies.ru\" tvg-name=\"ANTENNA History Movies\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"91\",ANTENNA History Movies",
+            "https://live.antenna-tv.com/istoriya/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1008911,6 +1011007,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "2bc3cb6a502747d0fa7dc2f6e46cfc65ae9c2d44e6caab78ac02384d6fc2242e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAKoreanCinema.ru\" tvg-name=\"ANTENNA Korean Cinema\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"99\",ANTENNA Korean Cinema",
+            "https://live.antenna-tv.com/koreyskoe/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1009370,6 +1011494,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "e532e2cbd83620a14bc010f16a791427eadaab4f2482252228bc203ae2b9109f": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAMafiaGangsters.ru\" tvg-name=\"ANTENNA Mafia & Gangsters\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"95\",ANTENNA Mafia & Gangsters",
+            "https://live.antenna-tv.com/mafiya/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1009706,6 +1011858,34 @@
         "aff15eb1b63d6c18cf469959811caf4b7df5fa1ac20a3c8d376f15a5c57bba89": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ANTENNAMartialArts.ru\" tvg-name=\"ANTENNA Martial Arts\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"98\",ANTENNA Martial Arts",
+            "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "d81ea5dc5575d067a4046de47811226100dffd4754055b8bb91d7f26b164e3fe": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAMartialArts.ru\" tvg-name=\"ANTENNA Martial Arts\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"99\",ANTENNA Martial Arts",
             "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8"
           ],
           "history": [],
@@ -1010653,6 +1012833,34 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "c125e888078dc9c6a631f489d5f98e24905f7105fa79dca1cc3d69e88d17532e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNANewReleases.ru\" tvg-name=\"ANTENNA New Releases\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"79\",ANTENNA New Releases",
+            "https://live.antenna-tv.com/novinki/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1011093,6 +1013301,34 @@
         "f4b9ab84f71b2c05f21ed0e03cdfc5d1bad12dfb9bcb1814c86ca5a8eb1ec19a": {
           "block": [
             "#EXTINF:-1 tvg-id=\"ANTENNAWar.ru\" tvg-name=\"ANTENNA War\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"93\",ANTENNA War",
+            "https://live.antenna-tv.com/voennye/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "04833cae3e02f2f60d44153645f70af1a6c070c3114bf8ec39cf1893ffec97e2": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ANTENNAWar.ru\" tvg-name=\"ANTENNA War\" tvg-logo=\"https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"95\",ANTENNA War",
             "https://live.antenna-tv.com/voennye/index.m3u8"
           ],
           "history": [],
@@ -1015117,6 +1017353,24 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "e0b667b7accb5b5372b272a838e3a6ec2aead2b2f159c43dd9971d120d4e4905": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ParamountNetwork.nl\" tvg-name=\"Paramount Network\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Paramount_Network_2024.svg/960px-Paramount_Network_2024.svg.png\" tvg-country=\"NL\" tvg-language=\"nld\" group-title=\"Series\" nexus-score=\"2\",Paramount Network",
+            "http://195.184.91.188:8080/play/14/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1015584,6 +1017838,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "013df9dd0eefb55516e482c43be6afb59f3244ea9e7b0b9d32c1d41a467834ff": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBO2CentralEurope.hu\" tvg-name=\"HBO 2 Central Europe\" tvg-logo=\"https://i.imgur.com/JiWBsLQ.png\" tvg-country=\"HU\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"70\",HBO 2 Central Europe (1080p)",
+            "http://141.94.193.53/HBO2_HD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1015671,6 +1017948,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "af9f85a8c439b9181ef48730a4f9b56c113f3cd454b87ac845c6bdb9a6644ea2": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBO3CentralEurope.hu\" tvg-name=\"HBO 3 Central Europe\" tvg-logo=\"https://i.imgur.com/3QIHh2V.png\" tvg-country=\"HU\" tvg-language=\"hun\" group-title=\"Movies\" nexus-score=\"70\",HBO 3 Central Europe (1080p)",
+            "http://141.94.193.53/HBO3_HD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1015752,6 +1018052,29 @@
               "provider": "IPTV Nexus",
               "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://dearbulut.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "6e605a2869dee5e351bd2955a801e885d6cd57b02ecbef68ea92cda82d6a10f8": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"HBOCentralEurope.hu\" tvg-name=\"HBO Central Europe\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png\" tvg-country=\"HU\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"70\",HBO Central Europe (1080p)",
+            "http://141.94.193.53/HBO_HD/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            },
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
             }
           ],
           "existing": false,
@@ -1044280,6 +1046603,29 @@
           "rights_evidence": "",
           "status": "UNKNOWN_CZ",
           "audio_reviews": []
+        },
+        "053b3c8097d3e7840a93232dc08c69396c49987d8d2145c4e46f249126dc1a99": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Cinema1.ae@SD\" tvg-name=\"Cinema 1\" tvg-country=\"AE\" tvg-language=\"Arabic\" tvg-logo=\"https://i.imgur.com/qvfmqE1.png\" group-title=\"United Arab Emirates\" x-tier=\"community\" x-status=\"verified\" x-quality=\"sd\",Cinema 1",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
         }
       },
       "groups": [],
@@ -1044333,6 +1046679,29 @@
               "provider": "IPTV-ORG",
               "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "2ac00e987c52b90d4f3ac177c1bf76bcc61ad63bdab7dca024427e65b2c2aec0": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"Cinema2.ae@SD\" tvg-name=\"Cinema 2\" tvg-country=\"AE\" tvg-language=\"Arabic\" tvg-logo=\"https://i.imgur.com/rOvgTZf.png\" group-title=\"United Arab Emirates\" x-tier=\"community\" x-status=\"verified\" x-quality=\"sd\",Cinema 2",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
             }
           ],
           "existing": false,
@@ -1044451,6 +1046820,34 @@
               "provider": "IPTV-ORG",
               "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "993b72ff7d13400908432304ef1933748541e69a9542d80db2de6db4fbb01f34": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"FreeTVMovies10Stars.il@SD\" tvg-name=\"FreeTV Movies 10 Stars\" tvg-country=\"IL\" tvg-language=\"English;Hebrew\" tvg-logo=\"https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png\" group-title=\"Israel\" x-tier=\"community\" x-status=\"verified\" x-quality=\"1080p\",FreeTV Movies 10 Stars",
+            "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Measured 1080p\""
             }
           ],
           "existing": false,
@@ -1044806,6 +1047203,29 @@
               "provider": "IPTV-ORG",
               "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
               "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "c3f8aba9d75e3c9631e620bcee9c3cc11476e5c165fbac40a52c8665662c4d69": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"StarMoviesMiddleEast.ae@SD\" tvg-name=\"Star Movies Middle East\" tvg-country=\"AE\" tvg-language=\"Arabic\" tvg-logo=\"https://i.imgur.com/JhT3k6R.png\" group-title=\"United Arab Emirates\" x-tier=\"community\" x-status=\"verified\" x-quality=\"720p\",Star Movies Middle East",
+            "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"All channels\""
+            },
+            {
+              "provider": "Nexonic IPTV",
+              "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
+              "header": "#EXTM3U x-nexonic-playlist=\"Nexonic Verified (working in the last 48 h)\""
             }
           ],
           "existing": false,
@@ -1046202,6 +1048622,765 @@
       ],
       "adult_specialization": false,
       "name": "Vamos"
+    },
+    "OSNMoviesHollywood.ae": {
+      "variants": {
+        "ea0df90c66c3607d84e59fb6b5dec2a6e033cbe4372b5c9c0a59f5e320debdc3": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNMoviesHollywood.ae\" tvg-name=\"OSN Movies Hollywood\" tvg-logo=\"https://i.imgur.com/ygywH3O.png\" tvg-country=\"AE\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"0\",OSN Movies Hollywood (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "a9c01590a1ada879e08d79c1304027f4fb35b316a9033c59a331a68917cc107a": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNMoviesHollywood.ae@SD\" tvg-logo=\"https://i.imgur.com/ygywH3O.png\" group-title=\"Movies\",OSN Movies Hollywood (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [],
+      "baseline": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
+      "catalogue_languages": [
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "OSN Movies Hollywood"
+    },
+    "TCMMiddleEast.us": {
+      "variants": {
+        "047ca4b84f9efee099c89822098d380bead06d3b572f099926a0bd172fb6fa82": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TCMMiddleEast.us\" tvg-name=\"TCM Middle East\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600\" tvg-country=\"US\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"0\",TCM Middle East (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "ea23dc8f364b56d3aa65ca3338e60920df7e942de2b8f3c6853f54532783bfdb": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TCMMiddleEast.us\" tvg-name=\"TCM Middle East\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600\" tvg-country=\"US\" tvg-language=\"eng\" group-title=\"Movies\" nexus-score=\"0\",TCM Middle East (720p)",
+            "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "DuckKota IPTV",
+              "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://DuckKota.github.io/iptv/epg/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        },
+        "db885d20f6c54190b2a474ee241cd85617aa42846acec98ff1fd8e9b114ef0f3": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TCMMiddleEast.us@SD\" tvg-logo=\"https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600\" group-title=\"Movies\",TCM Middle East (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            },
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": false,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [],
+      "baseline": false,
+      "movie_candidate": true,
+      "movie_confirmed": true,
+      "catalogue_languages": [
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "TCM Middle East"
+    },
+    "AmericaSports.ar": {
+      "variants": {
+        "947874265e80917ec84eed1bb4f673c0f4ed58231e6e9c715db3b80d97dbf757": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AmericaSports.ar@SD\" tvg-logo=\"https://i.imgur.com/GOQ9zOI.png\" group-title=\"Sports\",America Sports (1080p)",
+            "http://200.50.155.180:8010/play/a0h0d/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Sports"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "spa"
+      ],
+      "adult_specialization": false,
+      "name": "America Sports"
+    },
+    "AnimalPlanet.br": {
+      "variants": {
+        "558e481b25189d9bc87dfc9140b9fad14a4cd33c45f0f6554e41a0ae74ab4c58": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AnimalPlanet.br@HD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png\" group-title=\"Documentary\",Animal Planet (Brazil) HD (720p)",
+            "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Documentary"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "por"
+      ],
+      "adult_specialization": false,
+      "name": "Animal Planet"
+    },
+    "AnimalPlanetEurope.uk": {
+      "variants": {
+        "9fad81b3b6b77f7087a996b141c60d981e52f2b702ded07de41e551d36e701ca": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"AnimalPlanetEurope.uk@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png\" group-title=\"Documentary\",Animal Planet Europe (540p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Documentary"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "Animal Planet Europe"
+    },
+    "DMAX.uk": {
+      "variants": {
+        "a38a0e83059b72e8342d7426199c1eb0a78f9a28aad7e49112210579cd64ceee": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"DMAX.uk@UK\" tvg-logo=\"https://i.imgur.com/CDsoyjN.png\" group-title=\"Lifestyle\",DMAX (United Kingdom) (576p)",
+            "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Lifestyle"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "DMAX"
+    },
+    "DMC.eg": {
+      "variants": {
+        "b72220243dda1766098386061e924ccb38ae790f3d708c29b743c55379752836": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"DMC.eg@SD\" tvg-logo=\"https://i.imgur.com/iy70Xxr.png\" group-title=\"General\",DMC (720p)",
+            "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "General"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara"
+      ],
+      "adult_specialization": false,
+      "name": "DMC"
+    },
+    "DMCDrama.eg": {
+      "variants": {
+        "a00c7882836f79437b184e6087b87f377acbf21d9bfcdfc17d632102ad68cf9f": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"DMCDrama.eg@SD\" tvg-logo=\"https://i.imgur.com/OOXylJI.png\" group-title=\"Series\",DMC Drama (720p)",
+            "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Series"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara"
+      ],
+      "adult_specialization": false,
+      "name": "DMC Drama"
+    },
+    "ElHayatTV.dz": {
+      "variants": {
+        "e0ddd8c7187b37893f4deec370509a216f3a5a48daf2ce46983fd6ab6cbffd7b": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"ElHayatTV.dz@SD\" tvg-logo=\"https://i.imgur.com/C0s1I8w.png\" group-title=\"General\",El Hayat TV (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "General"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara"
+      ],
+      "adult_specialization": false,
+      "name": "El Hayat TV"
+    },
+    "OSNFamily.ae": {
+      "variants": {
+        "0c56f705907efb995ab2471a605a5fb73e8ba71b06455ec7c54e42ae2420ab77": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNFamily.ae@SD\" tvg-logo=\"https://i.imgur.com/UHKrdBL.png\" group-title=\"Family\",OSN Family (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Family"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara",
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "OSN Family"
+    },
+    "OSNMezze.ae": {
+      "variants": {
+        "d5e5a8ffd03bfcdd49817aebd29f3b22b58df3ef3263874aec9bde7f80020997": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNMezze.ae@SD\" tvg-logo=\"https://i.imgur.com/BGypWYj.png\" group-title=\"Documentary\",OSN Mezze (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Documentary"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "OSN Mezze"
+    },
+    "OSNSeriesPrime.ae": {
+      "variants": {
+        "662a39a060a864da56f488f60d82f4d14213bfd58fa149f2dca2293c425a8c73": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNSeriesPrime.ae@SD\" tvg-logo=\"https://i.imgur.com/5UO3QHi.png\" group-title=\"Series\",OSN Series Prime (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Series"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "OSN Series Prime"
+    },
+    "OSNShowcase.ae": {
+      "variants": {
+        "42f31593af34037b1a56b54ddfd813c8246a9e617e5af61234cfd5a419792d08": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNShowcase.ae@SD\" tvg-logo=\"https://i.imgur.com/o43yDem.png\" group-title=\"General\",OSN Showcase (720p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "General"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "eng"
+      ],
+      "adult_specialization": false,
+      "name": "OSN Showcase"
+    },
+    "OSNYahala.ae": {
+      "variants": {
+        "2403ac8594095eaccfdd3a0209f3cd779d2293312edc75bbe5f25536af363dca": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNYahala.ae@SD\" tvg-logo=\"https://i.imgur.com/FHyYEDC.png\" group-title=\"Entertainment\",OSN Yahala (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Entertainment"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara",
+        "tur"
+      ],
+      "adult_specialization": false,
+      "name": "OSN Yahala"
+    },
+    "OSNYahalaBilArabi.ae": {
+      "variants": {
+        "3db899cf395bf675d334e6dcca75fd98497de9a692b8e53c449cbb515917b926": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"OSNYahalaBilArabi.ae@SD\" tvg-logo=\"https://i.imgur.com/963jtZb.png\" group-title=\"Undefined\",OSN Yahala Bil Arabi (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Undefined"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara",
+        "tur"
+      ],
+      "adult_specialization": false,
+      "name": "OSN Yahala Bil Arabi"
+    },
+    "SSBCTV.ss": {
+      "variants": {
+        "ee03756d2431e721d33f4ee8cfdac53cba6e42b9290d5af17e22161ca496189e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"SSBCTV.ss@SD\" tvg-logo=\"https://i.imgur.com/QpWjbMq.png\" group-title=\"General\",SSBC TV (1080p)",
+            "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "General"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara",
+        "eng",
+        "pga"
+      ],
+      "adult_specialization": false,
+      "name": "SSBC TV"
+    },
+    "TaybaTV.sd": {
+      "variants": {
+        "5a4b910f3cfd6a3adf5fca2cf34319c5af4ec0c66939aec3634d82cc6b7438d2": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TaybaTV.sd@SD\" tvg-logo=\"https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg\" group-title=\"General\",Tayba TV (576p)",
+            "http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "General"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "ara"
+      ],
+      "adult_specialization": false,
+      "name": "Tayba TV"
+    },
+    "TheFilipinoChannelMiddleEast.us": {
+      "variants": {
+        "b0f98a2fd912cafa961dd547e67883e05817ef9c0145318dba16b0acb4d3f269": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TheFilipinoChannelMiddleEast.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png\" group-title=\"Undefined\",The Filipino Channel Middle East (720p)",
+            "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Undefined"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "eng",
+        "tgl"
+      ],
+      "adult_specialization": false,
+      "name": "The Filipino Channel Middle East"
+    },
+    "TVEscola.br": {
+      "variants": {
+        "150af957f259e2760d3398e736fd0eb23d0b1e0c75486bfc15d9ffb311e206f5": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"TVEscola.br@SD\" tvg-logo=\"https://i.imgur.com/OF6aGQj.png\" group-title=\"Undefined\",TV Escola (720p)",
+            "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Undefined"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "por"
+      ],
+      "adult_specialization": false,
+      "name": "TV Escola"
+    },
+    "UrbanDocs.br": {
+      "variants": {
+        "3301e5ecbe027cbc5ec0cfcd6256dff13551dc5571893c8e2f42f0ed48b9cd13": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"UrbanDocs.br@SD\" tvg-logo=\"https://i.imgur.com/hOSHO1T.png\" group-title=\"Documentary\",Urban Docs (720p)",
+            "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Documentary"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "por"
+      ],
+      "adult_specialization": false,
+      "name": "Urban Docs"
+    },
+    "UrbanKids.br": {
+      "variants": {
+        "ff80144379989422b870dd1086dbf18dff45c9ffe566ffa97c1158678c7ff56e": {
+          "block": [
+            "#EXTINF:-1 tvg-id=\"UrbanKids.br@SD\" tvg-logo=\"https://i.imgur.com/bDIeiIH.png\" group-title=\"Kids\",Urban Kids (720p)",
+            "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
+          ],
+          "history": [],
+          "sources": [
+            {
+              "provider": "IPTV-ORG",
+              "url": "https://iptv-org.github.io/iptv/index.m3u",
+              "header": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\""
+            }
+          ],
+          "existing": true,
+          "rights_evidence": "",
+          "status": "UNKNOWN_CZ",
+          "audio_reviews": []
+        }
+      },
+      "groups": [
+        "Kids"
+      ],
+      "baseline": true,
+      "movie_candidate": false,
+      "movie_confirmed": false,
+      "catalogue_languages": [
+        "por"
+      ],
+      "adult_specialization": false,
+      "name": "Urban Kids"
     }
   },
   "version": 1,
