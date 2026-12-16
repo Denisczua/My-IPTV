@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-15T15:50:01.839866+00:00",
+  "at": "2026-12-16T09:04:33.090529+00:00",
   "run_started_at": "2026-12-13T15:40:28.363369+00:00",
   "before": 10416,
   "after": 10420,
   "main_added": 4,
-  "added_this_publication": 1,
+  "added_this_publication": 0,
   "replaced_streams": 0,
   "personal_added": 6,
-  "approved_cz_channels": 4,
+  "approved_cz_channels": 6,
   "sources": [
     {
       "provider": "IPTV Nexus",
@@ -574,8 +574,7 @@
         "open_distribution_unconfirmed": 2199,
         "deferred_by_run_budget": 721,
         "OFFLINE": 3,
-        "official_stream_identity_unconfirmed": 134,
-        "spoken_language_unconfirmed": 2
+        "official_stream_identity_unconfirmed": 134
       }
     },
     "Документальные": {
@@ -4130,10 +4129,13 @@
       "variants": 17,
       "reasons": {
         "open_distribution_unconfirmed": 16,
-        "spoken_language_unconfirmed": 1,
         "deferred_by_run_budget": 2
       },
-      "already_in_main": true
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "bd570f795ebe5bc5a0cef6c3686119e5b8af1c50f3c24e26bf1dce36ad137ced",
+      "language": "rus",
+      "resolution": "1920×1080"
     },
     "Smotrim100Lyubov.ru": {
       "name": "Smotrim 100% Lyubov",
@@ -15871,7 +15873,7 @@
       },
       "already_in_main": true,
       "status": "STABLE_CZ",
-      "selected_variant": "6176ea97712829ef972f3785247495c1421373a62355822ae9ff909bd756a1ce",
+      "selected_variant": "f45f609a6eaf04eede6b7060cf6201c0ba1566faa0e9f72180497fac4f60b849",
       "language": "rus",
       "resolution": "1920×1080"
     },
@@ -37748,7 +37750,7 @@
       "category": "Кино и сериалы",
       "variants": 1,
       "reasons": {},
-      "already_in_main": false,
+      "already_in_main": true,
       "status": "STABLE_CZ",
       "selected_variant": "9a9e94b1a6af4fe2df4675d9a68dbc6c67736b846f6180aa973d05c7f52c33ed",
       "language": "rus",
@@ -37769,10 +37771,12 @@
       "name": "Киножелезо",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {
-        "spoken_language_unconfirmed": 1
-      },
-      "already_in_main": true
+      "reasons": {},
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "e69f25c0f57335df473d88b539e17433ee5e195739ec18eefd39e4585ad70320",
+      "language": "rus",
+      "resolution": "1920×1080"
     },
     "Kinolaffka.ru": {
       "name": "Кинолаффка",
@@ -45673,7 +45677,7 @@
           },
           "already_in_main": true,
           "status": "STABLE_CZ",
-          "selected_variant": "6176ea97712829ef972f3785247495c1421373a62355822ae9ff909bd756a1ce",
+          "selected_variant": "f45f609a6eaf04eede6b7060cf6201c0ba1566faa0e9f72180497fac4f60b849",
           "language": "rus",
           "resolution": "1920×1080"
         },
