@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T11:19:00.287700+00:00",
+  "at": "2026-12-19T16:26:06.293302+00:00",
   "run_started_at": "2026-12-13T15:40:28.363369+00:00",
   "before": 10416,
   "after": 10420,
@@ -561,7 +561,8 @@
       "personal_added": 1,
       "reasons": {
         "open_distribution_unconfirmed": 85,
-        "OFFLINE": 1
+        "OFFLINE": 1,
+        "spoken_language_unconfirmed": 1
       }
     },
     "Кино и сериалы": {
@@ -754,7 +755,7 @@
       "replaced": 0,
       "personal_added": 0,
       "reasons": {
-        "open_distribution_unconfirmed": 1339,
+        "open_distribution_unconfirmed": 1338,
         "deferred_by_run_budget": 2787
       }
     }
@@ -10894,9 +10895,7 @@
       "name": "Cheddar",
       "category": "Другие",
       "variants": 1,
-      "reasons": {
-        "open_distribution_unconfirmed": 1
-      },
+      "reasons": {},
       "already_in_main": false
     },
     "RTDoc.ru": {
@@ -15868,11 +15867,12 @@
       "category": "Охота и рыбалка",
       "variants": 12,
       "reasons": {
-        "open_distribution_unconfirmed": 10
+        "open_distribution_unconfirmed": 10,
+        "spoken_language_unconfirmed": 1
       },
       "already_in_main": true,
       "status": "STABLE_CZ",
-      "selected_variant": "6176ea97712829ef972f3785247495c1421373a62355822ae9ff909bd756a1ce",
+      "selected_variant": "f45f609a6eaf04eede6b7060cf6201c0ba1566faa0e9f72180497fac4f60b849",
       "language": "rus",
       "resolution": "1920×1080"
     },
@@ -37748,21 +37748,21 @@
       "name": "EPIC MEDIA Love",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {},
-      "already_in_main": true,
-      "status": "STABLE_CZ",
-      "selected_variant": "9a9e94b1a6af4fe2df4675d9a68dbc6c67736b846f6180aa973d05c7f52c33ed",
-      "language": "rus",
-      "resolution": "1280×720"
+      "reasons": {
+        "spoken_language_unconfirmed": 1
+      },
+      "already_in_main": true
     },
     "EpicMedia.ru": {
       "name": "EPIC MEDIA",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {
-        "spoken_language_unconfirmed": 1
-      },
-      "already_in_main": true
+      "reasons": {},
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "5008303d2d01ddcae716b81642ba304a55249daf3c75400a6e229e649d0e5b17",
+      "language": "rus",
+      "resolution": "1280×720"
     },
     "Kinozhelezo.ru": {
       "name": "Киножелезо",
@@ -45668,11 +45668,12 @@
           "category": "Охота и рыбалка",
           "variants": 12,
           "reasons": {
-            "open_distribution_unconfirmed": 10
+            "open_distribution_unconfirmed": 10,
+            "spoken_language_unconfirmed": 1
           },
           "already_in_main": true,
           "status": "STABLE_CZ",
-          "selected_variant": "6176ea97712829ef972f3785247495c1421373a62355822ae9ff909bd756a1ce",
+          "selected_variant": "f45f609a6eaf04eede6b7060cf6201c0ba1566faa0e9f72180497fac4f60b849",
           "language": "rus",
           "resolution": "1920×1080"
         },
