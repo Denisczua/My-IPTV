@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-20T10:15:04.608206+00:00",
+  "at": "2026-12-20T16:07:37.428129+00:00",
   "run_started_at": "2026-12-20T09:17:19.583788+00:00",
   "before": 10420,
   "after": 10420,
   "main_added": 0,
   "added_this_publication": 0,
   "replaced_streams": 0,
-  "personal_added": 3,
-  "approved_cz_channels": 5,
+  "personal_added": 4,
+  "approved_cz_channels": 6,
   "sources": [
     {
       "provider": "IPTV Nexus",
@@ -668,8 +668,7 @@
       "reasons": {
         "open_distribution_unconfirmed": 91,
         "OFFLINE": 1,
-        "spoken_language_unconfirmed": 1,
-        "UNKNOWN_CZ": 1
+        "spoken_language_unconfirmed": 1
       }
     },
     "Кино и сериалы": {
@@ -677,13 +676,12 @@
       "found": 764,
       "added": 0,
       "replaced": 0,
-      "personal_added": 2,
+      "personal_added": 3,
       "reasons": {
         "open_distribution_unconfirmed": 3202,
         "deferred_by_run_budget": 730,
         "OFFLINE": 3,
-        "official_stream_identity_unconfirmed": 134,
-        "UNSTABLE_CZ": 1
+        "official_stream_identity_unconfirmed": 134
       }
     },
     "Документальные": {
@@ -4239,10 +4237,13 @@
       "variants": 25,
       "reasons": {
         "open_distribution_unconfirmed": 24,
-        "UNSTABLE_CZ": 1,
         "deferred_by_run_budget": 2
       },
-      "already_in_main": true
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "bd570f795ebe5bc5a0cef6c3686119e5b8af1c50f3c24e26bf1dce36ad137ced",
+      "language": "rus",
+      "resolution": "1920×1080"
     },
     "Smotrim100Lyubov.ru": {
       "name": "Smotrim 100% Lyubov",
@@ -15978,8 +15979,7 @@
       "variants": 14,
       "reasons": {
         "open_distribution_unconfirmed": 11,
-        "spoken_language_unconfirmed": 1,
-        "UNKNOWN_CZ": 1
+        "spoken_language_unconfirmed": 1
       },
       "already_in_main": true,
       "status": "STABLE_CZ",
@@ -52341,8 +52341,7 @@
           "variants": 14,
           "reasons": {
             "open_distribution_unconfirmed": 11,
-            "spoken_language_unconfirmed": 1,
-            "UNKNOWN_CZ": 1
+            "spoken_language_unconfirmed": 1
           },
           "already_in_main": true,
           "status": "STABLE_CZ",
