@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-20T09:22:49.586145+00:00",
+  "at": "2026-12-20T10:15:04.608206+00:00",
   "run_started_at": "2026-12-20T09:17:19.583788+00:00",
   "before": 10420,
   "after": 10420,
   "main_added": 0,
   "added_this_publication": 0,
   "replaced_streams": 0,
-  "personal_added": 1,
-  "approved_cz_channels": 3,
+  "personal_added": 3,
+  "approved_cz_channels": 5,
   "sources": [
     {
       "provider": "IPTV Nexus",
@@ -677,14 +677,13 @@
       "found": 764,
       "added": 0,
       "replaced": 0,
-      "personal_added": 0,
+      "personal_added": 2,
       "reasons": {
         "open_distribution_unconfirmed": 3202,
         "deferred_by_run_budget": 730,
         "OFFLINE": 3,
         "official_stream_identity_unconfirmed": 134,
-        "UNSTABLE_CZ": 1,
-        "spoken_language_unconfirmed": 2
+        "UNSTABLE_CZ": 1
       }
     },
     "Документальные": {
@@ -37509,10 +37508,12 @@
       "name": "EPIC MEDIA Love",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {
-        "spoken_language_unconfirmed": 1
-      },
-      "already_in_main": true
+      "reasons": {},
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "9a9e94b1a6af4fe2df4675d9a68dbc6c67736b846f6180aa973d05c7f52c33ed",
+      "language": "rus",
+      "resolution": "1280×720"
     },
     "EpicMedia.ru": {
       "name": "EPIC MEDIA",
@@ -37529,10 +37530,12 @@
       "name": "Киножелезо",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {
-        "spoken_language_unconfirmed": 1
-      },
-      "already_in_main": true
+      "reasons": {},
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "e69f25c0f57335df473d88b539e17433ee5e195739ec18eefd39e4585ad70320",
+      "language": "rus",
+      "resolution": "1920×1080"
     },
     "Kinolaffka.ru": {
       "name": "Кинолаффка",
