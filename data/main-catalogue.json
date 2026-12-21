@@ -32919,7 +32919,97 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoFantastika.ru\" tvg-chno=\"6949\" tvg-name=\"City Eden KinoFantastika\" tvg-logo=\"https://i.imgur.com/I64FeIO.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoFantastika",
             "https://cityeden.catcast.tv/content/45268/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:40:46.530667+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 97736,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 2301941,
+                "audio_bitrate": 264982,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 17.717
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 108.626,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3c5e63a989cdf93c61054c99de35d53e1ec9ee586a8255254866cf08192f6491"
+            },
+            {
+              "at": "2026-11-30T03:46:33.544289+00:00",
+              "region": "CZ",
+              "result": "quality_fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 1999408,
+              "download_bytes_per_second": 1086671,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 0,
+                "audio_bitrate": 264725,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.455
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 4.157,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.009,
+              "decoded_audio_seconds": 25.016,
+              "video_continuous": false,
+              "audio_continuous": false,
+              "video_frames": 1176,
+              "audio_frames": 1034,
+              "max_video_gap": 0.0799999999999983,
+              "max_audio_gap": 3.0000199999999992,
+              "long_silence": false,
+              "long_freeze": false,
+              "reason": "Decoded sample too short or timestamp discontinuity; inspect measured spans and gaps",
+              "elapsed_seconds": 52.803,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9893913269042969,
+                "speech_seconds": 19.95,
+                "characters": 143,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "26359f12220688e06363be9f7cec3929deae7297b07234e97b3960ff12413976"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -32947,7 +33037,97 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoFantastika.ru\" tvg-name=\"City Eden KinoFantastika\" tvg-logo=\"https://i.imgur.com/I64FeIO.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",City Eden KinoFantastika",
             "https://cityeden.catcast.tv/content/45268/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:40:46.530667+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 97736,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 2301941,
+                "audio_bitrate": 264982,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 17.717
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 108.626,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3c5e63a989cdf93c61054c99de35d53e1ec9ee586a8255254866cf08192f6491"
+            },
+            {
+              "at": "2026-11-30T03:46:33.544289+00:00",
+              "region": "CZ",
+              "result": "quality_fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 1999408,
+              "download_bytes_per_second": 1086671,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 0,
+                "audio_bitrate": 264725,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.455
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 4.157,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.009,
+              "decoded_audio_seconds": 25.016,
+              "video_continuous": false,
+              "audio_continuous": false,
+              "video_frames": 1176,
+              "audio_frames": 1034,
+              "max_video_gap": 0.0799999999999983,
+              "max_audio_gap": 3.0000199999999992,
+              "long_silence": false,
+              "long_freeze": false,
+              "reason": "Decoded sample too short or timestamp discontinuity; inspect measured spans and gaps",
+              "elapsed_seconds": 52.803,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9893913269042969,
+                "speech_seconds": 19.95,
+                "characters": 143,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "26359f12220688e06363be9f7cec3929deae7297b07234e97b3960ff12413976"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -32970,7 +33150,97 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoFantastika.ru\" tvg-chno=\"6949\" tvg-name=\"City Eden KinoFantastika\" tvg-logo=\"https://i.imgur.com/I64FeIO.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoFantastika",
             "https://cityeden.catcast.tv/content/45268/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:40:46.530667+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 97736,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 2301941,
+                "audio_bitrate": 264982,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 17.717
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 108.626,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3c5e63a989cdf93c61054c99de35d53e1ec9ee586a8255254866cf08192f6491"
+            },
+            {
+              "at": "2026-11-30T03:46:33.544289+00:00",
+              "region": "CZ",
+              "result": "quality_fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 1999408,
+              "download_bytes_per_second": 1086671,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 0,
+                "audio_bitrate": 264725,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.455
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 4.157,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.009,
+              "decoded_audio_seconds": 25.016,
+              "video_continuous": false,
+              "audio_continuous": false,
+              "video_frames": 1176,
+              "audio_frames": 1034,
+              "max_video_gap": 0.0799999999999983,
+              "max_audio_gap": 3.0000199999999992,
+              "long_silence": false,
+              "long_freeze": false,
+              "reason": "Decoded sample too short or timestamp discontinuity; inspect measured spans and gaps",
+              "elapsed_seconds": 52.803,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9893913269042969,
+                "speech_seconds": 19.95,
+                "characters": 143,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "26359f12220688e06363be9f7cec3929deae7297b07234e97b3960ff12413976"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -53480,6 +53750,61 @@
               },
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "757acde1eebc4e6b9e57f5524d9905d1b0ce90e5a39043c9ec1883ccac9277ab"
+            },
+            {
+              "at": "2026-12-21T10:54:05.031353+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 3515368,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 6785416,
+                "audio_bitrate": 98794,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 0.982
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 1.215,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.002,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000001296,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 27.892,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.7979981899261475,
+                "speech_seconds": 2.0,
+                "characters": 24,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "9ca91abdbbeff2eddafbc38ab43ab8621595350b951529d419dc8374e009cef0"
             }
           ],
           "sources": [
@@ -56449,7 +56774,19 @@
             "#EXTINF:-1 tvg-id=\"Smotrim100Klassika.ru\" tvg-name=\"Smotrim 100% Klassika\" tvg-logo=\"https://i.imgur.com/aASNpKq.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"99\",Smotrim 100% Klassika",
             "https://player.smotrim.ru/iframe/stream/live_id/78a66c7c-df38-4091-b2e1-9eeeb4c96338"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-29T15:24:52.140690+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTML response instead of media",
+              "http_status": null,
+              "elapsed_seconds": 0.267,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "6413e3dcbc5b1f4aa95e7dba31b236b1aeb1217dc8a4cfeedc8748af886b0f6f"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -144686,6 +145023,62 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "318b7ef2fe0b5620778811be4c8c83085dcb7b824eb3ffd3e50f2c14603392c1"
+            },
+            {
+              "at": "2026-12-21T10:54:52.681536+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1791743,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 2821908,
+                "audio_bitrate": 130982,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.428
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.684,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 29.712,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9818540811538696,
+                "speech_seconds": 11.68,
+                "characters": 132,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "e262df06bc28ec4a679dd0f5b836ec2ebf58581568ea8726f9fc538f32b9926e"
             }
           ],
           "sources": [
@@ -157343,7 +157736,96 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoAction.ru\" tvg-chno=\"6943\" tvg-name=\"City Eden KinoAction\" tvg-logo=\"https://i.imgur.com/uuzuvD0.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoAction",
             "https://cityeden.catcast.tv/content/41333/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:34:04.568370+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 99054,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 30.0,
+                "channels": 2,
+                "bitrate": 1440035,
+                "audio_bitrate": 264658,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 15.284
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 60.431,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "65abdd4f5261aee116dec5a009a211fc6a578ccba2b1f57a2c0e4b76c5e11b22"
+            },
+            {
+              "at": "2026-11-29T19:46:40.193063+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1444933,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 30.0,
+                "channels": 2,
+                "bitrate": 1302384,
+                "audio_bitrate": 263916,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.541
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 2.407,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 751,
+              "audio_frames": 1078,
+              "max_video_gap": 0.033345000000000624,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.047,
+              "speech_language": {
+                "language": "en",
+                "probability": 0.5640232563018799,
+                "speech_seconds": 0,
+                "characters": 0,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "8e551445e7eb1b95bf1b3ade845128c0c92fe9a3c0e74677c4b40051492526d0"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -157371,7 +157853,96 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoAction.ru\" tvg-name=\"City Eden KinoAction\" tvg-logo=\"https://i.imgur.com/uuzuvD0.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"12\",City Eden KinoAction",
             "https://cityeden.catcast.tv/content/41333/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:34:04.568370+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 99054,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 30.0,
+                "channels": 2,
+                "bitrate": 1440035,
+                "audio_bitrate": 264658,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 15.284
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 60.431,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "65abdd4f5261aee116dec5a009a211fc6a578ccba2b1f57a2c0e4b76c5e11b22"
+            },
+            {
+              "at": "2026-11-29T19:46:40.193063+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1444933,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 30.0,
+                "channels": 2,
+                "bitrate": 1302384,
+                "audio_bitrate": 263916,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.541
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 2.407,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 751,
+              "audio_frames": 1078,
+              "max_video_gap": 0.033345000000000624,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.047,
+              "speech_language": {
+                "language": "en",
+                "probability": 0.5640232563018799,
+                "speech_seconds": 0,
+                "characters": 0,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "8e551445e7eb1b95bf1b3ade845128c0c92fe9a3c0e74677c4b40051492526d0"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -157394,7 +157965,96 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoAction.ru\" tvg-chno=\"6943\" tvg-name=\"City Eden KinoAction\" tvg-logo=\"https://i.imgur.com/uuzuvD0.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoAction",
             "https://cityeden.catcast.tv/content/41333/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:34:04.568370+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 99054,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 30.0,
+                "channels": 2,
+                "bitrate": 1440035,
+                "audio_bitrate": 264658,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 15.284
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 60.431,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "65abdd4f5261aee116dec5a009a211fc6a578ccba2b1f57a2c0e4b76c5e11b22"
+            },
+            {
+              "at": "2026-11-29T19:46:40.193063+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1444933,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 30.0,
+                "channels": 2,
+                "bitrate": 1302384,
+                "audio_bitrate": 263916,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.541
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 2.407,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 751,
+              "audio_frames": 1078,
+              "max_video_gap": 0.033345000000000624,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.047,
+              "speech_language": {
+                "language": "en",
+                "probability": 0.5640232563018799,
+                "speech_seconds": 0,
+                "characters": 0,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "8e551445e7eb1b95bf1b3ade845128c0c92fe9a3c0e74677c4b40051492526d0"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -191862,6 +192522,16 @@
               "elapsed_seconds": 10.041,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "99013cbbdcf521d1ccbd23b6982cbf85058aae7e1d9bb1d79b40bc90c6d8d2ab"
+            },
+            {
+              "at": "2026-12-21T10:52:48.816492+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.035,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "e2f7429e2d455e819883bb0e4c14d6912601f0a26be66c4e094acff3a8e5ff3a"
             }
           ],
           "sources": [
@@ -192011,6 +192681,16 @@
               "elapsed_seconds": 10.041,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "99013cbbdcf521d1ccbd23b6982cbf85058aae7e1d9bb1d79b40bc90c6d8d2ab"
+            },
+            {
+              "at": "2026-12-21T10:52:48.816492+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.035,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "e2f7429e2d455e819883bb0e4c14d6912601f0a26be66c4e094acff3a8e5ff3a"
             }
           ],
           "sources": [
@@ -192125,6 +192805,16 @@
               "elapsed_seconds": 10.041,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "99013cbbdcf521d1ccbd23b6982cbf85058aae7e1d9bb1d79b40bc90c6d8d2ab"
+            },
+            {
+              "at": "2026-12-21T10:52:48.816492+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.035,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "e2f7429e2d455e819883bb0e4c14d6912601f0a26be66c4e094acff3a8e5ff3a"
             }
           ],
           "sources": [
@@ -203999,6 +204689,16 @@
               "elapsed_seconds": 10.28,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "3211575261f1be4bbb55368f36ececcec9cf28faad1da445345450b0508a56d4"
+            },
+            {
+              "at": "2026-12-21T10:50:16.892308+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.279,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "97d19e41981728cc0f20d4b9962b50556001d91fb313bdfce6c4ff60ef71c1f9"
             }
           ],
           "existing": false,
@@ -256916,6 +257616,62 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "7fb47d60ee7334b999ed05b73320238af542e6989473e00fb17ffbd92a33d8e8"
+            },
+            {
+              "at": "2026-12-21T10:54:05.036135+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1672109,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 3488493,
+                "audio_bitrate": 130365,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.319
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.652,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 29.647,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9651331305503845,
+                "speech_seconds": 16.0,
+                "characters": 228,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3d197a20f457844c95147fd477c97e03379a3661440e3caa55343cb52c6c688a"
             }
           ],
           "sources": [
@@ -388713,6 +389469,62 @@
               },
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "3a9786b1944b665ce39aafd2fb0afdc5149ce8485a81e1a62ccc670ba367fc23"
+            },
+            {
+              "at": "2026-12-21T10:52:48.816712+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 3262982,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "rus",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 0,
+                "default_audio_index": 0,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 8844992,
+                "audio_bitrate": 129220,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 0.985
+              },
+              "russian_audio_confirmed": true,
+              "audio_language_evidence": "FFprobe audio stream language tag",
+              "startup_seconds": 1.244,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1172,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.04266700000000001,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 27.83,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9220086336135864,
+                "speech_seconds": 19.6,
+                "characters": 262,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "b70e1aa49a26f690fedc33417b0aeaddf75b4a1c039580276a63dffe214dc3d9"
             }
           ],
           "sources": [
@@ -398060,7 +398872,96 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoDrama.ru\" tvg-chno=\"6948\" tvg-name=\"City Eden KinoDrama\" tvg-logo=\"https://i.imgur.com/29ddffh.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoDrama",
             "https://cityeden.catcast.tv/content/45269/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:38:59.098221+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 115774,
+              "media": {
+                "width": 1280,
+                "height": 544,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 3185492,
+                "audio_bitrate": 264773,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 18.674
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 105.767,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0cf313a39c446bad5ff2f0a30313f93f4ab79b2159aea2c84f9abb208985595e"
+            },
+            {
+              "at": "2026-11-30T03:45:54.826544+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1269041,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 2835444,
+                "audio_bitrate": 258528,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.625
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.987,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04166700000000034,
+              "max_audio_gap": 0.023220199999999996,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.461,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.969362735748291,
+                "speech_seconds": 17.0,
+                "characters": 171,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "36616646c8c7a296459aec430736194fe3887cb589816734f2f527f23f150063"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -398088,7 +398989,96 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoDrama.ru\" tvg-name=\"City Eden KinoDrama\" tvg-logo=\"https://i.imgur.com/29ddffh.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",City Eden KinoDrama",
             "https://cityeden.catcast.tv/content/45269/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:38:59.098221+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 115774,
+              "media": {
+                "width": 1280,
+                "height": 544,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 3185492,
+                "audio_bitrate": 264773,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 18.674
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 105.767,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0cf313a39c446bad5ff2f0a30313f93f4ab79b2159aea2c84f9abb208985595e"
+            },
+            {
+              "at": "2026-11-30T03:45:54.826544+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1269041,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 2835444,
+                "audio_bitrate": 258528,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.625
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.987,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04166700000000034,
+              "max_audio_gap": 0.023220199999999996,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.461,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.969362735748291,
+                "speech_seconds": 17.0,
+                "characters": 171,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "36616646c8c7a296459aec430736194fe3887cb589816734f2f527f23f150063"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -398111,7 +399101,96 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoDrama.ru\" tvg-chno=\"6948\" tvg-name=\"City Eden KinoDrama\" tvg-logo=\"https://i.imgur.com/29ddffh.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoDrama",
             "https://cityeden.catcast.tv/content/45269/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:38:59.098221+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 115774,
+              "media": {
+                "width": 1280,
+                "height": 544,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 3185492,
+                "audio_bitrate": 264773,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 18.674
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 105.767,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0cf313a39c446bad5ff2f0a30313f93f4ab79b2159aea2c84f9abb208985595e"
+            },
+            {
+              "at": "2026-11-30T03:45:54.826544+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1269041,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 2835444,
+                "audio_bitrate": 258528,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.625
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.987,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04166700000000034,
+              "max_audio_gap": 0.023220199999999996,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.461,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.969362735748291,
+                "speech_seconds": 17.0,
+                "characters": 171,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "36616646c8c7a296459aec430736194fe3887cb589816734f2f527f23f150063"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -414299,7 +415378,98 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoAsia.ru\" tvg-chno=\"6945\" tvg-name=\"City Eden KinoAsia\" tvg-logo=\"https://i.imgur.com/gaket4B.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoAsia",
             "https://cityeden.catcast.tv/content/34393/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:36:16.660370+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 99097,
+              "media": {
+                "width": 1280,
+                "height": 536,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 11444244,
+                "audio_bitrate": 194834,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 13.31
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 67.353,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0df0b5f1d5175db15c12571801609e7da8b360652be29871c8297e4949590e71"
+            },
+            {
+              "at": "2026-11-29T19:47:18.523771+00:00",
+              "region": "CZ",
+              "result": "quality_fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1343548,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 115032200,
+                "audio_bitrate": 130291,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.664
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 5.493,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.08,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": false,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1075,
+              "max_video_gap": 0.17333300000000307,
+              "max_audio_gap": 0.06965999999999894,
+              "long_silence": false,
+              "long_freeze": false,
+              "reason": "Decoded sample too short or timestamp discontinuity; inspect measured spans and gaps",
+              "elapsed_seconds": 34.699,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9924843907356262,
+                "speech_seconds": 14.0,
+                "characters": 172,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "df842ad0fe533771170af6972d91ee48abd5ec9a854e745fead09554d1c49cc7"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -414327,7 +415497,98 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoAsia.ru\" tvg-name=\"City Eden KinoAsia\" tvg-logo=\"https://i.imgur.com/gaket4B.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",City Eden KinoAsia",
             "https://cityeden.catcast.tv/content/34393/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:36:16.660370+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 99097,
+              "media": {
+                "width": 1280,
+                "height": 536,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 11444244,
+                "audio_bitrate": 194834,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 13.31
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 67.353,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0df0b5f1d5175db15c12571801609e7da8b360652be29871c8297e4949590e71"
+            },
+            {
+              "at": "2026-11-29T19:47:18.523771+00:00",
+              "region": "CZ",
+              "result": "quality_fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1343548,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 115032200,
+                "audio_bitrate": 130291,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.664
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 5.493,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.08,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": false,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1075,
+              "max_video_gap": 0.17333300000000307,
+              "max_audio_gap": 0.06965999999999894,
+              "long_silence": false,
+              "long_freeze": false,
+              "reason": "Decoded sample too short or timestamp discontinuity; inspect measured spans and gaps",
+              "elapsed_seconds": 34.699,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9924843907356262,
+                "speech_seconds": 14.0,
+                "characters": 172,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "df842ad0fe533771170af6972d91ee48abd5ec9a854e745fead09554d1c49cc7"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -414350,7 +415611,98 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoAsia.ru\" tvg-chno=\"6945\" tvg-name=\"City Eden KinoAsia\" tvg-logo=\"https://i.imgur.com/gaket4B.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoAsia",
             "https://cityeden.catcast.tv/content/34393/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:36:16.660370+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 99097,
+              "media": {
+                "width": 1280,
+                "height": 536,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 11444244,
+                "audio_bitrate": 194834,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 13.31
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 67.353,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0df0b5f1d5175db15c12571801609e7da8b360652be29871c8297e4949590e71"
+            },
+            {
+              "at": "2026-11-29T19:47:18.523771+00:00",
+              "region": "CZ",
+              "result": "quality_fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1343548,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 115032200,
+                "audio_bitrate": 130291,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.664
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 5.493,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.08,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": false,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1075,
+              "max_video_gap": 0.17333300000000307,
+              "max_audio_gap": 0.06965999999999894,
+              "long_silence": false,
+              "long_freeze": false,
+              "reason": "Decoded sample too short or timestamp discontinuity; inspect measured spans and gaps",
+              "elapsed_seconds": 34.699,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9924843907356262,
+                "speech_seconds": 14.0,
+                "characters": 172,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "df842ad0fe533771170af6972d91ee48abd5ec9a854e745fead09554d1c49cc7"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -442903,6 +444255,16 @@
               "elapsed_seconds": 0.262,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "834d73646ef1a6ac2d7df6587e4f264f02348936901e526655581813cd4f3659"
+            },
+            {
+              "at": "2026-12-21T10:51:12.178928+00:00",
+              "region": "CZ",
+              "result": "unknown",
+              "measurement_version": 3,
+              "reason": "Private/local network endpoint is not a public broadcast",
+              "elapsed_seconds": 0.204,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3c09c8d08a9c83ec753dce497fa736f2c8d610a37248d0d6c45eb5036038ff1b"
             }
           ],
           "sources": [
@@ -494380,7 +495742,76 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoKlassika.ru\" tvg-chno=\"6950\" tvg-name=\"City Eden KinoKlassika\" tvg-logo=\"https://i.imgur.com/0qGCS1S.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoKlassika",
             "https://cityeden.catcast.tv/content/34185/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:42:36.871317+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 142751,
+              "reason": "Media timeout",
+              "elapsed_seconds": 51.311,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "7e5dcf34c1235334a4aad268307750af23ac67ff7300974d386de4fb783dd9c6"
+            },
+            {
+              "at": "2026-11-30T03:47:33.027496+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1445908,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 5511811,
+                "audio_bitrate": 264830,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.691
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 2.051,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04167800000000099,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.117,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.977006733417511,
+                "speech_seconds": 6.0,
+                "characters": 61,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "69481de9764c865f6ec83960d6b11920f32132cedad1c6333a5a9fa7eb13e2f7"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -494408,7 +495839,76 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoKlassika.ru\" tvg-name=\"City Eden KinoKlassika\" tvg-logo=\"https://i.imgur.com/0qGCS1S.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"10\",City Eden KinoKlassika",
             "https://cityeden.catcast.tv/content/34185/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:42:36.871317+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 142751,
+              "reason": "Media timeout",
+              "elapsed_seconds": 51.311,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "7e5dcf34c1235334a4aad268307750af23ac67ff7300974d386de4fb783dd9c6"
+            },
+            {
+              "at": "2026-11-30T03:47:33.027496+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1445908,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 5511811,
+                "audio_bitrate": 264830,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.691
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 2.051,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04167800000000099,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.117,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.977006733417511,
+                "speech_seconds": 6.0,
+                "characters": 61,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "69481de9764c865f6ec83960d6b11920f32132cedad1c6333a5a9fa7eb13e2f7"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -494431,7 +495931,76 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoKlassika.ru\" tvg-chno=\"6950\" tvg-name=\"City Eden KinoKlassika\" tvg-logo=\"https://i.imgur.com/0qGCS1S.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"5\",City Eden KinoKlassika",
             "https://cityeden.catcast.tv/content/34185/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:42:36.871317+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 142751,
+              "reason": "Media timeout",
+              "elapsed_seconds": 51.311,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "7e5dcf34c1235334a4aad268307750af23ac67ff7300974d386de4fb783dd9c6"
+            },
+            {
+              "at": "2026-11-30T03:47:33.027496+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1445908,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 5511811,
+                "audio_bitrate": 264830,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.691
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 2.051,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04167800000000099,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 31.117,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.977006733417511,
+                "speech_seconds": 6.0,
+                "characters": 61,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "69481de9764c865f6ec83960d6b11920f32132cedad1c6333a5a9fa7eb13e2f7"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -540898,6 +542467,61 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "034fa5499905665f38d8d876e6ffb4ffdcd712f48d74cab7da91b5bb8c384526"
+            },
+            {
+              "at": "2026-12-21T10:56:28.570806+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1943395,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 6886395,
+                "audio_bitrate": 130475,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.51
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 1.849,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 29.557,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9143925309181213,
+                "speech_seconds": 12.94,
+                "characters": 63,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "66358172fe974fe3149966edd191ab05f7ce8f898be52d410bad9431a62f0ba4"
             }
           ],
           "sources": [
@@ -616262,6 +617886,63 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "91229232e7ea8171f494ede32315d2ac6f00bfb3e67ba080adfe38d9cd1a7191"
+            },
+            {
+              "at": "2026-12-21T10:53:30.267549+00:00",
+              "region": "CZ",
+              "result": "quality_fail",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 4213166,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 1565581,
+                "audio_bitrate": 131598,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 0.653
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 2.087,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": false,
+              "video_frames": 626,
+              "audio_frames": 1078,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.0464626,
+              "long_silence": false,
+              "long_freeze": false,
+              "reason": "Decoded sample too short or timestamp discontinuity; inspect measured spans and gaps",
+              "elapsed_seconds": 27.046,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9849367737770081,
+                "speech_seconds": 19.92,
+                "characters": 295,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "695dfa427ca85c51223e067f89c52c56190691c6f042d1a0abe69524ea2c240e"
             }
           ],
           "existing": false,
@@ -729757,7 +731438,72 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoKomediya.ru\" tvg-chno=\"6951\" tvg-name=\"City Eden KinoKomediya\" tvg-logo=\"https://i.imgur.com/Aga2XVA.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoKomediya",
             "https://cityeden.catcast.tv/content/41331/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:43:29.494134+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "Media timeout",
+              "elapsed_seconds": 10.246,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ecd2bba847372a648719c148882b9454f8389deaa20e17de1f9f5f5ef535bb25"
+            },
+            {
+              "at": "2026-11-30T03:48:15.389758+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1435553,
+              "media": {
+                "width": 1280,
+                "height": 688,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 3298806,
+                "audio_bitrate": 258570,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.592
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 1.955,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04166700000000034,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.065,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9747485518455505,
+                "speech_seconds": 2.24,
+                "characters": 27,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ad5b4bcf5df057f0791b9f238bf5d818a025d531138b456f334666f95ee17b0d"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -729785,7 +731531,72 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoKomediya.ru\" tvg-name=\"City Eden KinoKomediya\" tvg-logo=\"https://i.imgur.com/Aga2XVA.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",City Eden KinoKomediya",
             "https://cityeden.catcast.tv/content/41331/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:43:29.494134+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "Media timeout",
+              "elapsed_seconds": 10.246,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ecd2bba847372a648719c148882b9454f8389deaa20e17de1f9f5f5ef535bb25"
+            },
+            {
+              "at": "2026-11-30T03:48:15.389758+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1435553,
+              "media": {
+                "width": 1280,
+                "height": 688,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 3298806,
+                "audio_bitrate": 258570,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.592
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 1.955,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04166700000000034,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.065,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9747485518455505,
+                "speech_seconds": 2.24,
+                "characters": 27,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ad5b4bcf5df057f0791b9f238bf5d818a025d531138b456f334666f95ee17b0d"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -729808,7 +731619,72 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoKomediya.ru\" tvg-chno=\"6951\" tvg-name=\"City Eden KinoKomediya\" tvg-logo=\"https://i.imgur.com/Aga2XVA.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoKomediya",
             "https://cityeden.catcast.tv/content/41331/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:43:29.494134+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "Media timeout",
+              "elapsed_seconds": 10.246,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ecd2bba847372a648719c148882b9454f8389deaa20e17de1f9f5f5ef535bb25"
+            },
+            {
+              "at": "2026-11-30T03:48:15.389758+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 1435553,
+              "media": {
+                "width": 1280,
+                "height": 688,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 24.0,
+                "channels": 2,
+                "bitrate": 3298806,
+                "audio_bitrate": 258570,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 1.592
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 1.955,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.008,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 601,
+              "audio_frames": 1078,
+              "max_video_gap": 0.04166700000000034,
+              "max_audio_gap": 0.02324300000000079,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.065,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9747485518455505,
+                "speech_seconds": 2.24,
+                "characters": 27,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ad5b4bcf5df057f0791b9f238bf5d818a025d531138b456f334666f95ee17b0d"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -800275,6 +802151,62 @@
               },
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "32159ab8fc89bf676faf9a596d1c937132712a8524d75aee9241948ceeb1ea32"
+            },
+            {
+              "at": "2026-12-21T10:51:12.179260+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1829567,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 4415083,
+                "audio_bitrate": 130676,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.768
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.74,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1170,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.04266699999999979,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 29.892,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9520779252052307,
+                "speech_seconds": 19.96,
+                "characters": 250,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "d2e2e4d0189702df8275df08f9c92f40bab00eb96eb4b0a39165ba9b4786f85f"
             }
           ],
           "sources": [
@@ -800999,6 +802931,62 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "b7c4efedab2d10b837893de60897775e04dc1b3edfe43fac11b6c9f61291255b"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552474+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1954891,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "und",
+                "russian_default": true,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 4639195,
+                "audio_bitrate": 130465,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.369
+              },
+              "russian_audio_confirmed": true,
+              "startup_seconds": 1.814,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1172,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.04266600000000054,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 29.348,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9779723882675171,
+                "speech_seconds": 19.9,
+                "characters": 241,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "94320b8e690e7d984332bd79f7b8c77d0da6c3aff10c6c0a9a46d5052f8f4064"
             }
           ],
           "sources": [
@@ -801232,6 +803220,61 @@
               },
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "810fc10e46e3f9f763e9c13bf64c3d9a97c0fd4fff153287fb26e1bc0de8a80b"
+            },
+            {
+              "at": "2026-12-21T10:50:16.892172+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1797443,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 4807947,
+                "audio_bitrate": 130395,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.497
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 1.944,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.043,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.8803574442863464,
+                "speech_seconds": 2.0,
+                "characters": 20,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "3de3f62fd7264268512c521a1a3e8bcb71da417073d62faef050f849dea606e5"
             }
           ],
           "sources": [
@@ -818583,7 +820626,79 @@
             "#EXTINF:-1 tvg-id=\"SilkWayCinema.kz\" tvg-chno=\"5226\" tvg-name=\"Silk Way Cinema\" tvg-logo=\"https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png\" tvg-country=\"KZ\" tvg-language=\"kaz;rus\" group-title=\"Movies\" nexus-score=\"96\",Silk Way Cinema (1080p)",
             "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-27T02:14:05.388726+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 713554,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "rus",
+                "russian_default": false,
+                "audio_tracks": 5,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 0,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 2995656,
+                "audio_bitrate": 130716,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 13.393
+              },
+              "russian_audio_confirmed": true,
+              "audio_language_evidence": "FFprobe audio stream language tag",
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 31.73,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "366436d0a20116dee1928ea231a817f174a6b0c1f557d3cd343b478387876c3f"
+            },
+            {
+              "at": "2026-11-30T19:40:25.436462+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "playback_selection": "master_with_external_audio",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 661724,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "rus",
+                "russian_default": false,
+                "audio_tracks": 5,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 0,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 3042369,
+                "audio_bitrate": 137810,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 15.652
+              },
+              "russian_audio_confirmed": true,
+              "audio_language_evidence": "FFprobe audio stream language tag",
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 35.01,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "fb422694ef7b6437b57ba0adc6e489aa748cd321991ef138df255e54e26b5e20"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -818611,7 +820726,79 @@
             "#EXTINF:-1 tvg-id=\"SilkWayCinema.kz\" tvg-chno=\"5226\" tvg-name=\"Silk Way Cinema\" tvg-logo=\"https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png\" tvg-country=\"KZ\" tvg-language=\"kaz;rus\" group-title=\"Movies\" nexus-score=\"98\",Silk Way Cinema (1080p)",
             "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-27T02:14:05.388726+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 713554,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "rus",
+                "russian_default": false,
+                "audio_tracks": 5,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 0,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 2995656,
+                "audio_bitrate": 130716,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 13.393
+              },
+              "russian_audio_confirmed": true,
+              "audio_language_evidence": "FFprobe audio stream language tag",
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 31.73,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "366436d0a20116dee1928ea231a817f174a6b0c1f557d3cd343b478387876c3f"
+            },
+            {
+              "at": "2026-11-30T19:40:25.436462+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "playback_selection": "master_with_external_audio",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 661724,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "rus",
+                "audio_language_tag": "rus",
+                "russian_default": false,
+                "audio_tracks": 5,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 0,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 3042369,
+                "audio_bitrate": 137810,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 15.652
+              },
+              "russian_audio_confirmed": true,
+              "audio_language_evidence": "FFprobe audio stream language tag",
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 35.01,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "fb422694ef7b6437b57ba0adc6e489aa748cd321991ef138df255e54e26b5e20"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -832482,6 +834669,17 @@
               "elapsed_seconds": 0.474,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "7440e6f348e53d35224383d3f34a65ee5323cae176b0cf0dc0750fdd219ae11f"
+            },
+            {
+              "at": "2026-12-21T10:53:30.268561+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 404",
+              "http_status": 404,
+              "elapsed_seconds": 0.412,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "7e9092383da5b26a309a5115799a4cecb1fd37a0267d62ec0b9d4d73b6e18bef"
             }
           ],
           "sources": [
@@ -868144,7 +870342,32 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoMistika.ru\" tvg-chno=\"6952\" tvg-name=\"City Eden KinoMistika\" tvg-logo=\"https://i.imgur.com/s1Pid0K.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoMistika",
             "https://cityeden.catcast.tv/content/40783/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:44:10.719475+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 89480,
+              "reason": "Media timeout",
+              "elapsed_seconds": 63.738,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "8e58389f8813a902fccca89dfb98937978fa42313896cc726036e144316eb596"
+            },
+            {
+              "at": "2026-11-30T03:49:18.155168+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 503",
+              "http_status": 503,
+              "elapsed_seconds": 0.329,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "b08f53ef7ee9a8162edcab5ff4fd3b534e1f40b6d1634d4e0842f18b79bfa3d1"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -868172,7 +870395,32 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoMistika.ru\" tvg-name=\"City Eden KinoMistika\" tvg-logo=\"https://i.imgur.com/s1Pid0K.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",City Eden KinoMistika",
             "https://cityeden.catcast.tv/content/40783/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:44:10.719475+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 89480,
+              "reason": "Media timeout",
+              "elapsed_seconds": 63.738,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "8e58389f8813a902fccca89dfb98937978fa42313896cc726036e144316eb596"
+            },
+            {
+              "at": "2026-11-30T03:49:18.155168+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 503",
+              "http_status": 503,
+              "elapsed_seconds": 0.329,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "b08f53ef7ee9a8162edcab5ff4fd3b534e1f40b6d1634d4e0842f18b79bfa3d1"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -868195,7 +870443,32 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoMistika.ru\" tvg-chno=\"6952\" tvg-name=\"City Eden KinoMistika\" tvg-logo=\"https://i.imgur.com/s1Pid0K.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoMistika",
             "https://cityeden.catcast.tv/content/40783/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:44:10.719475+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 89480,
+              "reason": "Media timeout",
+              "elapsed_seconds": 63.738,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "8e58389f8813a902fccca89dfb98937978fa42313896cc726036e144316eb596"
+            },
+            {
+              "at": "2026-11-30T03:49:18.155168+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 503",
+              "http_status": 503,
+              "elapsed_seconds": 0.329,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "b08f53ef7ee9a8162edcab5ff4fd3b534e1f40b6d1634d4e0842f18b79bfa3d1"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -922949,7 +925222,52 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoDetektiv.ru\" tvg-chno=\"6946\" tvg-name=\"City Eden KinoDetektiv\" tvg-logo=\"https://i.imgur.com/9rKHwBV.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoDetektiv",
             "https://cityeden.catcast.tv/content/41327/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:37:25.717686+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 130522,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 23.976,
+                "channels": 2,
+                "bitrate": 2756018,
+                "audio_bitrate": 264509,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 12.673
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 91.721,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "d595779fedb4c90ce55fd6ea860665ff5380658197bdf6d91588a5b037bdf398"
+            },
+            {
+              "at": "2026-11-30T03:45:16.286803+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 404",
+              "http_status": 404,
+              "elapsed_seconds": 0.326,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0b1fd53f6b22f0fcbe40e064a4f45e1a05d2cb59b61a37797858eb20ba8bb9ad"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -922977,7 +925295,52 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoDetektiv.ru\" tvg-name=\"City Eden KinoDetektiv\" tvg-logo=\"https://i.imgur.com/9rKHwBV.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",City Eden KinoDetektiv",
             "https://cityeden.catcast.tv/content/41327/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:37:25.717686+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 130522,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 23.976,
+                "channels": 2,
+                "bitrate": 2756018,
+                "audio_bitrate": 264509,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 12.673
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 91.721,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "d595779fedb4c90ce55fd6ea860665ff5380658197bdf6d91588a5b037bdf398"
+            },
+            {
+              "at": "2026-11-30T03:45:16.286803+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 404",
+              "http_status": 404,
+              "elapsed_seconds": 0.326,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0b1fd53f6b22f0fcbe40e064a4f45e1a05d2cb59b61a37797858eb20ba8bb9ad"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -923000,7 +925363,52 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoDetektiv.ru\" tvg-chno=\"6946\" tvg-name=\"City Eden KinoDetektiv\" tvg-logo=\"https://i.imgur.com/9rKHwBV.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoDetektiv",
             "https://cityeden.catcast.tv/content/41327/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:37:25.717686+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 130522,
+              "media": {
+                "width": 1280,
+                "height": 720,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 23.976,
+                "channels": 2,
+                "bitrate": 2756018,
+                "audio_bitrate": 264509,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 12.673
+              },
+              "russian_audio_confirmed": false,
+              "reason": "Media timeout",
+              "elapsed_seconds": 91.721,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "d595779fedb4c90ce55fd6ea860665ff5380658197bdf6d91588a5b037bdf398"
+            },
+            {
+              "at": "2026-11-30T03:45:16.286803+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 404",
+              "http_status": 404,
+              "elapsed_seconds": 0.326,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "0b1fd53f6b22f0fcbe40e064a4f45e1a05d2cb59b61a37797858eb20ba8bb9ad"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -933346,7 +935754,53 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoArt.ru\" tvg-chno=\"6944\" tvg-name=\"City Eden KinoArt\" tvg-logo=\"https://i.imgur.com/67CWCtz.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"11\",City Eden KinoArt",
             "https://cityeden.catcast.tv/content/38398/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:35:06.659137+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 90262,
+              "media": {
+                "width": 1280,
+                "height": 692,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 0,
+                "channels": 2,
+                "bitrate": 2048040,
+                "audio_bitrate": 264721,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 12.572
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 68.295,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "9c5967dd59c3f005f541e3b8358b32319491e0561eb76630446fd5cf89123575"
+            },
+            {
+              "at": "2026-11-29T19:47:16.916669+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 503",
+              "http_status": 503,
+              "elapsed_seconds": 0.307,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ade0c7092c7e754225ec600509df5bd201f84b54eea650967dc19ea8ce3955e9"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -933374,7 +935828,53 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoArt.ru\" tvg-name=\"City Eden KinoArt\" tvg-logo=\"https://i.imgur.com/67CWCtz.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"13\",City Eden KinoArt",
             "https://cityeden.catcast.tv/content/38398/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:35:06.659137+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 90262,
+              "media": {
+                "width": 1280,
+                "height": 692,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 0,
+                "channels": 2,
+                "bitrate": 2048040,
+                "audio_bitrate": 264721,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 12.572
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 68.295,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "9c5967dd59c3f005f541e3b8358b32319491e0561eb76630446fd5cf89123575"
+            },
+            {
+              "at": "2026-11-29T19:47:16.916669+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 503",
+              "http_status": 503,
+              "elapsed_seconds": 0.307,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ade0c7092c7e754225ec600509df5bd201f84b54eea650967dc19ea8ce3955e9"
+            }
+          ],
           "sources": [
             {
               "provider": "DuckKota IPTV",
@@ -933397,7 +935897,53 @@
             "#EXTINF:-1 tvg-id=\"CityEdenKinoArt.ru\" tvg-chno=\"6944\" tvg-name=\"City Eden KinoArt\" tvg-logo=\"https://i.imgur.com/67CWCtz.png\" tvg-country=\"RU\" tvg-language=\"rus\" group-title=\"Movies\" nexus-score=\"8\",City Eden KinoArt",
             "https://cityeden.catcast.tv/content/38398/index.m3u8"
           ],
-          "history": [],
+          "history": [
+            {
+              "at": "2026-11-26T19:35:06.659137+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "download_bytes_per_second": 90262,
+              "media": {
+                "width": 1280,
+                "height": 692,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 0,
+                "channels": 2,
+                "bitrate": 2048040,
+                "audio_bitrate": 264721,
+                "sample_rate": "44100",
+                "probe_startup_seconds": 12.572
+              },
+              "russian_audio_confirmed": false,
+              "reason": "FFmpeg video/audio decode error",
+              "http_status": null,
+              "elapsed_seconds": 68.295,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "9c5967dd59c3f005f541e3b8358b32319491e0561eb76630446fd5cf89123575"
+            },
+            {
+              "at": "2026-11-29T19:47:16.916669+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "HTTP 503",
+              "http_status": 503,
+              "elapsed_seconds": 0.307,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "ade0c7092c7e754225ec600509df5bd201f84b54eea650967dc19ea8ce3955e9"
+            }
+          ],
           "sources": [
             {
               "provider": "IPTV Nexus",
@@ -968002,6 +970548,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -968206,6 +970762,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -968345,6 +970911,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -968479,6 +971055,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -968613,6 +971199,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -968752,6 +971348,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -968886,6 +971492,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969025,6 +971641,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969159,6 +971785,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969298,6 +971934,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969432,6 +972078,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969571,6 +972227,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969705,6 +972371,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969844,6 +972520,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -969978,6 +972664,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -970117,6 +972813,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -970251,6 +972957,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -970390,6 +973106,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -970524,6 +973250,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -970663,6 +973399,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -970797,6 +973543,16 @@
               "elapsed_seconds": 10.056,
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "8737d9b04d10d4b7ef489aa847d85da1fee4816194905be61a33cf7071e65e62"
+            },
+            {
+              "at": "2026-12-21T10:51:55.552350+00:00",
+              "region": "CZ",
+              "result": "fail",
+              "measurement_version": 3,
+              "reason": "URLError during media check",
+              "elapsed_seconds": 10.018,
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2b0df944517c5da84a5ecdc838c0aa07da18820a1d5275b847eba730aea2e518"
             }
           ],
           "sources": [
@@ -1033051,6 +1035807,61 @@
               "audio_language_evidence": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming",
               "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
               "observation_id": "1bed1bf63738b6233c369c8d24e64ab2274fb6e4b5c2a60da7a8546a792ee70c"
+            },
+            {
+              "at": "2026-12-21T10:55:40.519197+00:00",
+              "region": "CZ",
+              "result": "ok",
+              "measurement_version": 3,
+              "playback_selection": "sampled_hls_rendition",
+              "segments": 3,
+              "sample_bytes": 3000000,
+              "hls_live": true,
+              "download_bytes_per_second": 1563222,
+              "media": {
+                "width": 1920,
+                "height": 1080,
+                "video_codec": "h264",
+                "audio_codec": "aac",
+                "audio_language": "und",
+                "audio_language_tag": "und",
+                "russian_default": false,
+                "audio_tracks": 1,
+                "field_order": "unknown",
+                "selected_audio_index": 1,
+                "default_audio_index": 1,
+                "fps": 25.0,
+                "channels": 2,
+                "bitrate": 6972744,
+                "audio_bitrate": 130998,
+                "sample_rate": "48000",
+                "probe_startup_seconds": 1.575
+              },
+              "russian_audio_confirmed": false,
+              "startup_seconds": 2.017,
+              "timestamp_origin_normalized": true,
+              "timestamp_parser_version": 2,
+              "audio_decoded": true,
+              "decoded_video_seconds": 25.0,
+              "decoded_audio_seconds": 25.003,
+              "video_continuous": true,
+              "audio_continuous": true,
+              "video_frames": 626,
+              "audio_frames": 1173,
+              "max_video_gap": 0.0400000000000027,
+              "max_audio_gap": 0.021334000000003073,
+              "long_silence": false,
+              "long_freeze": false,
+              "elapsed_seconds": 30.353,
+              "speech_language": {
+                "language": "ru",
+                "probability": 0.9124312996864319,
+                "speech_seconds": 2.0,
+                "characters": 18,
+                "method": "offline faster-whisper/base, decoded audio sample; not a guarantee for all programming"
+              },
+              "egress_sha256": "a130ed9d3515ef5e2bacc3ad41b71e272eb3d62b789b71bcd8d69272e5ab298f",
+              "observation_id": "2f6f0cbf9b65f2a13612bea7d65213403cf9b187294641439027ca9dcad24062"
             }
           ],
           "sources": [
