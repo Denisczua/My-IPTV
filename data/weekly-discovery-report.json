@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T09:15:32.749960+00:00",
+  "at": "2026-12-22T14:16:48.321934+00:00",
   "run_started_at": "2026-12-20T09:17:19.583788+00:00",
   "before": 10420,
   "after": 10420,
@@ -7,7 +7,7 @@
   "added_this_publication": 0,
   "replaced_streams": 0,
   "personal_added": 4,
-  "approved_cz_channels": 3,
+  "approved_cz_channels": 4,
   "sources": [
     {
       "provider": "IPTV Nexus",
@@ -681,7 +681,7 @@
         "deferred_by_run_budget": 730,
         "OFFLINE": 3,
         "official_stream_identity_unconfirmed": 134,
-        "spoken_language_unconfirmed": 3
+        "spoken_language_unconfirmed": 2
       }
     },
     "Документальные": {
@@ -37515,30 +37515,32 @@
       "name": "EPIC MEDIA",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {},
-      "already_in_main": true,
-      "status": "STABLE_CZ",
-      "selected_variant": "5008303d2d01ddcae716b81642ba304a55249daf3c75400a6e229e649d0e5b17",
-      "language": "rus",
-      "resolution": "1280×720"
+      "reasons": {
+        "spoken_language_unconfirmed": 1
+      },
+      "already_in_main": true
     },
     "Kinozhelezo.ru": {
       "name": "Киножелезо",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {
-        "spoken_language_unconfirmed": 1
-      },
-      "already_in_main": true
+      "reasons": {},
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "e69f25c0f57335df473d88b539e17433ee5e195739ec18eefd39e4585ad70320",
+      "language": "rus",
+      "resolution": "1920×1080"
     },
     "Kinolaffka.ru": {
       "name": "Кинолаффка",
       "category": "Кино и сериалы",
       "variants": 1,
-      "reasons": {
-        "spoken_language_unconfirmed": 1
-      },
-      "already_in_main": true
+      "reasons": {},
+      "already_in_main": true,
+      "status": "STABLE_CZ",
+      "selected_variant": "51b821b3065adadc0703b5d2ce7c217c161cd1ddf8de4138ae85664baaf5197b",
+      "language": "rus",
+      "resolution": "1920×1080"
     },
     "OnlineCinema.f535de5af32e": {
       "name": "Aisman",
