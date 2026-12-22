@@ -1,6 +1,6 @@
 {
   "source": "https://iptv-org.github.io/api/feeds.json",
-  "retrieved_at": "2026-12-22T14:11:12.295901+00:00",
+  "retrieved_at": "2026-12-22T23:13:58.238606+00:00",
   "feeds": {
     "002RadioTV.do@SD": [
       "spa"
@@ -3914,6 +3914,9 @@
       "eng"
     ],
     "ACCNetwork.us@SD": [
+      "eng"
+    ],
+    "AccuWeatherNetwork.us@HD": [
       "eng"
     ],
     "AccuWeatherNetwork.us@SD": [
@@ -9336,16 +9339,19 @@
       "hin"
     ],
     "ArirangRadio.kr@SD": [
+      "eng",
       "kor"
-    ],
-    "ArirangTV.kr@HD": [
-      "eng"
     ],
     "ArirangTV.kr@KBFDDT": [
       "eng"
     ],
-    "ArirangTV.kr@SD": [
-      "eng"
+    "ArirangTV.kr@Korea": [
+      "eng",
+      "kor"
+    ],
+    "ArirangTV.kr@UN": [
+      "eng",
+      "kor"
     ],
     "ArirangTV.kr@WMDE": [
       "eng",
@@ -9354,10 +9360,7 @@
     "ArirangTV.kr@WOCKCD": [
       "eng"
     ],
-    "ArirangUN.kr@SD": [
-      "eng"
-    ],
-    "ArirangWorld.kr@SD": [
+    "ArirangTV.kr@World": [
       "eng",
       "kor",
       "spa",
@@ -14768,6 +14771,9 @@
     ],
     "BigPlanet.ru@SD": [
       "rus"
+    ],
+    "BigTenNetwork.us@HD": [
+      "eng"
     ],
     "BigTenNetwork.us@SD": [
       "eng"
@@ -24027,6 +24033,9 @@
       "eng"
     ],
     "CBSSportsNetworkCanada.ca@SD": [
+      "eng"
+    ],
+    "CBSSportsNetworkUSA.us@HD": [
       "eng"
     ],
     "CBSSportsNetworkUSA.us@SD": [
@@ -36451,6 +36460,14 @@
       "eng",
       "spa"
     ],
+    "DisneyJunior.us@HDEast": [
+      "eng",
+      "spa"
+    ],
+    "DisneyJunior.us@HDWest": [
+      "eng",
+      "spa"
+    ],
     "DisneyJunior.us@West": [
       "eng",
       "spa"
@@ -36500,6 +36517,14 @@
       "pol"
     ],
     "DisneyXD.us@East": [
+      "eng",
+      "spa"
+    ],
+    "DisneyXD.us@HDEast": [
+      "eng",
+      "spa"
+    ],
+    "DisneyXD.us@HDWest": [
       "eng",
       "spa"
     ],
@@ -37988,7 +38013,7 @@
     "DzairTubeTV.dz@SD": [
       "ara"
     ],
-    "DZBBTV71.ph@SD": [
+    "DZBBSuperRadyo594.ph@SD": [
       "eng"
     ],
     "DZMMTeleRadyo.ph@SD": [
@@ -42295,6 +42320,9 @@
     "FamilyMedia.sr@SD": [
       "eng"
     ],
+    "FamilyMovieClassics.us@HD": [
+      "eng"
+    ],
     "FamilyMovieClassics.us@SD": [
       "eng"
     ],
@@ -42347,6 +42375,9 @@
     ],
     "FanaTV.et@SD": [
       "amh"
+    ],
+    "FanDuelRacing.us@HD": [
+      "eng"
     ],
     "FanDuelRacing.us@SD": [
       "eng"
@@ -42526,6 +42557,9 @@
       "eng"
     ],
     "FanDuelSportsNetworkWisconsinPlus.us@SD": [
+      "eng"
+    ],
+    "FanDuelTV.us@HD": [
       "eng"
     ],
     "FanDuelTV.us@SD": [
@@ -45430,6 +45464,9 @@
     "FoxBoxWeb.br@SD": [
       "por"
     ],
+    "FoxBusinessNetwork.us@HD": [
+      "eng"
+    ],
     "FoxBusinessNetwork.us@SD": [
       "eng"
     ],
@@ -45566,6 +45603,9 @@
       "tha"
     ],
     "FoxMoviesMiddleEast.us@SD": [
+      "eng"
+    ],
+    "FoxNewsChannel.us@HD": [
       "eng"
     ],
     "FoxNewsChannel.us@SD": [
@@ -45747,6 +45787,9 @@
     ],
     "FoxTV.in@SD": [
       "mal"
+    ],
+    "FoxWeather.us@HD": [
+      "eng"
     ],
     "FoxWeather.us@KDFI": [
       "eng"
@@ -48267,25 +48310,18 @@
       "spa"
     ],
     "GMALifeTV.ph@SD": [
-      "tgl"
+      "tgl",
+      "eng"
     ],
     "GMANewsTV.ph@SD": [
       "tgl",
       "eng"
     ],
-    "GMAPinoyTV.ph@SD": [
+    "GMAPinoyTV.ph@APACEMEA": [
       "tgl",
       "eng"
     ],
-    "GMAPinoyTVAsiaPacific.ph@SD": [
-      "tgl",
-      "eng"
-    ],
-    "GMAPinoyTVMiddleEast.ph@SD": [
-      "tgl",
-      "eng"
-    ],
-    "GMAPinoyTVUSACanada.ph@SD": [
+    "GMAPinoyTV.ph@NorthAmerica": [
       "tgl",
       "eng"
     ],
@@ -48534,7 +48570,13 @@
     "GodStandsTV.pk@Urdu": [
       "urd"
     ],
-    "GODTV.au@SD": [
+    "GODTV.uk@Africa": [
+      "eng"
+    ],
+    "GODTV.uk@Asia": [
+      "eng"
+    ],
+    "GODTV.uk@Australia": [
       "eng"
     ],
     "GODTV.uk@K11VZD": [
@@ -48543,16 +48585,13 @@
     "GODTV.uk@KAIL": [
       "eng"
     ],
-    "GODTV.uk@SD": [
+    "GODTV.uk@UKEurope": [
+      "eng"
+    ],
+    "GODTV.uk@USA": [
       "eng"
     ],
     "GODTV.uk@WWJX": [
-      "eng"
-    ],
-    "GODTVAfrica.za@SD": [
-      "eng"
-    ],
-    "GODTVAsia.uk@SD": [
       "eng"
     ],
     "GoGoPlayTV.bo@SD": [
@@ -48699,6 +48738,9 @@
     ],
     "GolfChannel.th@SD": [
       "tha"
+    ],
+    "GolfChannel.us@HD": [
+      "eng"
     ],
     "GolfChannel.us@SD": [
       "eng"
@@ -51115,6 +51157,9 @@
       "eng"
     ],
     "HallmarkDrama.us@SD": [
+      "eng"
+    ],
+    "HallmarkFamily.us@HD": [
       "eng"
     ],
     "HallmarkFamily.us@SD": [
@@ -68471,6 +68516,9 @@
     "MagicaTV.ve@HD": [
       "spa"
     ],
+    "MagicaTVKids.ve@HD": [
+      "spa"
+    ],
     "MagicKids.ar@SD": [
       "spa"
     ],
@@ -75193,6 +75241,9 @@
     "MSNBCInternational.us@SD": [
       "eng"
     ],
+    "MSNOW.us@HD": [
+      "eng"
+    ],
     "MSNOW.us@SD": [
       "eng"
     ],
@@ -77542,6 +77593,9 @@
       "spa",
       "eng"
     ],
+    "NatGeoMundo.us@HD": [
+      "spa"
+    ],
     "NatGeoMundo.us@SD": [
       "spa"
     ],
@@ -77778,6 +77832,9 @@
     "NationalGeographic.us@HDEast": [
       "eng"
     ],
+    "NationalGeographic.us@HDWest": [
+      "eng"
+    ],
     "NationalGeographic.us@West": [
       "eng"
     ],
@@ -77951,6 +78008,9 @@
       "eng"
     ],
     "NationalGeographicWild.us@HDEast": [
+      "eng"
+    ],
+    "NationalGeographicWild.us@HDWest": [
       "eng"
     ],
     "NationalGeographicWild.us@West": [
@@ -80380,6 +80440,9 @@
     "NewsMarathi24x7.in@SD": [
       "mar"
     ],
+    "Newsmax2.us@HD": [
+      "eng"
+    ],
     "Newsmax2.us@K16IWD": [
       "eng"
     ],
@@ -80455,6 +80518,9 @@
     "NewsmaxSpanish.us@SD": [
       "spa"
     ],
+    "NewsmaxTV.us@HD": [
+      "eng"
+    ],
     "NewsmaxTV.us@SD": [
       "eng"
     ],
@@ -80466,6 +80532,9 @@
     ],
     "NewsNation.in@SD": [
       "hin"
+    ],
+    "NewsNation.us@HD": [
+      "eng"
     ],
     "NewsNation.us@SD": [
       "eng"
@@ -80648,6 +80717,9 @@
     ],
     "NextKid.th@SD": [
       "tha"
+    ],
+    "NextLevelSportsEntertainment.us@HD": [
+      "eng"
     ],
     "NextLevelSportsEntertainment.us@SD": [
       "eng"
@@ -95408,10 +95480,16 @@
     "PurpleTV.us@WBWPLD": [
       "eng"
     ],
+    "PursuitChannel.us@HD": [
+      "eng"
+    ],
     "PursuitChannel.us@SD": [
       "eng"
     ],
     "PursuitChannel.us@WTBLLD": [
+      "eng"
+    ],
+    "PursuitUP.us@HD": [
       "eng"
     ],
     "PursuitUP.us@SD": [
@@ -97914,10 +97992,7 @@
     "RaiGulp.it@SD": [
       "ita"
     ],
-    "RaiItalia.it@Asia": [
-      "eng"
-    ],
-    "RaiItalia.it@Australia": [
+    "RaiItalia.it@AsiaAustralia": [
       "eng"
     ],
     "RaiItalia.it@EuropeAfrica": [
@@ -98655,6 +98730,9 @@
       "aze"
     ],
     "Real.us@SD": [
+      "eng"
+    ],
+    "RealAmericasVoice.us@HD": [
       "eng"
     ],
     "RealAmericasVoice.us@KPVMLD": [
@@ -100017,6 +100095,9 @@
       "eng"
     ],
     "REVNAction.us@WYBNLD": [
+      "eng"
+    ],
+    "Revolt.us@HD": [
       "eng"
     ],
     "Revolt.us@SD": [
@@ -105115,6 +105196,9 @@
       "nld"
     ],
     "SchoolTVAfrica.cm@SD": [
+      "eng"
+    ],
+    "SchwabNetwork.us@HD": [
       "eng"
     ],
     "SchwabNetwork.us@SD": [
@@ -111294,6 +111378,9 @@
     "SportsLivePlus.jp@SD": [
       "jpn"
     ],
+    "SportsmanChannel.us@HD": [
+      "eng"
+    ],
     "SportsmanChannel.us@SD": [
       "eng"
     ],
@@ -112468,6 +112555,9 @@
     ],
     "StartTV.gr@SD": [
       "ell"
+    ],
+    "StartTV.us@HD": [
+      "eng"
     ],
     "StartTV.us@K14HCD": [
       "eng"
@@ -121431,27 +121521,15 @@
     "TheFamilyChannel.us@WYYWCD": [
       "eng"
     ],
-    "TheFilipinoChannelAsia.us@SD": [
+    "TheFilipinoChannel.ph@APACEMEA": [
       "tgl",
       "eng"
     ],
-    "TheFilipinoChannelEurope.us@SD": [
+    "TheFilipinoChannel.ph@Canada": [
       "tgl",
       "eng"
     ],
-    "TheFilipinoChannelGuam.us@SD": [
-      "tgl",
-      "eng"
-    ],
-    "TheFilipinoChannelJapan.jp@SD": [
-      "tgl",
-      "eng"
-    ],
-    "TheFilipinoChannelMiddleEast.us@SD": [
-      "tgl",
-      "eng"
-    ],
-    "TheFilipinoChannelNorthAmerica.us@SD": [
+    "TheFilipinoChannel.ph@USA": [
       "tgl",
       "eng"
     ],
@@ -122227,6 +122305,9 @@
     ],
     "TheWayTV.us@SD": [
       "ara",
+      "eng"
+    ],
+    "TheWeatherChannel.us@HD": [
       "eng"
     ],
     "TheWeatherChannel.us@SD": [
@@ -137380,6 +137461,9 @@
     "WEAO492.us@SD": [
       "eng"
     ],
+    "WeatherNation.us@HD": [
+      "eng"
+    ],
     "WeatherNation.us@K18DRD": [
       "eng"
     ],
@@ -138987,6 +139071,9 @@
     "WorldFashionChannelInternational.ru@SD": [
       "eng"
     ],
+    "WorldFishingNetwork.us@HD": [
+      "eng"
+    ],
     "WorldFishingNetwork.us@SD": [
       "eng"
     ],
@@ -140110,6 +140197,9 @@
     ],
     "YaguaronRadioTV.py@SD": [
       "spa"
+    ],
+    "YahooFinance.us@HD": [
+      "eng"
     ],
     "YahooFinance.us@SD": [
       "eng"
