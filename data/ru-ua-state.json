@@ -14576,25 +14576,40 @@
       "in_source": true,
       "content_decision": "allow",
       "content_evidence": "No evidence of specialized erotic or pornographic channel"
+    },
+    "c9fb6b6a77915fad6f4076a9ae5a25b6887736b586bb1299e1202ba196f2fa0c": {
+      "block": [
+        "#EXTINF:-1 tvg-id=\"ArirangTV.kr@SD\" tvg-logo=\"https://i.imgur.com/Asu5pE9.png\" group-title=\"General;News\",Arirang TV (1080p)",
+        "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+      ],
+      "history": [],
+      "status": "UNKNOWN_CZ",
+      "languages": [
+        "rus"
+      ],
+      "evidence": "IPTV-org language playlists",
+      "in_source": true,
+      "content_decision": "allow",
+      "content_evidence": "No evidence of specialized erotic or pornographic channel"
     }
   },
   "cycle": null,
   "counts": {
     "processed": 10420,
     "excluded_specialized_all_languages": 0,
-    "unresolved": 133,
-    "no_language_evidence": 43,
+    "unresolved": 132,
+    "no_language_evidence": 42,
     "other_or_review": 9728,
     "multilingual_review": 90,
     "known_other": 9638,
-    "russian": 502,
+    "russian": 503,
     "ukrainian": 166,
     "both": 19,
     "excluded_specialized_ru_ua": 0,
     "specialization_review_ru_ua": 0
   },
   "source_sha256": "402c3a5bfec4f3206088549c5c9b72684a27da7c89b60c145cb63a2c0a9f3015",
-  "catalogued_at": "2026-12-24T14:01:47.843456+00:00",
+  "catalogued_at": "2026-12-24T23:00:43.677224+00:00",
   "review_needed": {
     "language": [
       {
@@ -15294,14 +15309,6 @@
         "block": [
           "#EXTINF:-1 tvg-id=\"WedoTVAmor.ch@SD\" tvg-logo=\"https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png\" group-title=\"General\",Wedo TV Amor (1080p)",
           "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
-        ],
-        "reason": "unresolved",
-        "feed_languages": []
-      },
-      {
-        "block": [
-          "#EXTINF:-1 tvg-id=\"ArirangTV.kr@SD\" tvg-logo=\"https://i.imgur.com/Asu5pE9.png\" group-title=\"General;News\",Arirang TV (1080p)",
-          "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
         ],
         "reason": "unresolved",
         "feed_languages": []
