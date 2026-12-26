@@ -1,179 +1,181 @@
 {
-  "at": "2026-12-26T13:15:02.817536+00:00",
+  "at": "2026-12-26T21:56:08.812824+00:00",
   "documentation": [
     {
       "provider": "IPTV Nexus",
       "repository": "dearbulut/iptv",
-      "checked_at": "2026-12-26T13:15:00.472669+00:00",
+      "checked_at": "2026-12-26T21:56:05.498830+00:00",
       "ok": true
     },
     {
       "provider": "Nexonic IPTV",
       "repository": "nexonic-technologies/nexonic-iptv",
-      "checked_at": "2026-12-26T13:15:00.657533+00:00",
+      "checked_at": "2026-12-26T21:56:05.820405+00:00",
       "ok": true
     },
     {
       "provider": "DuckKota IPTV",
       "repository": "DuckKota/iptv",
-      "checked_at": "2026-12-26T13:15:00.733726+00:00",
+      "checked_at": "2026-12-26T21:56:06.143552+00:00",
       "ok": true
     },
     {
       "provider": "IPTV-ORG",
       "repository": "iptv-org/iptv",
-      "checked_at": "2026-12-26T13:15:00.796740+00:00",
-      "ok": true
+      "checked_at": "2026-12-26T21:56:06.464753+00:00",
+      "ok": false,
+      "error_type": "HTTPError"
     },
     {
       "provider": "Free-TV IPTV",
       "repository": "Free-TV/IPTV",
-      "checked_at": "2026-12-26T13:15:00.857509+00:00",
-      "ok": true
+      "checked_at": "2026-12-26T21:56:06.498897+00:00",
+      "ok": false,
+      "error_type": "HTTPError"
     }
   ],
   "sources": [
     {
       "provider": "IPTV Nexus",
       "url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
-      "checked_at": "2026-12-26T13:15:00.945769+00:00",
+      "checked_at": "2026-12-26T21:56:06.536411+00:00",
       "ok": true,
       "effective_url": "https://dearbulut.github.io/iptv/playlists/index.m3u",
-      "entries": 15690,
-      "sha256": "2f7deab3b0bd40f3c36fd757f293df7b9c0f11e709098e7920c9fc9762264c38",
-      "last_modified": "Sat, 26 Dec 2026 06:03:03 GMT",
+      "entries": 15710,
+      "sha256": "ff13e4c998a6dd55bcec84328c9158121440877d6e42828c36e469dfd81f1a16",
+      "last_modified": "Sat, 26 Dec 2026 13:18:36 GMT",
       "omitted_records": []
     },
     {
       "provider": "IPTV Nexus",
       "url": "https://dearbulut.github.io/iptv/playlists/country/ru.m3u",
-      "checked_at": "2026-12-26T13:15:00.946104+00:00",
+      "checked_at": "2026-12-26T21:56:06.536682+00:00",
       "ok": true,
       "effective_url": "https://dearbulut.github.io/iptv/playlists/country/ru.m3u",
       "entries": 423,
-      "sha256": "f36fd370650e2e226254c023b64c6d6401e0377ad9aca1c144ae4e3a2de9e2b7",
-      "last_modified": "Sat, 26 Dec 2026 06:02:55 GMT",
+      "sha256": "7f8d709757a27a7c698e413934b971726167c83dbddce34d62ad7a07023d53dc",
+      "last_modified": "Sat, 26 Dec 2026 13:18:36 GMT",
       "omitted_records": []
     },
     {
       "provider": "IPTV Nexus",
       "url": "https://dearbulut.github.io/iptv/playlists/country/ua.m3u",
-      "checked_at": "2026-12-26T13:15:00.946447+00:00",
+      "checked_at": "2026-12-26T21:56:06.536991+00:00",
       "ok": true,
       "effective_url": "https://dearbulut.github.io/iptv/playlists/country/ua.m3u",
       "entries": 136,
-      "sha256": "b3fe644b18ed3e7ed372352b0af2d893caf618f36c2de7afdc275c798f09ffa1",
-      "last_modified": "Sat, 26 Dec 2026 06:03:03 GMT",
+      "sha256": "f825e944e79b5f7463b2d167ebe0f1ca29ee1f60b0dde6db466c309e2ba40d2e",
+      "last_modified": "Sat, 26 Dec 2026 13:18:42 GMT",
       "omitted_records": []
     },
     {
       "provider": "IPTV Nexus",
       "url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
-      "checked_at": "2026-12-26T13:15:00.946744+00:00",
+      "checked_at": "2026-12-26T21:56:06.537341+00:00",
       "ok": true,
       "effective_url": "https://dearbulut.github.io/iptv/playlists/online.m3u",
-      "entries": 8717,
-      "sha256": "23f2926e06c6b6876d74ca301e8c0ad981c44bcdc2816efddddc8a7fe699c474",
-      "last_modified": "Sat, 26 Dec 2026 06:02:54 GMT",
+      "entries": 8700,
+      "sha256": "d538bb516fae3f948cebb488089ef0af56d59885364f1caec38dfb85d43e2640",
+      "last_modified": "Sat, 26 Dec 2026 13:18:36 GMT",
       "omitted_records": []
     },
     {
       "provider": "IPTV Nexus",
       "url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
-      "checked_at": "2026-12-26T13:15:01.062465+00:00",
+      "checked_at": "2026-12-26T21:56:06.741155+00:00",
       "ok": true,
       "effective_url": "https://dearbulut.github.io/iptv/playlists/best.m3u",
-      "entries": 10483,
-      "sha256": "23b400f52db25e06a20bcdb08aa26b50a28fc76dfafac0faa23cc065af135ba8",
-      "last_modified": "Sat, 26 Dec 2026 06:03:03 GMT",
+      "entries": 10489,
+      "sha256": "24d10e3cd33a43aeca1d3d7ed2f51e464bb4b7ec8b4eb65d561e7f3ff1277d60",
+      "last_modified": "Sat, 26 Dec 2026 13:18:30 GMT",
       "omitted_records": []
     },
     {
       "provider": "Nexonic IPTV",
       "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
-      "checked_at": "2026-12-26T13:15:01.065602+00:00",
+      "checked_at": "2026-12-26T21:56:06.769313+00:00",
       "ok": true,
       "effective_url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/all.m3u",
-      "entries": 6067,
-      "sha256": "589fdc52249706da8f5bc3111ef827d487d626964f53c5a6e270982ec8481376",
-      "last_modified": "Sat, 26 Dec 2026 10:17:01 GMT",
+      "entries": 6096,
+      "sha256": "9db6deecd0f7082a67396575102726dc26d3088768b2fad4da1a06f6e3bd13bc",
+      "last_modified": "Sat, 26 Dec 2026 17:22:52 GMT",
       "omitted_records": []
     },
     {
       "provider": "Nexonic IPTV",
       "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
-      "checked_at": "2026-12-26T13:15:01.079979+00:00",
+      "checked_at": "2026-12-26T21:56:06.906044+00:00",
       "ok": true,
       "effective_url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u",
-      "entries": 5989,
-      "sha256": "21d913a742c33c21fc2adc49f03344d51c3b194a31b785ad3c5823f5c03d127b",
-      "last_modified": "Sat, 26 Dec 2026 10:17:01 GMT",
+      "entries": 6022,
+      "sha256": "0f6b450622916331b255a1f2f74ce971cf37182315a7f84be1e73f86a56c7722",
+      "last_modified": "Sat, 26 Dec 2026 17:22:54 GMT",
       "omitted_records": []
     },
     {
       "provider": "Nexonic IPTV",
       "url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
-      "checked_at": "2026-12-26T13:15:01.197189+00:00",
+      "checked_at": "2026-12-26T21:56:07.052307+00:00",
       "ok": true,
       "effective_url": "https://nexonic-technologies.github.io/nexonic-iptv/playlists/quality/1080p.m3u",
-      "entries": 2903,
-      "sha256": "dd781740bc79fa9634e3fb92efd191fca5c70d2a68f2c65b53ed91a018a64f4a",
-      "last_modified": "Sat, 26 Dec 2026 10:16:58 GMT",
+      "entries": 2913,
+      "sha256": "fe62bbfae8dbf0d8399cc605733439fb799d9421c4a55a6df913d3f37890a44d",
+      "last_modified": "Sat, 26 Dec 2026 17:22:54 GMT",
       "omitted_records": []
     },
     {
       "provider": "DuckKota IPTV",
       "url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
-      "checked_at": "2026-12-26T13:15:01.413838+00:00",
+      "checked_at": "2026-12-26T21:56:07.162232+00:00",
       "ok": true,
       "effective_url": "https://DuckKota.github.io/iptv/playlists/index.m3u",
-      "entries": 15871,
-      "sha256": "08efe749ad1d0e582478a7c88bafd689ce1978d05c9bbbaa8b8ef4ff2298d336",
-      "last_modified": "Sat, 26 Dec 2026 12:18:10 GMT",
+      "entries": 15870,
+      "sha256": "a03989b4c128a3899caf10f0a4ccc90e62813dcee6009ec24b30f1b331cef5f1",
+      "last_modified": "Sat, 26 Dec 2026 18:19:04 GMT",
       "omitted_records": []
     },
     {
       "provider": "DuckKota IPTV",
       "url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
-      "checked_at": "2026-12-26T13:15:01.419622+00:00",
+      "checked_at": "2026-12-26T21:56:07.309712+00:00",
       "ok": true,
       "effective_url": "https://DuckKota.github.io/iptv/playlists/country/ru.m3u",
       "entries": 423,
-      "sha256": "0bfdefa7df55a36d5583981f8c0eac108a67a5fb166e89a042876934c8e93e86",
-      "last_modified": "Sat, 26 Dec 2026 12:18:10 GMT",
+      "sha256": "8a3eb04601cd799639b6293d46720273e08ec0f7ff006c148cde4f6076fea3e8",
+      "last_modified": "Sat, 26 Dec 2026 18:18:56 GMT",
       "omitted_records": []
     },
     {
       "provider": "DuckKota IPTV",
       "url": "https://DuckKota.github.io/iptv/playlists/country/ua.m3u",
-      "checked_at": "2026-12-26T13:15:01.486646+00:00",
+      "checked_at": "2026-12-26T21:56:07.403340+00:00",
       "ok": true,
       "effective_url": "https://DuckKota.github.io/iptv/playlists/country/ua.m3u",
       "entries": 136,
-      "sha256": "365e840b9ddc3447e171e9f7866592638a76b7a94c7aacd8fe5ad688ec48ca41",
-      "last_modified": "Sat, 26 Dec 2026 12:18:03 GMT",
+      "sha256": "330beec2b337270bd49eca60a84ef13548ac580bf03ac9739aa5151cbddca1d9",
+      "last_modified": "Sat, 26 Dec 2026 18:19:04 GMT",
       "omitted_records": []
     },
     {
       "provider": "DuckKota IPTV",
       "url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
-      "checked_at": "2026-12-26T13:15:01.516586+00:00",
+      "checked_at": "2026-12-26T21:56:07.457727+00:00",
       "ok": true,
       "effective_url": "https://DuckKota.github.io/iptv/playlists/online.m3u",
-      "entries": 8790,
-      "sha256": "017963ba03bcbff544d9be164f5ba2482338c193b7d2bbd72125c06c0fb0a6cd",
-      "last_modified": "Sat, 26 Dec 2026 12:18:10 GMT",
+      "entries": 8793,
+      "sha256": "bf1a7ebe897e1e815ee401af803d2eed128990e2150597af134cdb896429f8e7",
+      "last_modified": "Sat, 26 Dec 2026 18:18:57 GMT",
       "omitted_records": []
     },
     {
       "provider": "IPTV-ORG",
       "url": "https://iptv-org.github.io/iptv/index.m3u",
-      "checked_at": "2026-12-26T13:15:01.548516+00:00",
+      "checked_at": "2026-12-26T21:56:07.485703+00:00",
       "ok": true,
       "effective_url": "https://iptv-org.github.io/iptv/index.m3u",
       "entries": 11509,
       "sha256": "466a916df42ecd9107597e415a164da6d673d9a2dbd6a6c7113bd3f05c9bcade",
-      "last_modified": "Sat, 26 Dec 2026 12:13:42 GMT",
+      "last_modified": "Sat, 26 Dec 2026 12:13:45 GMT",
       "omitted_records": [
         {
           "line": 800,
@@ -188,23 +190,23 @@
     {
       "provider": "IPTV-ORG",
       "url": "https://iptv-org.github.io/iptv/languages/rus.m3u",
-      "checked_at": "2026-12-26T13:15:01.660155+00:00",
+      "checked_at": "2026-12-26T21:56:07.665706+00:00",
       "ok": true,
       "effective_url": "https://iptv-org.github.io/iptv/languages/rus.m3u",
       "entries": 557,
       "sha256": "425845261e1afc22f046dfd31cdad756c8e733e2b999b08348ae60ee552e04e4",
-      "last_modified": "Sat, 26 Dec 2026 12:13:42 GMT",
+      "last_modified": "Sat, 26 Dec 2026 12:13:45 GMT",
       "omitted_records": []
     },
     {
       "provider": "IPTV-ORG",
       "url": "https://iptv-org.github.io/iptv/languages/ukr.m3u",
-      "checked_at": "2026-12-26T13:15:01.663445+00:00",
+      "checked_at": "2026-12-26T21:56:07.668131+00:00",
       "ok": true,
       "effective_url": "https://iptv-org.github.io/iptv/languages/ukr.m3u",
       "entries": 137,
       "sha256": "cbfcbae68b98c87104f3e9277ec796d084df807d94d330a320c8953679eb45ef",
-      "last_modified": "Sat, 26 Dec 2026 12:13:42 GMT",
+      "last_modified": "Sat, 26 Dec 2026 12:13:45 GMT",
       "omitted_records": [
         {
           "line": 126,
@@ -215,7 +217,7 @@
     {
       "provider": "IPTV-ORG",
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
-      "checked_at": "2026-12-26T13:15:01.678526+00:00",
+      "checked_at": "2026-12-26T21:56:07.851863+00:00",
       "ok": true,
       "effective_url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
       "entries": 775,
@@ -226,7 +228,7 @@
     {
       "provider": "Free-TV IPTV",
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
-      "checked_at": "2026-12-26T13:15:01.684000+00:00",
+      "checked_at": "2026-12-26T21:56:07.870354+00:00",
       "ok": true,
       "effective_url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
       "entries": 2196,
@@ -261,5 +263,5 @@
     }
   ],
   "providers_available": 5,
-  "entries_downloaded": 90802
+  "entries_downloaded": 90885
 }
