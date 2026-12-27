@@ -14597,11 +14597,11 @@
   "counts": {
     "processed": 10420,
     "excluded_specialized_all_languages": 0,
-    "unresolved": 132,
-    "no_language_evidence": 42,
-    "other_or_review": 9728,
+    "unresolved": 133,
+    "no_language_evidence": 43,
+    "other_or_review": 9727,
     "multilingual_review": 90,
-    "known_other": 9638,
+    "known_other": 9637,
     "russian": 503,
     "ukrainian": 166,
     "both": 19,
@@ -14609,7 +14609,7 @@
     "specialization_review_ru_ua": 0
   },
   "source_sha256": "402c3a5bfec4f3206088549c5c9b72684a27da7c89b60c145cb63a2c0a9f3015",
-  "catalogued_at": "2026-12-27T13:27:42.901033+00:00",
+  "catalogued_at": "2026-12-27T22:22:48.003418+00:00",
   "review_needed": {
     "language": [
       {
@@ -15456,6 +15456,14 @@
           "hrv",
           "ukr"
         ]
+      },
+      {
+        "block": [
+          "#EXTINF:-1 tvg-id=\"OntarioParliamentaryNetwork.ca@SD\" tvg-logo=\"https://i.imgur.com/xKXs6ER.png\" group-title=\"Legislative\",Ontario Parliamentary Network (720p)",
+          "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8"
+        ],
+        "reason": "unresolved",
+        "feed_languages": []
       },
       {
         "block": [
