@@ -1312,6 +1312,14 @@
     },
     {
       "block": [
+        "#EXTINF:-1 tvg-id=\"TNTNovelas.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png\" group-title=\"Series\",TNT Novelas (1080p)",
+        "http://158.172.155.130:8000/play/a0at/index.m3u8"
+      ],
+      "reason": "unresolved",
+      "feed_languages": []
+    },
+    {
+      "block": [
         "#EXTINF:-1 tvg-id=\"FOXCentral.mx@CostaRica\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail\" group-title=\"Sports\",FOX Central (1080p)",
         "http://181.78.106.127:5000/play/a009/index.m3u8"
       ],
@@ -1464,6 +1472,14 @@
       "block": [
         "#EXTINF:-1 tvg-id=\"TelevisionAranda.es@SD\" tvg-logo=\"https://i.imgur.com/FwIIdKG.png\" group-title=\"Undefined\",Television Aranda (720p)",
         "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8"
+      ],
+      "reason": "unresolved",
+      "feed_languages": []
+    },
+    {
+      "block": [
+        "#EXTINF:-1 tvg-id=\"TNTLatinAmerica.us@Center\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png\" group-title=\"Undefined\",TNT Latin America (1080p)",
+        "http://45.171.64.30:6060/play/a03i/index.m3u8"
       ],
       "reason": "unresolved",
       "feed_languages": []

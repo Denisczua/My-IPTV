@@ -14597,11 +14597,11 @@
   "counts": {
     "processed": 10420,
     "excluded_specialized_all_languages": 0,
-    "unresolved": 141,
-    "no_language_evidence": 51,
-    "other_or_review": 9719,
+    "unresolved": 143,
+    "no_language_evidence": 53,
+    "other_or_review": 9717,
     "multilingual_review": 90,
-    "known_other": 9629,
+    "known_other": 9627,
     "russian": 503,
     "ukrainian": 166,
     "both": 19,
@@ -14609,7 +14609,7 @@
     "specialization_review_ru_ua": 0
   },
   "source_sha256": "402c3a5bfec4f3206088549c5c9b72684a27da7c89b60c145cb63a2c0a9f3015",
-  "catalogued_at": "2026-12-28T06:47:27.987519+00:00",
+  "catalogued_at": "2026-12-28T22:34:33.345304+00:00",
   "review_needed": {
     "language": [
       {
@@ -15924,6 +15924,14 @@
       },
       {
         "block": [
+          "#EXTINF:-1 tvg-id=\"TNTNovelas.us@Panregional\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png\" group-title=\"Series\",TNT Novelas (1080p)",
+          "http://158.172.155.130:8000/play/a0at/index.m3u8"
+        ],
+        "reason": "unresolved",
+        "feed_languages": []
+      },
+      {
+        "block": [
           "#EXTINF:-1 tvg-id=\"FOXCentral.mx@CostaRica\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail\" group-title=\"Sports\",FOX Central (1080p)",
           "http://181.78.106.127:5000/play/a009/index.m3u8"
         ],
@@ -16076,6 +16084,14 @@
         "block": [
           "#EXTINF:-1 tvg-id=\"TelevisionAranda.es@SD\" tvg-logo=\"https://i.imgur.com/FwIIdKG.png\" group-title=\"Undefined\",Television Aranda (720p)",
           "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8"
+        ],
+        "reason": "unresolved",
+        "feed_languages": []
+      },
+      {
+        "block": [
+          "#EXTINF:-1 tvg-id=\"TNTLatinAmerica.us@Center\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png\" group-title=\"Undefined\",TNT Latin America (1080p)",
+          "http://45.171.64.30:6060/play/a03i/index.m3u8"
         ],
         "reason": "unresolved",
         "feed_languages": []
