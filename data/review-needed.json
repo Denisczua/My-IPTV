@@ -63,6 +63,14 @@
     },
     {
       "block": [
+        "#EXTINF:-1 tvg-id=\"zenith.fr@HD\" tvg-logo=\"https://znth.tv/images/logo.png\" group-title=\"Culture;General\",zenith (1080p)",
+        "https://live.azenagroup.com/zenith/index.ll.m3u8"
+      ],
+      "reason": "unresolved",
+      "feed_languages": []
+    },
+    {
+      "block": [
         "#EXTINF:-1 tvg-id=\"WedoBigStories.ch@SD\" tvg-logo=\"https://provider-static.plex.tv/epg/cms/production/49cf6309-0a4a-4d39-bdcc-fa48e4ef84a7/WEDOBIGSTORIES_LIGHTTHEME_-_Sorin_Stoian.png\" group-title=\"Documentary\",Wedo Big Stories (1080p)",
         "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
       ],
@@ -644,6 +652,14 @@
       "block": [
         "#EXTINF:-1 tvg-id=\"Tele7.es@SD\" tvg-logo=\"https://i.imgur.com/JcuV9ZE.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160\" group-title=\"General\",Tele 7 (720p)",
         "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8"
+      ],
+      "reason": "unresolved",
+      "feed_languages": []
+    },
+    {
+      "block": [
+        "#EXTINF:-1 tvg-id=\"TheCW.us@KTNVTV\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_CW_2024.svg/960px-The_CW_2024.svg.png\" group-title=\"General\",The CW KTNV-TV (1080p)",
+        "https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8"
       ],
       "reason": "unresolved",
       "feed_languages": []
